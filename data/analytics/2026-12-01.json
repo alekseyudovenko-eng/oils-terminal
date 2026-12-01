@@ -1,0 +1,156 @@
+{
+  "collectedAt": "2026-12-01T22:25:07.606Z",
+  "channel": "@oilpalm",
+  "tgstat": {
+    "stat": {
+      "ok": true,
+      "data": {
+        "id": 99810,
+        "title": "Пальмовое масло | Palm Oil: цены и аналитика — MPOC Russia",
+        "username": "@oilpalm",
+        "peer_type": "channel",
+        "participants_count": 1052,
+        "avg_post_reach": 108,
+        "adv_post_reach_12h": 54,
+        "adv_post_reach_24h": 61,
+        "adv_post_reach_48h": 74,
+        "err_percent": 10.3,
+        "err24_percent": 5.8,
+        "er_percent": 1.85,
+        "daily_reach": 266,
+        "ci_index": 1.34787,
+        "mentions_count": 44,
+        "forwards_count": 151,
+        "mentioning_channels_count": 28,
+        "posts_count": 9952
+      }
+    },
+    "subscribers": {
+      "ok": false,
+      "error": "HTTP 200: no_active_subscription"
+    },
+    "posts": {
+      "ok": true,
+      "data": {
+        "count": 4,
+        "total_count": 4,
+        "items": [
+          {
+            "id": 97400016694,
+            "date": 1796108169,
+            "views": 60,
+            "link": "t.me/oilpalm/10757",
+            "channel_id": 99810,
+            "forwarded_from": null,
+            "is_deleted": 0,
+            "deleted_at": null,
+            "group_id": null,
+            "text": "🌴 <b>Oils Terminal — Daily News</b>\n📅 Tuesday 1 December\n\n🔹 <a href='https://www.brecorder.com/news/40450836/palm-oil-rises-on-indonesias-proposed-new-export-charge' rel='nofollow'>Indonesia eyes 0.5% palm export charge, lifting Malaysian futures</a>\nDanantara Sumberdaya Indonesia has proposed a charge of 0.5% of the export value of palm oil, a GAPKI official said. The February BMD contract gained RM26, or 0.61%, to RM4,255/t by midday; high stocks and sluggish de…\n<i>Business Recorder (Reuters)</i>\n\n🔗 <a href='https://imaoils.vercel.app/en/market#news' rel='nofollow'>All news and market indicators</a>",
+            "media": {
+              "file_size": null,
+              "file_url": null,
+              "file_thumbnail_url": null
+            }
+          },
+          {
+            "id": 97396966986,
+            "date": 1796101517,
+            "views": 61,
+            "link": "t.me/oilpalm/10756",
+            "channel_id": 99810,
+            "forwarded_from": null,
+            "is_deleted": 0,
+            "deleted_at": null,
+            "group_id": null,
+            "text": "<b>IMA Daily Snapshot · 01.12.2026</b>\n<b>Пальмовое масло немного дешевеет на фоне роста нефти</b>\n\nПальмовое масло (FCPO, Bursa Malaysia, 3-й месяц): 4 242 MYR/т (−0,52% за день), это около $1 028/т.\nНефть: Brent $91,96/барр. (+1,68%), WTI $83,70 (+1,58%). Ринггит к доллару ослаб: 4,1275.\n\n📰 <b>Главное</b>\n• Экспорт пальмового масла Малайзии 1–25 ноября снизился на 4–9,3%; MPOC ждёт цены выше RM4 100 в декабре\n• Индонезия предлагает сбор 0,5% с экспорта пальмового масла; фьючерсы BMD выросли\n• Пальмовое масло на BMD выросло на 2,39% до 4240 ринггит/т после пяти сессий падения\n\n<a href='https://imaoils.vercel.app/market?utm_source=telegram&utm_medium=social&utm_campaign=daily_snapshot#prices' rel='nofollow'>Таблица цен и графики на imaoils.vercel.app</a> — цены и новости рынка растительных масел",
+            "media": {
+              "media_type": "mediaPhoto",
+              "caption": "",
+              "file_size": 164519,
+              "file_url": "https://static69.tgcnt.ru/posts/_0/c9/c9ca3a05100fa4f3119c7241577f6030.jpg",
+              "file_thumbnail_url": "https://static70.tgcnt.ru/posts/_640/c9/c9ca3a05100fa4f3119c7241577f6030.jpg"
+            }
+          },
+          {
+            "id": 97353329056,
+            "date": 1796017252,
+            "views": 75,
+            "link": "t.me/oilpalm/10755",
+            "channel_id": 99810,
+            "forwarded_from": null,
+            "is_deleted": 0,
+            "deleted_at": null,
+            "group_id": null,
+            "text": "",
+            "media": {
+              "media_type": "mediaPoll",
+              "question": "Куда пойдёт фьючерс на пальмовое масло (BMD) за неделю — к утру пятницы?",
+              "question_entities": [],
+              "total_voters": 0,
+              "multiple_choice": false,
+              "answers": [
+                "Вырастет больше чем на 2%",
+                "Вырастет на 0–2%",
+                "Снизится на 0–2%",
+                "Снизится больше чем на 2%"
+              ],
+              "answers_entities": [
+                [],
+                [],
+                [],
+                []
+              ],
+              "attached_media": null,
+              "file_size": null,
+              "file_url": null,
+              "file_thumbnail_url": null
+            }
+          },
+          {
+            "id": 97352228301,
+            "date": 1796015094,
+            "views": 77,
+            "link": "t.me/oilpalm/10754",
+            "channel_id": 99810,
+            "forwarded_from": null,
+            "is_deleted": 0,
+            "deleted_at": null,
+            "group_id": null,
+            "text": "<b>IMA Daily Snapshot · 30.11.2026</b>\n<b>Пальмовое масло дорожает на фоне падения нефти</b>\n\nПальмовое масло (FCPO, Bursa Malaysia, 3-й месяц): 4 308 MYR/т (+0,37% за день), это около $1 046/т.\nНефть: Brent $95,44/барр. (−1,17%), WTI $83,08 (−0,72%). Ринггит к доллару ослаб: 4,1205.\n\n📰 <b>Главное</b>\n• Экспорт пальмового масла Малайзии 1–25 ноября снизился на 4–9,3%; MPOC ждёт цены выше RM4 100 в декабре\n• Индонезия предлагает сбор 0,5% с экспорта пальмового масла; фьючерсы BMD выросли\n• Пальмовое масло на BMD выросло на 2,39% до 4240 ринггит/т после пяти сессий падения\n\n🗳 <b>Опрос недели</b> — через полчаса в канале, проголосуйте за 10 секунд\n\n<a href='https://imaoils.vercel.app/market?utm_source=telegram&utm_medium=social&utm_campaign=daily_snapshot#prices' rel='nofollow'>Таблица цен и графики на imaoils.vercel.app</a> — цены и новости рынка растительных масел",
+            "media": {
+              "media_type": "mediaPhoto",
+              "caption": "",
+              "file_size": 164253,
+              "file_url": "https://static71.tgcnt.ru/posts/_0/4e/4e86676167d790f512d86720a4a02fa5.jpg",
+              "file_thumbnail_url": "https://static70.tgcnt.ru/posts/_640/4e/4e86676167d790f512d86720a4a02fa5.jpg"
+            }
+          }
+        ]
+      }
+    },
+    "mentions": {
+      "ok": true,
+      "data": []
+    }
+  },
+  "site": {
+    "/": {
+      "status": 200,
+      "bytes": 230598
+    },
+    "/market": {
+      "status": 200,
+      "bytes": 623960
+    },
+    "/api/quotes": {
+      "status": 200,
+      "bytes": 4927
+    },
+    "/api/snapshot": {
+      "status": 200,
+      "bytes": 169234
+    },
+    "quotesFetchedAt": "2026-11-30T19:35:09.048Z",
+    "quotesNull": []
+  }
+}
