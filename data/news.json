@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:54:11Z",
+  "updatedAt": "2026-12-02T06:05:00Z",
   "items": [
     {
       "id": "2026-11-17-palm-falls-soyoil-crude",
@@ -1194,6 +1194,53 @@
         "trade"
       ],
       "region": "Индонезия"
+    },
+    {
+      "id": "2026-12-01-palm-slips-dalian-expiry",
+      "publishedAt": "2026-12-01",
+      "addedAt": "2026-12-02T06:05:00Z",
+      "title": "Пальмовое масло на BMD подешевело на 0,56% до 4 240 ринггит/т; экспорт Малайзии в ноябре упал на 9–13%",
+      "titleEn": "Palm oil slips 0.56% to 4,240 ringgit as Malaysia's November exports drop",
+      "summary": "Февральский контракт на Bursa Malaysia закрылся на 4 240 ринггит/т (−24) на фоне слабости пальмового олеина на Даляне и перед экспирацией декабрьского контракта. Экспорт Малайзии в ноябре снизился на 12,9% по AmSpec и на 9,2% по Intertek.",
+      "summaryEn": "The February contract on Bursa Malaysia closed down 24 ringgit at 4,240 ringgit/t, pressured by weaker Dalian palm olein and ahead of the December contract expiry. Malaysia's November exports fell 12.9% per AmSpec and 9.2% per Intertek.",
+      "titleUz": "Palma yogʻi BMDda 0,56% arzonlashib, tonnasiga 4 240 ringgitga tushdi; noyabrda Malayziya eksporti 9–13% kamaydi",
+      "summaryUz": "Bursa Malaysia’dagi fevral kontrakti tonnasiga 4 240 ringgitda (−24) yopildi: Dalyandagi palma oleinining zaifligi va dekabr kontrakti muddati tugashi arafasi taʼsir qildi. Malayziyaning noyabrdagi eksporti AmSpec maʼlumotiga koʻra 12,9%, Intertek maʼlumotiga koʻra 9,2% kamaydi.",
+      "titleKk": "Пальма майы BMD-де 0,56%-ға арзандап, тоннасы 4 240 ринггит болды; қарашада Малайзия экспорты 9–13%-ға төмендеді",
+      "summaryKk": "Bursa Malaysia-дағы ақпан келісімшарты тоннасына 4 240 ринггитпен (−24) жабылды: Далянь пальма олеинінің әлсіздігі және желтоқсан келісімшартының мерзімі аяқталуы алдындағы түзетулер әсер етті. Малайзияның қарашадағы экспорты AmSpec бойынша 12,9%-ға, Intertek бойынша 9,2%-ға төмендеді.",
+      "titleMs": "Minyak sawit BMD turun 0.56% ke 4,240 ringgit; eksport Malaysia November jatuh 9–13%",
+      "summaryMs": "Kontrak Februari di Bursa Malaysia ditutup 24 ringgit lebih rendah pada 4,240 ringgit/tan, ditekan olein sawit Dalian yang lemah dan menjelang tamat tempoh kontrak Disember. Eksport Malaysia November turun 12.9% menurut AmSpec dan 9.2% menurut Intertek.",
+      "originalTitle": "Palm oil slips as Dalian olein weakens, expiry nears",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40451548/palm-oil-slips-as-dalian-olein-weakens-expiry-nears",
+      "lang": "en",
+      "topics": [
+        "palm",
+        "trade"
+      ],
+      "region": "Малайзия"
+    },
+    {
+      "id": "2026-12-01-palm-steepest-monthly-decline",
+      "publishedAt": "2026-12-01",
+      "addedAt": "2026-12-02T06:05:00Z",
+      "title": "Пальмовое масло в Малайзии за ноябрь подешевело на 8,4% — максимальное месячное падение с апреля 2025 года",
+      "titleEn": "Malaysian palm oil heads for steepest monthly drop in 19 months",
+      "summary": "Фьючерсы на Bursa Malaysia упали на 8,4% за ноябрь на фоне рекордных запасов, слабого импортного спроса и снижения цен на энергоносители; февральский контракт 30 ноября — 4 286 ринггит/т. Bloomberg Intelligence ждёт пика запасов в ноябре выше рекордных 3,6 млн т октября.",
+      "summaryEn": "Bursa Malaysia palm oil futures fell 8.4% in November, the steepest monthly decline since April 2025, on record inventories, weak import demand and lower energy prices; February futures traded at 4,286 ringgit/t on Nov 30. Bloomberg Intelligence expects stocks to peak in November above October's record 3.6 Mt.",
+      "titleUz": "Malayziya palma yogʻi noyabrda 8,4% arzonlashdi — 2025-yil apreldan beri eng katta oylik pasayish",
+      "summaryUz": "Bursa Malaysia fyuchers narxlari noyabrda rekord zaxiralar, import talabining zaifligi va energiya narxlari pasayishi fonida 8,4% tushdi; 30-noyabrda fevral kontrakti tonnasiga 4 286 ringgit edi. Bloomberg Intelligence zaxiralar noyabrda oktabrdagi rekord 3,6 mln t dan oshib choʻqqiga chiqishini kutmoqda.",
+      "titleKk": "Малайзия пальма майы қарашада 8,4%-ға арзандады — 2025 жылғы сәуірден бергі ең үлкен айлық құлдырау",
+      "summaryKk": "Bursa Malaysia фьючерстері қарашада рекордтық қорлар, импорт сұранысының әлсіздігі және энергия бағасының төмендеуі аясында 8,4%-ға құлдырады; 30 қарашада ақпан келісімшарты тоннасына 4 286 ринггит болды. Bloomberg Intelligence қорлардың қарашада қазандағы рекордтық 3,6 млн т-дан асып, шарықтау шегіне жетуін күтеді.",
+      "titleMs": "Minyak sawit Malaysia rosot 8.4% pada November, penurunan bulanan paling tajam sejak April 2025",
+      "summaryMs": "Niaga hadapan Bursa Malaysia jatuh 8.4% pada November berikutan stok rekod, permintaan import yang lemah dan harga tenaga yang lebih rendah; kontrak Februari didagangkan pada 4,286 ringgit/tan pada 30 November. Bloomberg Intelligence menjangka stok memuncak pada November melebihi rekod 3.6 juta tan Oktober.",
+      "originalTitle": "Malaysian palm oil prices head for steepest monthly decline in 19 months",
+      "source": "UkrAgroConsult (Bloomberg)",
+      "url": "https://ukragroconsult.com/en/news/malaysian-palm-oil-prices-head-for-steepest-monthly-decline-in-19-months/",
+      "lang": "en",
+      "topics": [
+        "palm"
+      ],
+      "region": "Малайзия"
     }
   ]
 }
