@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T06:05:00Z",
+  "updatedAt": "2026-12-03T05:55:00Z",
   "items": [
     {
       "id": "2026-11-17-palm-falls-soyoil-crude",
@@ -744,171 +744,6 @@
       "addedAt": "2026-11-03T05:56:32Z"
     },
     {
-      "id": "2026-11-02-us-soy-sale-china-136kt",
-      "publishedAt": "2026-11-02",
-      "title": "USDA сообщил о продаже Китаю 136 тыс. т американской сои; фьючерсы CBOT снизились",
-      "summary": "По данным USDA, частный экспортёр продал Китаю 136 тыс. т сои урожая 2026/27. В понедельник днём ноябрьский контракт на сою снижался на 17¼ цента до $12,05 за бушель, соевое масло — на 90–100 пунктов.",
-      "titleEn": "USDA reports 136,000 t US soybean sale to China; CBOT futures fall",
-      "summaryEn": "USDA reported a private export sale of 136,000 t of 2026/27 soybeans to China. At midday Monday, November soybeans were down 17 1/4 cents at $12.05 a bushel and soyoil futures were 90-100 points lower.",
-      "titleUz": "USDA Xitoyga 136 ming t AQSh soyasi sotilganini maʼlum qildi; CBOT fyucherslari pasaydi",
-      "summaryUz": "USDA maʼlumotiga koʻra, xususiy eksportchi Xitoyga 2026/27 hosilidan 136 ming t soya sotdi. Dushanba kuni tushda noyabr soya kontrakti 17¼ sentga tushib, bushel uchun $12,05 boʻldi, soya yogʻi 90–100 punktga pasaydi.",
-      "titleKk": "USDA Қытайға 136 мың т АҚШ соясы сатылғанын хабарлады; CBOT фьючерстері төмендеді",
-      "summaryKk": "USDA деректері бойынша жеке экспорттаушы Қытайға 2026/27 өнімінен 136 мың т соя сатты. Дүйсенбі күні түсте қарашалық соя келісімшарты 17¼ центке төмендеп, бушеліне $12,05 болды, соя майы 90–100 пунктке арзандады.",
-      "titleMs": "USDA laporkan jualan 136,000 tan kacang soya AS ke China; niaga hadapan CBOT jatuh",
-      "summaryMs": "USDA melaporkan jualan eksport swasta 136,000 tan kacang soya 2026/27 ke China. Pada tengah hari Isnin, kacang soya November turun 17 1/4 sen kepada $12.05 sebusyel dan niaga hadapan minyak soya turun 90-100 mata.",
-      "originalTitle": "Soybeans Kicking Off November with Losses",
-      "source": "Barchart",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/soybeans-kicking-off-november-losses-181815873.html",
-      "lang": "en",
-      "topics": [
-        "soy",
-        "trade"
-      ],
-      "region": "США",
-      "addedAt": "2026-11-04T05:56:26Z"
-    },
-    {
-      "id": "2026-11-02-palm-slides-4650-oct-exports",
-      "publishedAt": "2026-11-02",
-      "title": "Пальмовое масло подешевело на 0,66% до RM4 650/т вслед за снижением индонезийских пошлин и нефти",
-      "summary": "Январский контракт BMD упал на 31 ринггит, до 4650 ринггитов ($1144,19) за тонну. По оценкам сюрвейеров, экспорт малайзийского пальмового масла в октябре вырос на 45,4–73,5% к сентябрю.",
-      "titleEn": "Palm slides 0.66% to RM4,650 on cheaper Indonesian exports, weak crude",
-      "summaryEn": "The January BMD contract fell 31 ringgit to 4,650 ringgit ($1,144.19) a ton. Cargo surveyors estimated Malaysian palm oil exports in October rose 45.4–73.5% from September.",
-      "titleUz": "Palma yogʻi Indoneziya bojlari va neft arzonlashi ortidan 0,66% ga, RM4 650/t gacha arzonladi",
-      "summaryUz": "BMD yanvar kontrakti 31 ringgitga, tonnasi 4650 ringgitgacha (1144,19 $) tushdi. Syurveyerlar baholashicha, Malayziya palma yogʻi eksporti oktabrda sentabrga nisbatan 45,4–73,5% oshgan.",
-      "titleKk": "Пальма майы Индонезия баждары мен мұнай арзандауынан кейін 0,66%-ға, RM4 650/т-ға дейін арзандады",
-      "summaryKk": "BMD қаңтар келісімшарты 31 ринггитке, тоннасы 4650 ринггитке ($1144,19) дейін төмендеді. Сюрвейерлердің бағалауынша, Малайзия пальма майының экспорты қазанда қыркүйекпен салыстырғанда 45,4–73,5%-ға өскен.",
-      "titleMs": "Sawit turun 0.66% kepada RM4,650/tan susulan kos eksport Indonesia lebih rendah, minyak mentah lemah",
-      "summaryMs": "Kontrak Januari BMD turun 31 ringgit kepada 4,650 ringgit (US$1,144.19) setan. Juruukur kargo menganggarkan eksport minyak sawit Malaysia pada Oktober naik 45.4–73.5% berbanding September.",
-      "originalTitle": "Palm slides on lower Indonesian export costs, weak crude, rising stockpiles",
-      "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40447044/palm-slides-on-lower-indonesian-export-costs-weak-crude-rising-stockpiles",
-      "lang": "en",
-      "topics": [
-        "palm",
-        "trade"
-      ],
-      "region": "Малайзия",
-      "addedAt": "2026-11-03T05:56:32Z"
-    },
-    {
-      "id": "2026-11-02-turkey-tmo-buys-18kt-sunoil",
-      "publishedAt": "2026-11-02",
-      "title": "Турецкая TMO купила около 18 тыс. т сырого подсолнечного масла по $1379–1399/т C&F",
-      "summary": "На тендере 2 ноября около 6 тыс. т куплено у Kadooglu Oil по $1399/т C&F и 12 тыс. т — у Aves примерно по $1379/т C&F. Поставка в два турецких порта с 11 ноября по 11 декабря.",
-      "titleEn": "Turkey's TMO buys about 18,000 t of crude sunflower oil at $1,379–1,399/t",
-      "summaryEn": "In the Nov. 2 tender, about 6,000 t were bought from Kadooglu Oil at $1,399/t C&F and 12,000 t from Aves at an estimated $1,379/t C&F, for delivery to two Turkish ports from Nov. 11 to Dec. 11.",
-      "titleUz": "Turkiyaning TMO kompaniyasi 1379–1399 $/t C&F narxda taxminan 18 ming t xom kungaboqar yogʻi sotib oldi",
-      "summaryUz": "2 noyabrdagi tenderda taxminan 6 ming t Kadooglu Oil kompaniyasidan 1399 $/t C&F, 12 ming t esa Aves kompaniyasidan taxminan 1379 $/t C&F narxda xarid qilindi. Yetkazib berish — 11 noyabrdan 11 dekabrgacha Turkiyaning ikki portiga.",
-      "titleKk": "Түркияның TMO компаниясы шамамен 18 мың т шикі күнбағыс майын $1379–1399/т C&F бағасымен сатып алды",
-      "summaryKk": "2 қарашадағы тендерде шамамен 6 мың т Kadooglu Oil-дан $1399/т C&F, ал 12 мың т Aves-тен шамамен $1379/т C&F бағасымен алынды. Жеткізу — 11 қарашадан 11 желтоқсанға дейін Түркияның екі портына.",
-      "titleMs": "TMO Turki beli kira-kira 18,000 tan minyak bunga matahari mentah pada US$1,379–1,399/tan C&F",
-      "summaryMs": "Dalam tender 2 November, kira-kira 6,000 tan dibeli daripada Kadooglu Oil pada US$1,399/tan C&F dan 12,000 tan daripada Aves pada anggaran US$1,379/tan C&F, untuk penghantaran ke dua pelabuhan Turki dari 11 November hingga 11 Disember.",
-      "originalTitle": "Turkey provisionally purchases around 18 thsd tons of sunflower oil in tender",
-      "source": "UkrAgroConsult",
-      "url": "https://ukragroconsult.com/en/news/turkey-provisionally-purchases-around-18-thsd-tons-of-sunflower-oil-in-tender/",
-      "lang": "en",
-      "topics": [
-        "sunflower",
-        "trade"
-      ],
-      "region": "Турция",
-      "addedAt": "2026-11-03T05:56:32Z"
-    },
-    {
-      "id": "2026-11-02-brent-falls-3pct-iran-talks",
-      "publishedAt": "2026-11-02",
-      "title": "Brent подешевела на 3,2% до $109,75 на переговорах о прекращении войны с Ираном",
-      "summary": "К 04:07 GMT в понедельник Brent упала на $3,68, до $109,75 за баррель, WTI — на 3,3%, до $100,69. По оценке аналитиков, при обострении в регионе Brent может снова подняться до $120.",
-      "titleEn": "Brent drops 3.2% to $109.75 as talks to end Iran war progress",
-      "summaryEn": "By 04:07 GMT on Monday Brent fell $3.68 to $109.75 a barrel and WTI 3.3% to $100.69. Analysts said Brent could rise to $120 again if regional tensions intensify.",
-      "titleUz": "Brent Eron bilan urushni toʻxtatish boʻyicha muzokaralar fonida 3,2% ga, 109,75 $ gacha arzonladi",
-      "summaryUz": "Dushanba kuni 04:07 GMT holatiga Brent 3,68 $ ga, barreli 109,75 $ gacha, WTI esa 3,3% ga, 100,69 $ gacha tushdi. Tahlilchilar fikricha, mintaqada keskinlik kuchaysa, Brent yana 120 $ gacha koʻtarilishi mumkin.",
-      "titleKk": "Brent Иранмен соғысты тоқтату жөніндегі келіссөздер аясында 3,2%-ға, $109,75-ке дейін арзандады",
-      "summaryKk": "Дүйсенбі күні 04:07 GMT-да Brent $3,68-ге, баррелі $109,75-ке, WTI 3,3%-ға, $100,69-ға дейін төмендеді. Сарапшылардың пікірінше, өңірде шиеленіс күшейсе, Brent қайтадан $120-ға дейін көтерілуі мүмкін.",
-      "titleMs": "Brent jatuh 3.2% kepada US$109.75 di tengah rundingan menamatkan perang Iran",
-      "summaryMs": "Setakat 04:07 GMT pada Isnin, Brent turun US$3.68 kepada US$109.75 setong dan WTI 3.3% kepada US$100.69. Penganalisis berkata Brent boleh naik semula ke US$120 jika ketegangan serantau meningkat.",
-      "originalTitle": "Crude oil prices fall more than 3% amid talks to end US-Iran war",
-      "source": "UkrAgroConsult (Censor.NET)",
-      "url": "https://ukragroconsult.com/en/news/crude-oil-prices-fall-more-than-3-amid-talks-to-end-us-iran-war/",
-      "lang": "en",
-      "topics": [
-        "biofuel"
-      ],
-      "addedAt": "2026-11-03T05:56:32Z"
-    },
-    {
-      "id": "2026-11-02-rhb-cpo-could-fall-4400",
-      "publishedAt": "2026-11-02",
-      "title": "RHB Research сменила прогноз по CPO на медвежий: фьючерсы могут упасть до RM4 400/т",
-      "summary": "По оценке RHB, после пробоя поддержки RM4 650/т ближайшая поддержка — RM4 500/т, при её пробое цены могут снизиться к RM4 400/т; сопротивление — RM4 750 и RM4 850/т.",
-      "titleEn": "RHB turns bearish on palm oil, sees futures falling to RM4,400/t",
-      "summaryEn": "RHB said that after prices broke RM4,650/t support, the nearest support is RM4,500/t and a break could take prices toward RM4,400/t; resistance is at RM4,750 and RM4,850/t.",
-      "titleUz": "RHB Research CPO boʻyicha prognozni pasayishga oʻzgartirdi: fyucherslar RM4 400/t gacha tushishi mumkin",
-      "summaryUz": "RHB baholashicha, RM4 650/t qoʻllab-quvvatlash darajasi buzilgach, eng yaqin qoʻllab-quvvatlash — RM4 500/t, u buzilsa narxlar RM4 400/t gacha tushishi mumkin; qarshilik — RM4 750 va RM4 850/t.",
-      "titleKk": "RHB Research CPO бойынша болжамды төмендеуге өзгертті: фьючерстер RM4 400/т-ға дейін түсуі мүмкін",
-      "summaryKk": "RHB бағалауынша, RM4 650/т қолдау деңгейі бұзылғаннан кейін ең жақын қолдау — RM4 500/т, ол бұзылса, бағалар RM4 400/т-ға дейін төмендеуі мүмкін; қарсылық — RM4 750 және RM4 850/т.",
-      "titleMs": "RHB Research beralih bearish terhadap MSM, niaga hadapan boleh jatuh ke RM4,400/tan",
-      "summaryMs": "Menurut RHB, selepas harga menembusi sokongan RM4,650/tan, sokongan terdekat ialah RM4,500/tan dan penembusannya boleh membawa harga ke RM4,400/tan; rintangan pada RM4,750 dan RM4,850/tan.",
-      "originalTitle": "Crude palm oil futures could fall to RM4,400 per ton",
-      "source": "UkrAgroConsult (Business Today)",
-      "url": "https://ukragroconsult.com/en/news/crude-palm-oil-futures-could-fall-to-rm4400-per-ton/",
-      "lang": "en",
-      "topics": [
-        "palm"
-      ],
-      "region": "Малайзия",
-      "addedAt": "2026-11-03T05:56:32Z"
-    },
-    {
-      "id": "2026-11-02-indonesia-nov-cpo-reference-price",
-      "publishedAt": "2026-11-02",
-      "title": "Индонезия снизила референсную цену CPO на ноябрь на 6,07%, до $978,90/т; пошлина — $124/т",
-      "summary": "Референсная цена на 1–30 ноября снижена на $63,25 с $1042,15/т в октябре. Экспортная пошлина составит $124/т, экспортный сбор — 12,5% референсной цены, или $122,36/т.",
-      "titleEn": "Indonesia cuts November CPO reference price 6.07% to $978.90/t",
-      "summaryEn": "The Nov 1–30 reference price is down $63.25 from $1,042.15/t in October. The export duty is set at $124/t and the export levy at 12.5% of the reference price, or $122.36/t.",
-      "titleUz": "Indoneziya noyabr uchun CPO referens narxini 6,07% ga, 978,90 $/t gacha pasaytirdi; boj — 124 $/t",
-      "summaryUz": "1–30 noyabr uchun referens narx oktabrdagi 1042,15 $/t dan 63,25 $ ga pasaytirildi. Eksport boji 124 $/t, eksport yigʻimi esa referens narxning 12,5% i, yaʼni 122,36 $/t ni tashkil etadi.",
-      "titleKk": "Индонезия қарашаға арналған CPO референттік бағасын 6,07%-ға, $978,90/т-ға дейін төмендетті; баж — $124/т",
-      "summaryKk": "1–30 қарашаға арналған референттік баға қазандағы $1042,15/т-дан $63,25-ке төмендетілді. Экспорттық баж $124/т, экспорттық алым референттік бағаның 12,5%-ы, яғни $122,36/т болады.",
-      "titleMs": "Indonesia turunkan harga rujukan MSM November 6.07% kepada US$978.90/tan; duti US$124/tan",
-      "summaryMs": "Harga rujukan bagi 1–30 November turun US$63.25 daripada US$1,042.15/tan pada Oktober. Duti eksport ditetapkan US$124/tan dan levi eksport 12.5% daripada harga rujukan, iaitu US$122.36/tan.",
-      "originalTitle": "Indonesia Cuts November 2026 CPO Reference Price 6.07% to US$978.90/MT, Sets Export Duty at US$124",
-      "source": "Palm Oil Magazine",
-      "url": "https://www.palmoilmagazine.com/cpo-price/2026/11/02/indonesia-cuts-november-2026-cpo-reference-price-6-07-to-us978-90-mt-sets-export-duty-at-us124/",
-      "lang": "en",
-      "topics": [
-        "palm",
-        "policy"
-      ],
-      "region": "Индонезия",
-      "addedAt": "2026-11-02T05:56:58Z"
-    },
-    {
-      "id": "2026-11-02-kazakhstan-sunseed-exports-china-sept",
-      "publishedAt": "2026-11-02",
-      "title": "Казахстан в сентябре втрое нарастил экспорт семян подсолнечника в Китай — до 9,1 тыс. т",
-      "summary": "Всего в сентябре экспортировано 9,2 тыс. т семян подсолнечника, доля Китая — 99% против 79% годом ранее. Производство подсолнечного масла всех видов выросло на 46,6%, до 55,7 тыс. т.",
-      "titleEn": "Kazakhstan triples September sunflower seed exports to China to 9,100 t",
-      "summaryEn": "Total sunflower seed exports reached 9,200 t in September, with China taking 99% versus 79% a year earlier. Output of all types of sunflower oil rose 46.6% to 55,700 t.",
-      "titleUz": "Qozogʻiston sentabrda Xitoyga kungaboqar urugʻi eksportini uch baravar, 9,1 ming t gacha oshirdi",
-      "summaryUz": "Sentabrda jami 9,2 ming t kungaboqar urugʻi eksport qilindi, Xitoy ulushi bir yil oldingi 79% ga nisbatan 99% ni tashkil etdi. Barcha turdagi kungaboqar yogʻi ishlab chiqarish 46,6% ga oshib, 55,7 ming t ga yetdi.",
-      "titleKk": "Қазақстан қыркүйекте Қытайға күнбағыс тұқымы экспортын үш есе, 9,1 мың т-ға дейін арттырды",
-      "summaryKk": "Қыркүйекте барлығы 9,2 мың т күнбағыс тұқымы экспортталды, Қытайдың үлесі бір жыл бұрынғы 79%-ға қарсы 99% болды. Күнбағыс майының барлық түрлерін өндіру 46,6%-ға өсіп, 55,7 мың т-ға жетті.",
-      "titleMs": "Kazakhstan tingkatkan eksport biji bunga matahari ke China tiga kali ganda kepada 9,100 tan pada September",
-      "summaryMs": "Jumlah eksport biji bunga matahari mencecah 9,200 tan pada September, dengan China mengambil 99% berbanding 79% setahun sebelumnya. Pengeluaran semua jenis minyak bunga matahari naik 46.6% kepada 55,700 tan.",
-      "originalTitle": "Kazakhstan triples sunflower seed exports to China in September",
-      "source": "UkrAgroConsult (APK News Kazakhstan)",
-      "url": "https://ukragroconsult.com/en/news/kazakhstan-triples-sunflower-seed-exports-to-china-in-september/",
-      "lang": "en",
-      "topics": [
-        "sunflower",
-        "trade"
-      ],
-      "region": "Казахстан",
-      "addedAt": "2026-11-02T05:56:58Z"
-    },
-    {
       "id": "2026-11-19-cpo-close-lower-dalian-soyoil",
       "publishedAt": "2026-11-19",
       "title": "Фьючерсы на CPO снизились: декабрьский контракт −RM44 до RM4 142/т, январский −RM48 до RM4 253/т",
@@ -1241,6 +1076,81 @@
         "palm"
       ],
       "region": "Малайзия"
+    },
+    {
+      "id": "2026-12-03-palm-jumps-3pct-ringgit-crude",
+      "publishedAt": "2026-12-03",
+      "title": "Пальмовое масло на BMD подорожало на 3,09% до 4 372 ринггит/т — максимум прироста за три недели",
+      "titleEn": "Palm oil jumps 3% on weaker ringgit, stronger crude",
+      "summary": "Февральский контракт на Bursa Malaysia вырос на 131 ринггит (3,09%) до 4 372 ринггит/т на фоне ослабления ринггита на 0,71% и роста нефти примерно на 1%. Экспорт Малайзии в ноябре снизился на 12,9% по AmSpec и на 9,2% по Intertek.",
+      "summaryEn": "The February contract on Bursa Malaysia rose 131 ringgit (3.09%) to 4,372 ringgit/t as the ringgit weakened 0.71% and crude gained about 1%. Malaysia's November exports fell 12.9% per AmSpec and 9.2% per Intertek.",
+      "titleUz": "Palma yogʻi BMDda 3,09% qimmatlashib, tonnasiga 4 372 ringgitga chiqdi — uch haftalik eng katta oʻsish",
+      "summaryUz": "Bursa Malaysia’dagi fevral kontrakti 131 ringgitga (3,09%) oshib, tonnasiga 4 372 ringgit boʻldi: ringgit 0,71% zaiflashdi, neft taxminan 1% koʻtarildi. Malayziyaning noyabrdagi eksporti AmSpec maʼlumotiga koʻra 12,9%, Intertek maʼlumotiga koʻra 9,2% kamaydi.",
+      "titleKk": "Пальма майы BMD-де 3,09%-ға қымбаттап, тоннасы 4 372 ринггит болды — үш аптадағы ең үлкен өсім",
+      "summaryKk": "Bursa Malaysia-дағы ақпан келісімшарты 131 ринггитке (3,09%) өсіп, тоннасы 4 372 ринггит болды: ринггит 0,71%-ға әлсіреді, мұнай шамамен 1%-ға өсті. Малайзияның қарашадағы экспорты AmSpec бойынша 12,9%-ға, Intertek бойынша 9,2%-ға төмендеді.",
+      "titleMs": "Minyak sawit melonjak 3.09% ke 4,372 ringgit/tan, kenaikan harian terbesar dalam tiga minggu",
+      "summaryMs": "Kontrak Februari di Bursa Malaysia naik 131 ringgit (3.09%) kepada 4,372 ringgit/tan apabila ringgit melemah 0.71% dan minyak mentah naik kira-kira 1%. Eksport Malaysia November turun 12.9% menurut AmSpec dan 9.2% menurut Intertek.",
+      "originalTitle": "Palm oil jumps on weaker ringgit, stronger crude oils",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40451840/palm-oil-jumps-on-weaker-ringgit-stronger-crude-oils",
+      "lang": "en",
+      "topics": [
+        "palm",
+        "trade"
+      ],
+      "region": "Малайзия",
+      "addedAt": "2026-12-03T05:55:00Z"
+    },
+    {
+      "id": "2026-12-02-india-palm-imports-15-month-high",
+      "publishedAt": "2026-12-02",
+      "title": "Импорт пальмового масла Индией в ноябре вырос до 974 тыс. т — максимум за 15 месяцев",
+      "titleEn": "India's November palm oil imports hit 15-month high at 974,000 t",
+      "summary": "По оценкам дилеров, Индия в ноябре импортировала 974 тыс. т пальмового масла (+11,4% к октябрю), 451 тыс. т соевого (−32%) и 115 тыс. т подсолнечного. Общий импорт растительных масел — 1,54 млн т (−12,5%).",
+      "summaryEn": "Dealers estimate India imported 974,000 t of palm oil in November (+11.4% m/m), 451,000 t of soyoil (−32%) and 115,000 t of sunflower oil. Total edible oil imports were 1.54 Mt (−12.5%).",
+      "titleUz": "Hindistonning noyabrdagi palma yogʻi importi 974 ming t gacha oshdi — 15 oydagi eng yuqori daraja",
+      "summaryUz": "Dilerlar baholashicha, Hindiston noyabrda 974 ming t palma yogʻi (oktabrga nisbatan +11,4%), 451 ming t soya yogʻi (−32%) va 115 ming t kungaboqar yogʻi import qildi. Oʻsimlik yogʻlarining umumiy importi — 1,54 mln t (−12,5%).",
+      "titleKk": "Үндістанның қарашадағы пальма майы импорты 974 мың т-ға дейін өсті — 15 айдағы ең жоғары деңгей",
+      "summaryKk": "Дилерлердің бағалауынша, Үндістан қарашада 974 мың т пальма майын (қазанға қарағанда +11,4%), 451 мың т соя майын (−32%) және 115 мың т күнбағыс майын импорттады. Өсімдік майларының жалпы импорты — 1,54 млн т (−12,5%).",
+      "titleMs": "Import minyak sawit India November naik ke 974,000 tan, tertinggi dalam 15 bulan",
+      "summaryMs": "Peniaga menganggarkan India mengimport 974,000 tan minyak sawit pada November (+11.4% bulan ke bulan), 451,000 tan minyak soya (−32%) dan 115,000 tan minyak bunga matahari. Jumlah import minyak makan ialah 1.54 juta tan (−12.5%).",
+      "originalTitle": "India's palm oil imports hit 15-month high in November as prices ease",
+      "source": "Business Standard (Reuters)",
+      "url": "https://www.business-standard.com/amp/economy/news/india-s-palm-oil-imports-hit-15-month-high-in-november-as-prices-ease-126120200674_1.html",
+      "lang": "en",
+      "topics": [
+        "palm",
+        "soy",
+        "sunflower",
+        "trade"
+      ],
+      "region": "Индия",
+      "addedAt": "2026-12-03T05:55:00Z"
+    },
+    {
+      "id": "2026-12-02-argentina-vegoil-output-oct",
+      "publishedAt": "2026-12-02",
+      "title": "Производство растительных масел в Аргентине в октябре снизилось на 2,6% до 979 тыс. т — впервые с февраля",
+      "titleEn": "Argentina's October vegetable oil output falls 2.6% y/y, first drop since February",
+      "summary": "Выпуск растительных масел в Аргентине в октябре упал на 2,6% г/г до 979 тыс. т; переработка подсолнечника — 411 тыс. т (−8,4%), подсолнечного масла — 186 тыс. т (−9,2%), соевого — 784 тыс. т (−1,4%). Запасы семян подсолнечника вне хозяйств на 1 ноября — 1,18 млн т (−34%).",
+      "summaryEn": "Argentina's vegetable oil output fell 2.6% y/y to 979,000 t in October; sunflower crush was 411,000 t (−8.4%), sunflower oil 186,000 t (−9.2%) and soyoil 784,000 t (−1.4%). Off-farm sunflower seed stocks on Nov 1 were 1.18 Mt (−34%).",
+      "titleUz": "Argentinada oktabrda oʻsimlik yogʻi ishlab chiqarish 2,6% kamayib, 979 ming t boʻldi — fevraldan beri birinchi marta",
+      "summaryUz": "Argentinada oktabrda oʻsimlik yogʻi ishlab chiqarish yillik hisobda 2,6% kamayib 979 ming t boʻldi; kungaboqar qayta ishlash — 411 ming t (−8,4%), kungaboqar yogʻi — 186 ming t (−9,2%), soya yogʻi — 784 ming t (−1,4%). 1-noyabrdagi xoʻjaliklardan tashqari kungaboqar urugʻi zaxiralari — 1,18 mln t (−34%).",
+      "titleKk": "Аргентинада қазанда өсімдік майы өндірісі 2,6%-ға азайып, 979 мың т болды — ақпаннан бергі алғашқы төмендеу",
+      "summaryKk": "Аргентинада қазанда өсімдік майы өндірісі жылдық есепте 2,6%-ға азайып, 979 мың т болды; күнбағыс өңдеу — 411 мың т (−8,4%), күнбағыс майы — 186 мың т (−9,2%), соя майы — 784 мың т (−1,4%). 1 қарашадағы шаруашылықтан тыс күнбағыс тұқымы қорлары — 1,18 млн т (−34%).",
+      "titleMs": "Pengeluaran minyak sayuran Argentina Oktober turun 2.6% kepada 979,000 tan, penurunan pertama sejak Februari",
+      "summaryMs": "Pengeluaran minyak sayuran Argentina pada Oktober turun 2.6% tahun ke tahun kepada 979,000 tan; pemprosesan biji bunga matahari 411,000 tan (−8.4%), minyak bunga matahari 186,000 tan (−9.2%) dan minyak soya 784,000 tan (−1.4%). Stok biji bunga matahari di luar ladang pada 1 November ialah 1.18 juta tan (−34%).",
+      "originalTitle": "Argentina’s vegetable oil production declines for the first time in eight months",
+      "source": "UkrAgroConsult (Argus Media)",
+      "url": "https://ukragroconsult.com/en/news/argentinas-vegetable-oil-production-declines-for-the-first-time-in-eight-months/",
+      "lang": "en",
+      "topics": [
+        "sunflower",
+        "soy",
+        "trade"
+      ],
+      "region": "Аргентина",
+      "addedAt": "2026-12-03T05:55:00Z"
     }
   ]
 }
