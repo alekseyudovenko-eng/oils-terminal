@@ -6,6 +6,8 @@ import QuoteTicker from '@/components/QuoteTicker';
 import Hero from '@/components/Hero';
 import QuotesTable from '@/components/QuotesTable';
 import NewsList from '@/components/NewsList';
+import NewsPanel from '@/components/NewsPanel';
+import { SENTIMENT } from '@/lib/dict-sentiment';
 import Section from '@/components/Section';
 import Notice from '@/components/Notice';
 import PriceChart from '@/components/PriceChart';
@@ -66,21 +68,22 @@ export default async function OverviewPage() {
             <QuotesTable quotes={quotes.quotes} />
           </Section>
           <RegionBlock data={region} lang={lang} />
-          <div className="py-8"><SubscribeForm lang={lang} source="home" compact /></div>
+          <div className="pt-8 pb-8 lg:pb-0"><SubscribeForm lang={lang} source="home" compact /></div>
         </div>
 
-        <div className="min-w-0">
+        <div className="min-w-0 flex flex-col">
         <MpobCard data={mpob} lang={lang} nextDate={nextMpob} />
         <MarketCalendar lang={lang} />
         <Section
           id="news"
+          className="lg:flex-1 lg:min-h-0 lg:flex lg:flex-col lg:pb-6"
           title={t.overview.news}
           note={feed.curated
             ? <>{t.overview.newsCurated}{feed.updatedAt && fill(t.overview.newsUpdated, { time: fmtTimeUtc(feed.updatedAt, lang) })}.</>
             : t.overview.newsAuto}
           action={<Link href={localePath(lang, '/market#news')} className="text-sm text-ink-2 hover:text-gold underline underline-offset-2">{t.overview.allNews}</Link>}
         >
-          <NewsList news={feed.items} limit={12} />
+          <NewsPanel t={SENTIMENT[lang]}><NewsList news={feed.items} limit={40} /></NewsPanel>
           <p className="mt-4 text-sm text-ink-2">
             {t.footer.telegram.split('{link}')[0]}
             <a href={tgUrl("news")} target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-gold">@oilpalm</a>

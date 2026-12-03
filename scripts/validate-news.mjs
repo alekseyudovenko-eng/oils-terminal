@@ -37,6 +37,9 @@ for (const [i, n] of (data.items || []).entries()) {
   }
   if (isNaN(Date.parse(n.addedAt))) errors.push(`${at}: addedAt — не дата`);
   if (!['ru', 'en'].includes(n.lang)) errors.push(`${at}: lang должен быть ru или en`);
+  if (n.sentiment !== undefined && !['bullish', 'bearish', 'neutral'].includes(n.sentiment)) {
+    errors.push(`${at}: sentiment — bullish, bearish или neutral`);
+  }
   if (!Array.isArray(n.topics) || n.topics.length === 0 || n.topics.some(t => !TOPICS.has(t))) {
     errors.push(`${at}: topics — непустой массив из ${[...TOPICS].join(', ')}`);
   }

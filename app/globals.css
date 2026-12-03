@@ -51,3 +51,12 @@ body {
 }
 
 .num { font-variant-numeric: tabular-nums lining-nums; }
+
+/* Новости на главной: прокручиваемый список и фильтр по оценке. */
+.news-scroll-inner { scrollbar-width: thin; scrollbar-color: var(--rule) transparent; -webkit-overflow-scrolling: touch; }
+.news-scroll-inner::-webkit-scrollbar { width: 6px; }
+.news-scroll-inner::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
+.news-scroll-inner::-webkit-scrollbar-thumb:hover { background: var(--ink-3); }
+.news-scroll-inner[data-filter="bullish"] li:not([data-s="bullish"]),
+.news-scroll-inner[data-filter="bearish"] li:not([data-s="bearish"]),
+.news-scroll-inner[data-filter="neutral"] li:not([data-s="neutral"]) { display: none; }
