@@ -1,6 +1,6 @@
 // /api/stocks — запись текущих остатков на конец месяца (только открытые публичные релизы).
 // POST, доступ: CRON_SECRET. Тело JSON (один объект или массив):
-// { "country": "ID", "oil": "palm", "month": "2026-09", "stocks_t": 2210000, "source": "GAPKI",
+// { "country": "ID", "oil": "palm", "month": "2026-09", "stocks_t": 1000000, "source": "GAPKI",
 //   "source_url": "https://…", "released_on": "2026-11-09", "note": "…" }
 import { NextResponse } from 'next/server';
 import { revalidateTag } from 'next/cache';
