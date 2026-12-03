@@ -10,6 +10,9 @@ import PsdExplorer from '@/components/PsdExplorer';
 import RegionalBalances from '@/components/RegionalBalances';
 import QuickCards from '@/components/QuickCards';
 import MarketCharts from '@/components/MarketCharts';
+import PalmStocks from '@/components/PalmStocks';
+import { buildPalmStocks } from '@/lib/palm-stocks';
+import { STOCKS } from '@/lib/dict-stocks';
 import { getPriceHistory } from '@/lib/price-history';
 import { INSTRUMENTS } from '@/lib/instruments';
 import { instText } from '@/lib/quote-i18n';
@@ -43,7 +46,7 @@ export function generateMetadata(): Metadata {
   };
 }
 
-const ANCHORS = ['prices', 'charts', 'spreads', 'usda', 'regions'] as const;
+const ANCHORS = ['prices', 'charts', 'stocks', 'spreads', 'usda', 'regions'] as const;
 const CHART_SET = ['fcpo', 'dce_olein', 'zl', 'brent', 'usdmyr'];
 
 export default async function MarketPage() {
@@ -53,6 +56,8 @@ export default async function MarketPage() {
   const news = feed.items;
   const views = buildPsdView(psd.rows, lang).map(v => ({ ...v, label: t.psd.oils[v.id] }));
   const q2 = QUICK[lang];
+  const st = STOCKS[lang];
+  const stocks = buildPalmStocks(psd.rows, lang);
   const series = CHART_SET.map((id, i) => {
     const inst = INSTRUMENTS.find(z => z.id === id)!;
     const it = instText(t, inst);
@@ -72,7 +77,7 @@ export default async function MarketPage() {
       <nav aria-label={m.onPage} className="border-b border-rule bg-panel">
         <ul className="mx-auto max-w-page px-4 sm:px-6 flex gap-5 overflow-x-auto text-sm py-2.5">
           {ANCHORS.map(a => (
-            <li key={a}><a href={`#${a}`} className="text-ink-2 hover:text-ink whitespace-nowrap">{a === 'charts' ? q2.anchor : m.anchors[a as Exclude<typeof a, 'charts'>]}</a></li>
+            <li key={a}><a href={`#${a}`} className="text-ink-2 hover:text-ink whitespace-nowrap">{a === 'charts' ? q2.anchor : a === 'stocks' ? st.anchor : m.anchors[a as Exclude<typeof a, 'charts' | 'stocks'>]}</a></li>
           ))}
         </ul>
       </nav>
@@ -92,6 +97,14 @@ export default async function MarketPage() {
             <MarketCharts series={series} locale={INTL[lang]} labels={{ ...EXTRA[lang].chart }} />
           </Section>
         )}
+
+        <Section
+          id="stocks"
+          title={st.title}
+          note={<>{st.note} {st.source}{psd.updatedAt && `. ${st.updated}: ${fmtDay(psd.updatedAt, lang)}`}.</>}
+        >
+          {stocks.markets.length > 0 ? <PalmStocks data={stocks} lang={lang} t={st} /> : <Notice>{st.empty}</Notice>}
+        </Section>
 
         <Section id="spreads" title={m.anchors.spreads} note={m.spreadsNote}>
           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
