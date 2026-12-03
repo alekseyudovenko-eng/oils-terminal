@@ -7,6 +7,8 @@ import { getRssNews } from './news-rss';
 
 export type Topic = 'palm' | 'soy' | 'sunflower' | 'rapeseed' | 'biofuel' | 'policy' | 'trade';
 
+export type Sentiment = 'bullish' | 'bearish' | 'neutral';
+
 export type NewsItem = {
   title: string;          // заголовок на русском
   titleEn?: string;       // короткий заголовок на английском (Daily Snapshot, дайджест в Telegram)
@@ -21,6 +23,7 @@ export type NewsItem = {
   lang: 'ru' | 'en';      // язык первоисточника
   topics: Topic[];
   originalTitle?: string; // заголовок первоисточника, если он не на русском
+  sentiment?: Sentiment;  // влияние на рынок растительных масел: bullish (рост цен), bearish (снижение), neutral
   region?: string;        // страна или регион, если новость о конкретном рынке
 };
 

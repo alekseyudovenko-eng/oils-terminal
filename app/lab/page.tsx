@@ -7,12 +7,12 @@ import forecast from '@/data/forecast.json';
 import forecastI18n from '@/data/forecast.i18n.json';
 import PalmStocks from '@/components/PalmStocks';
 import CurrentStocks from '@/components/CurrentStocks';
-import Notice from '@/components/Notice';
 import { getPsd } from '@/lib/psd';
 import { getCurrentStocks } from '@/lib/stocks-current';
-import { buildPalmStocks } from '@/lib/palm-stocks';
+import { buildStocks } from '@/lib/stocks';
 import { STOCKS } from '@/lib/dict-stocks';
-import { fmtInt, fmtLongDate } from '@/lib/format';
+import { CUR_STOCKS } from '@/lib/dict-stocks-current';
+import { fmtInt } from '@/lib/format';
 import { fill } from '@/lib/dict';
 import { INTL, type Locale } from '@/lib/i18n';
 import { getLabDict, overlay, monthLabel } from '@/lib/lab-i18n';
@@ -94,7 +94,8 @@ export default async function LabPage() {
   const { lang, L } = getLabDict();
   const [psd, curStocks] = await Promise.all([getPsd(), getCurrentStocks()]);
   const st = STOCKS[lang];
-  const stocks = buildPalmStocks(psd.rows, lang);
+  const stocks = buildStocks(psd.rows, lang);
+  const ct = CUR_STOCKS[lang];
   const F: FC = lang === 'ru' ? BASE : overlay(BASE, (forecastI18n as Record<string, unknown>)[lang]);
   if (lang !== 'ru') F.elNino = { ...F.elNino, rows: F.elNino.rows.map(r => ({ ...r, start: monthLabel(r.start, lang, false) })) };
   const { n: fmtInt, usd, pct, date, dec } = fmtFor(lang, F);
@@ -148,16 +149,12 @@ export default async function LabPage() {
         </section>
 
         {/* Остатки пальмового масла: текущие (MPOB, GAPKI) и на конец сезона (USDA). Только Lab, не на публичном сайте. */}
-        <Section
-          id="stocks"
-          title={st.title}
-          note={<>{st.note} {st.source}{psd.updatedAt && `. ${st.updated}: ${fmtLongDate(psd.updatedAt, lang)}`}.</>}
-        >
-          <h3 className="font-cond text-lg font-semibold mb-1">{st.curTitle}</h3>
-          <p className="text-sm text-ink-2 mb-3 max-w-[75ch]">{st.curNote}</p>
-          <CurrentStocks rows={curStocks} names={Object.fromEntries(stocks.markets.map(x => [x.id, x.name]))} lang={lang} t={st} />
-          <h3 className="font-cond text-lg font-semibold mt-8 mb-3">{st.seasonTitle}</h3>
-          {stocks.markets.length > 0 ? <PalmStocks data={stocks} lang={lang} t={st} /> : <Notice>{st.empty}</Notice>}
+        <Section id="stocks" title={st.title} note={st.note}>
+          <h3 className="font-cond text-lg font-semibold mb-1">{ct.curTitle}</h3>
+          <p className="text-sm text-ink-2 mb-3 max-w-[75ch]">{ct.curNote}</p>
+          <CurrentStocks rows={curStocks} lang={lang} t={ct} />
+          <h3 className="font-cond text-lg font-semibold mt-8 mb-3">{st.anchor} · USDA</h3>
+          <PalmStocks cards={stocks.cards} world={stocks.world} lang={lang} t={st} />
         </Section>
 
         {F.horizons.map(h => (

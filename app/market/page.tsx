@@ -8,6 +8,7 @@ import SpreadsTable from '@/components/SpreadsTable';
 import Sparkline from '@/components/Sparkline';
 import PsdExplorer from '@/components/PsdExplorer';
 import RegionalBalances from '@/components/RegionalBalances';
+import { getCno } from '@/lib/cno';
 import QuickCards from '@/components/QuickCards';
 import MarketCharts from '@/components/MarketCharts';
 import { getPriceHistory } from '@/lib/price-history';
@@ -47,7 +48,7 @@ const ANCHORS = ['prices', 'charts', 'spreads', 'usda', 'regions'] as const;
 const CHART_SET = ['fcpo', 'dce_olein', 'zl', 'brent', 'usdmyr'];
 
 export default async function MarketPage() {
-  const [quotes, feed, psd, pogoHistory, ...hists] = await Promise.all([getQuotes(), getNewsFeed(), getPsd(), getHistory('pogo'), ...CHART_SET.map(getPriceHistory)]);
+  const [quotes, feed, psd, pogoHistory, cno, ...hists] = await Promise.all([getQuotes(), getNewsFeed(), getPsd(), getHistory('pogo'), getCno(), ...CHART_SET.map(getPriceHistory)]);
   const { lang, t } = getDict();
   const m = t.market;
   const news = feed.items;
@@ -84,8 +85,8 @@ export default async function MarketPage() {
 
         <Section id="prices" title={m.anchors.prices} note={m.pricesNote}>
           {quotes.error && <Notice>{t.quotes.unavailable}</Notice>}
-          <QuotesTable quotes={quotes.quotes} />
-        </Section>
+          <QuotesTable quotes={quotes.quotes} cno={cno} />
+                  </Section>
 
         {series.length > 0 && (
           <Section id="charts" title={q2.chartsTitle} note={q2.chartsNote}>

@@ -1,9 +1,8 @@
 // Текущие остатки на конец месяца: последнее значение, изменение к прошлому месяцу, источник и дата.
 import { fmtInt, fmtSigned } from '@/lib/format';
 import type { Locale } from '@/lib/i18n';
-import type { StocksText } from '@/lib/dict-stocks';
+import type { CurStocksText } from '@/lib/dict-stocks-current';
 import type { CurrentStock } from '@/lib/stocks-current';
-import { STOCK_MARKETS } from '@/lib/palm-stocks';
 
 const CUR_MARKETS = ['MY', 'ID', 'IN', 'CN'];
 
@@ -16,14 +15,14 @@ function Bars({ values }: { values: number[] }) {
   );
 }
 
-export default function CurrentStocks({ rows, names, lang, t }: { rows: CurrentStock[]; names: Record<string, string>; lang: Locale; t: StocksText }) {
+export default function CurrentStocks({ rows, lang, t }: { rows: CurrentStock[]; lang: Locale; t: CurStocksText }) {
   const month = (m: string) => new Date(m + 'T00:00:00Z').toLocaleDateString(lang === 'ru' ? 'ru-RU' : lang === 'en' ? 'en-GB' : lang === 'ms' ? 'ms-MY' : lang === 'uz' ? 'uz-UZ' : 'kk-KZ', { month: 'long', year: 'numeric', timeZone: 'UTC' });
   return (
     <ul className="grid gap-3 grid-cols-2 lg:grid-cols-4">
       {CUR_MARKETS.map(id => {
         const mine = rows.filter(r => r.country === id).sort((a, b) => a.month.localeCompare(b.month));
         const last = mine[mine.length - 1], prev = mine[mine.length - 2];
-        const name = names[id] ?? STOCK_MARKETS.find(m => m.id === id)?.usda ?? id;
+        const name = t.names[id] ?? id;
         const d = last && prev ? ((last.stocks_t - prev.stocks_t) / prev.stocks_t) * 100 : null;
         return (
           <li key={id} className="rounded border border-rule bg-panel p-3">
