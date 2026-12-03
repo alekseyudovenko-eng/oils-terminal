@@ -11,6 +11,8 @@ const config: Config = {
         rule: 'var(--rule)',
         gold: { DEFAULT: 'var(--gold)', soft: 'var(--gold-soft)' },
         up: 'var(--up)',
+        'stock-high': { DEFAULT: 'var(--stock-high)', soft: 'var(--stock-high-soft)' },
+        'stock-low': { DEFAULT: 'var(--stock-low)', soft: 'var(--stock-low-soft)' },
         down: 'var(--down)',
         band: { DEFAULT: 'var(--band)', text: 'var(--band-text)', muted: 'var(--band-muted)' },
       },

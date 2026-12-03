@@ -60,3 +60,11 @@ body {
 .news-scroll-inner[data-filter="bullish"] li:not([data-s="bullish"]),
 .news-scroll-inner[data-filter="bearish"] li:not([data-s="bearish"]),
 .news-scroll-inner[data-filter="neutral"] li:not([data-s="neutral"]) { display: none; }
+
+/* Остатки: высокие и низкие запасы (нейтральные цвета, не путать с ростом/падением цены) */
+:root {
+  --stock-high: #c2410c;
+  --stock-high-soft: #fde8da;
+  --stock-low: #1d5fa8;
+  --stock-low-soft: #dbe8f7;
+}
