@@ -9,9 +9,7 @@ import Sparkline from '@/components/Sparkline';
 import PsdExplorer from '@/components/PsdExplorer';
 import RegionalBalances from '@/components/RegionalBalances';
 import PalmStocks from '@/components/PalmStocks';
-import CnoCard from '@/components/CnoCard';
 import { getCno } from '@/lib/cno';
-import { CNO } from '@/lib/dict-cno';
 import { buildStocks } from '@/lib/stocks';
 import { STOCKS } from '@/lib/dict-stocks';
 import QuickCards from '@/components/QuickCards';
@@ -92,9 +90,8 @@ export default async function MarketPage() {
 
         <Section id="prices" title={m.anchors.prices} note={m.pricesNote}>
           {quotes.error && <Notice>{t.quotes.unavailable}</Notice>}
-          <QuotesTable quotes={quotes.quotes} />
-          {cno && <CnoCard cno={cno} lang={lang} t={CNO[lang]} />}
-        </Section>
+          <QuotesTable quotes={quotes.quotes} cno={cno} />
+                  </Section>
 
         {series.length > 0 && (
           <Section id="charts" title={q2.chartsTitle} note={q2.chartsNote}>
