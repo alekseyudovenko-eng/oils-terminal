@@ -9,6 +9,9 @@ import Sparkline from '@/components/Sparkline';
 import PsdExplorer from '@/components/PsdExplorer';
 import RegionalBalances from '@/components/RegionalBalances';
 import PalmStocks from '@/components/PalmStocks';
+import CnoCard from '@/components/CnoCard';
+import { getCno } from '@/lib/cno';
+import { CNO } from '@/lib/dict-cno';
 import { buildStocks } from '@/lib/stocks';
 import { STOCKS } from '@/lib/dict-stocks';
 import QuickCards from '@/components/QuickCards';
@@ -50,7 +53,7 @@ const ANCHORS = ['prices', 'charts', 'stocks', 'spreads', 'usda', 'regions'] as 
 const CHART_SET = ['fcpo', 'dce_olein', 'zl', 'brent', 'usdmyr'];
 
 export default async function MarketPage() {
-  const [quotes, feed, psd, pogoHistory, ...hists] = await Promise.all([getQuotes(), getNewsFeed(), getPsd(), getHistory('pogo'), ...CHART_SET.map(getPriceHistory)]);
+  const [quotes, feed, psd, pogoHistory, cno, ...hists] = await Promise.all([getQuotes(), getNewsFeed(), getPsd(), getHistory('pogo'), getCno(), ...CHART_SET.map(getPriceHistory)]);
   const { lang, t } = getDict();
   const m = t.market;
   const news = feed.items;
@@ -90,6 +93,7 @@ export default async function MarketPage() {
         <Section id="prices" title={m.anchors.prices} note={m.pricesNote}>
           {quotes.error && <Notice>{t.quotes.unavailable}</Notice>}
           <QuotesTable quotes={quotes.quotes} />
+          {cno && <CnoCard cno={cno} lang={lang} t={CNO[lang]} />}
         </Section>
 
         {series.length > 0 && (
