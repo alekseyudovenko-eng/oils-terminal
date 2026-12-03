@@ -31,3 +31,19 @@ alter table public.price_snapshots enable row level security;
 -- indonesia_official_rates) сайтом больше не используются. Удалить их можно позже,
 -- когда убедитесь, что они не нужны:
 --   drop table if exists public.market_data, public.market_prices, public.balance_sheet;
+
+-- Текущие остатки на конец месяца по странам (публичные релизы MPOB, GAPKI и др.), тонны.
+-- Заполняет /api/stocks (POST, CRON_SECRET). Только открытые источники; source_url обязателен.
+create table if not exists public.stocks_current (
+  country     text    not null,            -- MY, ID, IN, CN ...
+  oil         text    not null default 'palm',
+  month       date    not null,            -- первое число месяца, на конец которого остатки
+  stocks_t    numeric not null,
+  source      text    not null,            -- MPOB, GAPKI, ...
+  source_url  text    not null,
+  released_on date,
+  note        text,
+  updated_at  timestamptz not null default now(),
+  primary key (country, oil, month)
+);
+alter table public.stocks_current enable row level security;

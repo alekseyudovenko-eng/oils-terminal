@@ -11,6 +11,8 @@ import RegionalBalances from '@/components/RegionalBalances';
 import QuickCards from '@/components/QuickCards';
 import MarketCharts from '@/components/MarketCharts';
 import PalmStocks from '@/components/PalmStocks';
+import CurrentStocks from '@/components/CurrentStocks';
+import { getCurrentStocks } from '@/lib/stocks-current';
 import { buildPalmStocks } from '@/lib/palm-stocks';
 import { STOCKS } from '@/lib/dict-stocks';
 import { getPriceHistory } from '@/lib/price-history';
@@ -50,7 +52,7 @@ const ANCHORS = ['prices', 'charts', 'stocks', 'spreads', 'usda', 'regions'] as 
 const CHART_SET = ['fcpo', 'dce_olein', 'zl', 'brent', 'usdmyr'];
 
 export default async function MarketPage() {
-  const [quotes, feed, psd, pogoHistory, ...hists] = await Promise.all([getQuotes(), getNewsFeed(), getPsd(), getHistory('pogo'), ...CHART_SET.map(getPriceHistory)]);
+  const [quotes, feed, psd, curStocks, pogoHistory, ...hists] = await Promise.all([getQuotes(), getNewsFeed(), getPsd(), getCurrentStocks(), getHistory('pogo'), ...CHART_SET.map(getPriceHistory)]);
   const { lang, t } = getDict();
   const m = t.market;
   const news = feed.items;
@@ -103,6 +105,10 @@ export default async function MarketPage() {
           title={st.title}
           note={<>{st.note} {st.source}{psd.updatedAt && `. ${st.updated}: ${fmtDay(psd.updatedAt, lang)}`}.</>}
         >
+          <h3 className="font-cond text-lg font-semibold mb-1">{st.curTitle}</h3>
+          <p className="text-sm text-ink-2 mb-3 max-w-[75ch]">{st.curNote}</p>
+          <CurrentStocks rows={curStocks} names={Object.fromEntries(stocks.markets.map(x => [x.id, x.name]))} lang={lang} t={st} />
+          <h3 className="font-cond text-lg font-semibold mt-8 mb-3">{st.seasonTitle}</h3>
           {stocks.markets.length > 0 ? <PalmStocks data={stocks} lang={lang} t={st} /> : <Notice>{st.empty}</Notice>}
         </Section>
 
