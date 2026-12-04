@@ -6,6 +6,7 @@ import { isCronAuthorized } from '@/lib/auth';
 import { caller, lastSentAt, markSentToday } from '@/lib/once-a-day';
 import { escapeHtml, sendTelegramMessage } from '@/lib/telegram';
 import { htmlToVkText, postToVk, vkConfigured } from '@/lib/vk';
+import { siteUrl, tgFrom } from '@/lib/links';
 import { getAddedSince } from '@/lib/news';
 import { MAX_POSTS_PER_DAY, channelPostsToday, isWeekendMsk } from '@/lib/channel-schedule';
 
@@ -65,7 +66,7 @@ export async function GET(request: Request) {
     message += `<i>${escapeHtml(item.titleEn ? sourceEn(item.source) : item.source)}</i>\n\n`;
   }
   if (fresh.length > news.length) message += `…and ${fresh.length - news.length} more on the website.\n\n`;
-  message += `🔗 <a href="${escapeHtml(SITE_URL + '/en/market#news')}">All news and market indicators</a>`;
+  message += `🔗 <a href="${escapeHtml(siteUrl('telegram', 'news_digest', '/en/market', 'news'))}">All news and market indicators</a>`;
 
   const sent = await sendTelegramMessage(message);
   if (sent) await markSentToday('news-digest', via);
@@ -73,7 +74,7 @@ export async function GET(request: Request) {
   // ВКонтакте: копия дайджеста, только если он ушёл в Telegram (тот же лимит и та же сетка)
   let vk = vkConfigured() ? 'skipped' : 'not configured';
   if (sent && vkConfigured()) {
-    const v = await postToVk(htmlToVkText(message) + '\n📣 Telegram: https://t.me/oilpalm', { fallbackLink: SITE_URL + '/en/market#news' });
+    const v = await postToVk(htmlToVkText(message) + `\n📣 Telegram: ${tgFrom('vk', 'news_digest')}`, { fallbackLink: siteUrl('vk', 'news_digest', '/en/market', 'news') });
     vk = v.ok ? `posted ${v.url}` : `error: ${v.error}`;
     console.log('news-digest vk:', vk);
   }

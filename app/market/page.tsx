@@ -20,6 +20,7 @@ import { INTL } from '@/lib/i18n';
 import Section from '@/components/Section';
 import Notice from '@/components/Notice';
 import SubscribeForm from '@/components/SubscribeForm';
+import SnapshotPromo from '@/components/SnapshotPromo';
 import MarketCalendar from '@/components/MarketCalendar';
 import { getQuotes } from '@/lib/quotes';
 import { getNewsFeed } from '@/lib/news';
@@ -122,6 +123,7 @@ export default async function MarketPage() {
           <RegionalBalances lang={lang} t={t.regional} />
         </Section>
 
+        <SnapshotPromo lang={lang} page="market" />
         <MarketCalendar lang={lang} days={45} max={14} />
         <div className="py-8"><SubscribeForm lang={lang} source="market" /></div>
       </main>

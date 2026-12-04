@@ -6,7 +6,7 @@
 // X: через Metricool, если METRICOOL_X=1 (аккаунт X должен быть подключён к бренду в Metricool).
 // ВКонтакте (https://vk.ru/public156172373): если задан VK_GROUP_TOKEN (см. lib/vk.ts).
 import { NextResponse } from 'next/server';
-import { siteUrl } from '@/lib/links';
+import { siteUrl, tgFrom } from '@/lib/links';
 import { isCronAuthorized } from '@/lib/auth';
 import { alreadySentToday, caller, markSentToday } from '@/lib/once-a-day';
 import { isWeekendMsk } from '@/lib/channel-schedule';
@@ -113,7 +113,7 @@ export async function GET(request: Request) {
     const text =
       `IMA Daily Snapshot · ${dateRu}\n${titleRu}\n\n${leadRu.join('\n')}` +
       (top.length ? `\n\n📰 Главное\n${top.join('\n')}` : '') +
-      `\n\n🔗 ${siteUrl('vk', 'daily_snapshot', '/market', 'prices')} — цены и новости рынка растительных масел\n📣 Telegram: https://t.me/oilpalm\n\n#пальмовоемасло #растительныемасла`;
+      `\n\n🔗 ${siteUrl('vk', 'daily_snapshot', '/market', 'prices')} — цены и новости рынка растительных масел\n📣 Telegram: ${tgFrom('vk', 'daily_snapshot')}\n\n#пальмовоемасло #растительныемасла`;
     const r = await postToVk(text, { png, filename: `IMA_Daily_Snapshot_${date}.png`, fallbackLink: `${SITE_URL}/snapshot/${date}` });
     vkOk = r.ok;
     vk = r.ok ? `posted ${r.url}${r.photo ? '' : ' (без картинки' + (r.error ? ': ' + r.error : '') + ')'}` : `error: ${r.error}`;

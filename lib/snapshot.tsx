@@ -91,7 +91,7 @@ const ORANGE = '#fb8b1e', UP = '#4ade80', DOWN = '#ff5a4f', MUTED = '#9a9a9a', D
 
 // Шрифт Inter (латиница). Если CDN недоступен — картинка рисуется шрифтом по умолчанию.
 const FONT_BASE = 'https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.16/files/inter-latin';
-async function loadFonts() {
+export async function loadFonts() {
   const weights = [400, 600, 700, 800] as const;
   try {
     const data = await Promise.all(weights.map(async w => {

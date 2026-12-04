@@ -8,6 +8,6 @@ export async function GET() {
   const { image } = await renderSnapshot();
   const png = await image.arrayBuffer();
   return new Response(png, {
-    headers: { 'Content-Type': 'image/png', 'Cache-Control': 'public, max-age=300' },
+    headers: { 'Content-Type': 'image/png', 'Cache-Control': 'public, max-age=300, s-maxage=900, stale-while-revalidate=3600' },
   });
 }
