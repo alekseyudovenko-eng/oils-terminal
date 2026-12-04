@@ -17,6 +17,8 @@ import RegionBlock from '@/components/RegionBlock';
 import SubscribeForm from '@/components/SubscribeForm';
 import TelegramCta from '@/components/TelegramCta';
 import SnapshotPromo from '@/components/SnapshotPromo';
+import JsonLd from '@/components/JsonLd';
+import { homeJsonLd } from '@/lib/jsonld';
 import { tgUrl } from '@/lib/links';
 import { getPriceHistory } from '@/lib/price-history';
 import { getMpobLatest, getRegionTrade } from '@/lib/market-cards';
@@ -51,6 +53,7 @@ export default async function OverviewPage() {
 
   return (
     <>
+      <JsonLd data={homeJsonLd(quotes.fetchedAt)} />
       <SiteHeader active="overview" />
       <QuoteTicker data={quotes} />
       <Hero data={quotes} />

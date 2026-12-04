@@ -21,6 +21,8 @@ import Section from '@/components/Section';
 import Notice from '@/components/Notice';
 import SubscribeForm from '@/components/SubscribeForm';
 import SnapshotPromo from '@/components/SnapshotPromo';
+import JsonLd from '@/components/JsonLd';
+import { marketJsonLd } from '@/lib/jsonld';
 import MarketCalendar from '@/components/MarketCalendar';
 import { getQuotes } from '@/lib/quotes';
 import { getNewsFeed } from '@/lib/news';
@@ -68,6 +70,7 @@ export default async function MarketPage() {
 
   return (
     <>
+      <JsonLd data={marketJsonLd(quotes.fetchedAt)} />
       <SiteHeader active="market" />
       <NewsTicker news={news} />
 

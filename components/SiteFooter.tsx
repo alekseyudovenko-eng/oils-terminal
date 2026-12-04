@@ -20,6 +20,14 @@ export default function SiteFooter({ updatedAt }: { updatedAt: string | null }) 
           {' · '}
           <a href={localePath(lang, '/analytics#subscribe')} className="underline hover:text-gold">{EXTRA[lang].sub.title}</a>
         </p>
+        {lang === 'ru' && (
+          <p className="text-ink-2">
+            <a href="/info/cena-palmovogo-masla-segodnya" className="underline hover:text-gold">Цена пальмового масла</a>
+            {' · '}<a href="/info/fcpo-fyuchers-palmovoe-maslo" className="underline hover:text-gold">FCPO</a>
+            {' · '}<a href="/info/palmovoe-maslo-malaziya-eksport" className="underline hover:text-gold">Экспорт Малайзии</a>
+            {' · '}<a href="/info/spred-pogo" className="underline hover:text-gold">Спред POGO</a>
+          </p>
+        )}
         {updatedAt && <p>{fill(t.footer.updated, { time: fmtTimeUtc(updatedAt, lang) })}</p>}
         <p>{t.footer.conv}</p>
         <p>{t.footer.disclaimer}</p>
