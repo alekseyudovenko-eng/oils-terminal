@@ -17,7 +17,7 @@ import { callTelegramChat } from '@/lib/telegram';
 import { channelChat, checkTelegramHtml, visibleLength } from '@/lib/channel';
 import { htmlToVkText, postToVk, vkConfigured } from '@/lib/vk';
 import { postFacebookText } from '@/lib/facebook';
-import { siteUrl } from '@/lib/links';
+import { siteUrl, tgFrom } from '@/lib/links';
 
 export const dynamic = 'force-dynamic';
 
@@ -102,7 +102,7 @@ export async function POST(request: Request) {
     const opts = (poll.options as unknown[]).map(o => `• ${String(o).trim()}`).join('\n');
     const fbText =
       `🗳 Опрос недели\n${String(poll.question).trim()}\n\n${opts}\n\n` +
-      `Голосуйте в Telegram: ${url ? url + '?utm_source=facebook&utm_medium=social&utm_campaign=weekly_poll' : 'https://t.me/oilpalm'}\n` +
+      `Голосуйте в Telegram: ${url ? url + '?utm_source=facebook&utm_medium=social&utm_campaign=weekly_poll' : tgFrom('facebook', 'weekly_poll')}\n` +
       `Цены и графики: ${siteUrl('facebook', 'weekly_poll', '/market', 'prices')}`;
     const fb = await postFacebookText(fbText);
     facebook = fb.ok ? `posted via ${fb.via}` : fb.error === 'not configured' ? 'not configured' : `error (${fb.via}): ${fb.error}`;

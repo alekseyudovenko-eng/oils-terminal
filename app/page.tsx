@@ -16,6 +16,7 @@ import MarketCalendar from '@/components/MarketCalendar';
 import RegionBlock from '@/components/RegionBlock';
 import SubscribeForm from '@/components/SubscribeForm';
 import TelegramCta from '@/components/TelegramCta';
+import SnapshotPromo from '@/components/SnapshotPromo';
 import { tgUrl } from '@/lib/links';
 import { getPriceHistory } from '@/lib/price-history';
 import { getMpobLatest, getRegionTrade } from '@/lib/market-cards';
@@ -68,6 +69,7 @@ export default async function OverviewPage() {
             <QuotesTable quotes={quotes.quotes} />
           </Section>
           <RegionBlock data={region} lang={lang} />
+          <SnapshotPromo lang={lang} page="home" />
           <div className="pt-8 pb-8 lg:pb-0"><SubscribeForm lang={lang} source="home" compact /></div>
         </div>
 
