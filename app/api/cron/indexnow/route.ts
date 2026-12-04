@@ -4,7 +4,7 @@
 import { NextResponse } from 'next/server';
 import { isCronAuthorized } from '@/lib/auth';
 import { submitIndexNow } from '@/lib/indexnow';
-import { SITE_URL } from '@/lib/site';
+import { NEWS_INDEX_LOCALES, SITE_URL } from '@/lib/site';
 import { LOCALES, localePath } from '@/lib/i18n';
 import { getRecentlyAdded } from '@/lib/news';
 import { newsSlug } from '@/lib/news-slug';
@@ -20,8 +20,9 @@ export async function GET(request: Request) {
   if (all) {
     urls = sitemap().map(e => e.url);
   } else {
-    const paths = ['/', '/market', '/analytics', ...CHART_IDS.map(id => `/chart/${id}`), ...getRecentlyAdded(30).map(n => `/news/${newsSlug(n)}`)];
-    urls = paths.flatMap(p => LOCALES.map(l => SITE_URL + localePath(l, p)));
+    const paths = ['/', '/market', '/analytics', ...CHART_IDS.map(id => `/chart/${id}`)];
+    const news = getRecentlyAdded(30).map(n => `/news/${newsSlug(n)}`);
+    urls = [...paths.flatMap(p => LOCALES.map(l => SITE_URL + localePath(l, p))), ...news.flatMap(p => NEWS_INDEX_LOCALES.map(l => SITE_URL + localePath(l, p)))];
   }
   const result = await submitIndexNow(urls);
   return NextResponse.json({ success: Object.values(result).some(v => /^HTTP 20[02]/.test(v)), sent: urls.length, result });

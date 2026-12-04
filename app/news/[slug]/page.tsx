@@ -12,7 +12,7 @@ import { getDict } from '@/lib/i18n-server';
 import { EXTRA } from '@/lib/dict-extra';
 import { localePath } from '@/lib/i18n';
 import { fmtLongDate } from '@/lib/format';
-import { SITE_NAME, SITE_URL, openGraphFor, pageAlternates } from '@/lib/site';
+import { NEWS_INDEX_LOCALES, SITE_NAME, SITE_URL, openGraphFor, pageAlternates } from '@/lib/site';
 
 export const revalidate = 3600;
 
@@ -28,7 +28,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     title: tx.title,
     description,
     openGraph: { ...openGraphFor(lang, `${tx.title} — ${SITE_NAME}`, description), type: 'article', publishedTime: n.publishedAt },
-    alternates: pageAlternates(`/news/${params.slug}`, lang),
+    alternates: pageAlternates(`/news/${params.slug}`, lang, NEWS_INDEX_LOCALES),
+    ...((NEWS_INDEX_LOCALES as readonly string[]).includes(lang) ? {} : { robots: { index: false, follow: true } }),
   };
 }
 
@@ -66,6 +67,13 @@ export default function NewsPage({ params }: { params: { slug: string } }) {
           </p>
           <p className="mt-2 text-xs text-ink-3">{x.note}</p>
         </article>
+
+        <nav aria-label="Oils Terminal" className="mt-8 flex flex-wrap gap-2 text-sm">
+          <a href={localePath(lang, '/')} className="rounded border border-rule bg-panel px-3 py-1.5 hover:border-gold">{t.nav.overview}</a>
+          <a href={localePath(lang, '/chart/fcpo')} className="rounded border border-rule bg-panel px-3 py-1.5 hover:border-gold">{EXTRA[lang].chart.homeTitle}</a>
+          <a href={localePath(lang, '/market')} className="rounded border border-rule bg-panel px-3 py-1.5 hover:border-gold">{t.nav.market}</a>
+          <a href={localePath(lang, '/analytics')} className="rounded border border-rule bg-panel px-3 py-1.5 hover:border-gold">{EXTRA[lang].analytics.title}</a>
+        </nav>
 
         <div className="mt-10"><SubscribeForm lang={lang} source="news" /></div>
 
