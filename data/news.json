@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:55:00Z",
+  "updatedAt": "2026-12-04T06:00:00Z",
   "items": [
     {
       "id": "2026-11-17-palm-falls-soyoil-crude",
@@ -701,80 +701,6 @@
       "sentiment": "bullish"
     },
     {
-      "id": "2026-11-03-eu-palm-imports-by-country",
-      "publishedAt": "2026-11-03",
-      "title": "Италия сократила импорт пальмового масла на 29%, Бельгия — на 40%: спрос в ЕС падает",
-      "summary": "По данным Еврокомиссии за 1 июля — 18 октября 2026 года, Нидерланды ввезли около 302 тыс. т пальмового масла, Италия — почти 196 тыс. т (−29%), Германия — около 70,6 тыс. т (−5%). Главная причина — исключение пальмового биотоплива из национальных квот.",
-      "titleEn": "Italy cuts palm oil imports 29%, Belgium 40% as EU biofuel curbs bite",
-      "summaryEn": "From July 1 to Oct. 18, 2026, the Netherlands imported about 302,000 t of palm oil, Italy nearly 196,000 t (-29%) and Germany about 70,600 t (-5%), European Commission data showed. The main driver is the exclusion of palm-based biofuels from national quotas.",
-      "titleUz": "Italiya palma yogʻi importini 29%, Belgiya 40% qisqartirdi: YeIda talab pasaymoqda",
-      "summaryUz": "Yevrokomissiyaning 2026-yil 1-iyul — 18-oktabr maʼlumotlariga koʻra, Niderlandiya taxminan 302 ming t, Italiya qariyb 196 ming t (−29%), Germaniya taxminan 70,6 ming t (−5%) palma yogʻi import qildi. Asosiy sabab — palma bioyoqilgʻisining milliy kvotalardan chiqarilishi.",
-      "titleKk": "Италия пальма майы импортын 29%-ға, Бельгия 40%-ға қысқартты: ЕО-дағы сұраныс азаюда",
-      "summaryKk": "Еурокомиссияның 2026 жылғы 1 шілде — 18 қазан деректері бойынша Нидерланды шамамен 302 мың т, Италия шамамен 196 мың т (−29%), Германия шамамен 70,6 мың т (−5%) пальма майын импорттады. Негізгі себеп — пальма биоотынының ұлттық квоталардан шығарылуы.",
-      "titleMs": "Itali kurangkan import minyak sawit 29%, Belgium 40% akibat sekatan biobahan api EU",
-      "summaryMs": "Dari 1 Julai hingga 18 Okt 2026, Belanda mengimport kira-kira 302,000 tan minyak sawit, Itali hampir 196,000 tan (-29%) dan Jerman kira-kira 70,600 tan (-5%), menurut data Suruhanjaya Eropah. Punca utama ialah pengecualian biobahan api berasaskan sawit daripada kuota nasional.",
-      "originalTitle": "EU palm oil demand continues to decline amid biofuel restrictions",
-      "source": "UkrAgroConsult (Biofuels News)",
-      "url": "https://ukragroconsult.com/en/news/eu-palm-oil-demand-continues-to-decline-amid-biofuel-restrictions/",
-      "lang": "en",
-      "topics": [
-        "palm",
-        "biofuel",
-        "trade"
-      ],
-      "region": "ЕС",
-      "addedAt": "2026-11-04T05:56:26Z",
-      "sentiment": "bearish"
-    },
-    {
-      "id": "2026-11-03-argentina-sunflower-planting-58pct",
-      "publishedAt": "2026-11-03",
-      "title": "Аргентина засеяла 58,7% площади под подсолнечник, USDA ждёт рекордный урожай 8 млн т",
-      "summary": "По данным BAGE на 28 октября, сев идёт примерно на 7,5 п.п. быстрее среднего за пять лет; площадь оценивается в 3,1 млн га. USDA прогнозирует рекордный сбор 8 млн т против 7,61 млн т в 2025/26.",
-      "titleEn": "Argentina sunflower planting hits 58.7%; USDA sees record 8 Mt crop",
-      "summaryEn": "BAGE said 58.7% of the area was planted as of Oct. 28, about 7.5 points ahead of the five-year average, with area seen at 3.1 mln ha. USDA forecasts a record 8 Mt crop vs 7.61 Mt in 2025/26.",
-      "titleUz": "Argentina kungaboqar maydonining 58,7% ini ekdi, USDA rekord 8 mln t hosil kutmoqda",
-      "summaryUz": "BAGE maʼlumotiga koʻra, 28 oktabr holatiga ekish besh yillik oʻrtachadan taxminan 7,5 foiz punkt tezroq bormoqda; maydon 3,1 mln ga deb baholanmoqda. USDA 2025/26 dagi 7,61 mln t ga qarshi rekord 8 mln t hosil prognoz qilmoqda.",
-      "titleKk": "Аргентина күнбағыс алқабының 58,7%-ын екті, USDA рекордтық 8 млн т өнім күтеді",
-      "summaryKk": "BAGE деректері бойынша 28 қазандағы жағдай бойынша егіс бесжылдық орташадан шамамен 7,5 п.т. жылдам жүріп жатыр; алқап 3,1 млн га деп бағаланады. USDA 2025/26 жылғы 7,61 млн т-ға қарсы рекордтық 8 млн т өнім болжайды.",
-      "titleMs": "Argentina tanam 58.7% kawasan bunga matahari; USDA jangka hasil rekod 8 juta tan",
-      "summaryMs": "Menurut BAGE, 58.7% kawasan telah ditanam setakat 28 Oktober, kira-kira 7.5 mata peratusan mendahului purata lima tahun, dengan keluasan dianggar 3.1 juta hektar. USDA meramalkan hasil rekod 8 juta tan berbanding 7.61 juta tan pada 2025/26.",
-      "originalTitle": "Argentina's sunflower planting advances ahead of average pace amid record crop forecasts",
-      "source": "UkrAgroConsult (Oil World)",
-      "url": "https://ukragroconsult.com/en/news/argentinas-sunflower-planting-advances-ahead-of-average-pace-amid-record-crop-forecasts/",
-      "lang": "en",
-      "topics": [
-        "sunflower"
-      ],
-      "region": "Аргентина",
-      "addedAt": "2026-11-03T05:56:32Z",
-      "sentiment": "bearish"
-    },
-    {
-      "id": "2026-11-03-bunge-q3-profit-up-91pct",
-      "publishedAt": "2026-11-03",
-      "title": "Чистая прибыль Bunge в III квартале выросла на 91,6% до $318 млн благодаря переработке масличных",
-      "summary": "За январь–сентябрь Bunge переработала 34,03 млн т сои (+15,1%) и 10,38 млн т других масличных (+42,7%). Чистая прибыль за девять месяцев — $1,064 млрд против $721 млн годом ранее.",
-      "titleEn": "Bunge Q3 net profit jumps 91.6% to $318 mln on stronger crushing",
-      "summaryEn": "In January–September Bunge crushed 34.03 Mt of soybeans (+15.1%) and 10.38 Mt of other oilseeds (+42.7%). Nine-month net profit was $1.064 bln vs $721 mln a year earlier.",
-      "titleUz": "Bunge kompaniyasining III chorakdagi sof foydasi moyli ekinlarni qayta ishlash hisobiga 91,6% ga, 318 mln $ gacha oshdi",
-      "summaryUz": "Yanvar–sentabrda Bunge 34,03 mln t soya (+15,1%) va 10,38 mln t boshqa moyli ekinlarni (+42,7%) qayta ishladi. Toʻqqiz oylik sof foyda — 1,064 mlrd $, bir yil oldin 721 mln $ boʻlgan.",
-      "titleKk": "Bunge компаниясының III тоқсандағы таза пайдасы майлы дақылдарды өңдеу есебінен 91,6%-ға, $318 млн-ға дейін өсті",
-      "summaryKk": "Қаңтар–қыркүйекте Bunge 34,03 млн т соя (+15,1%) және 10,38 млн т басқа майлы дақылдарды (+42,7%) өңдеді. Тоғыз айлық таза пайда — $1,064 млрд, бір жыл бұрын $721 млн болған.",
-      "titleMs": "Untung bersih Bunge S3 melonjak 91.6% kepada US$318 juta hasil penghancuran lebih kukuh",
-      "summaryMs": "Pada Januari–September, Bunge menghancurkan 34.03 juta tan kacang soya (+15.1%) dan 10.38 juta tan bijian minyak lain (+42.7%). Untung bersih sembilan bulan ialah US$1.064 bilion berbanding US$721 juta setahun sebelumnya.",
-      "originalTitle": "Bunge's net profit surges 91.6% on stronger oilseed crushing performance",
-      "source": "UkrAgroConsult (OleoScope)",
-      "url": "https://ukragroconsult.com/en/news/bunges-net-profit-surges-91-6-on-stronger-oilseed-crushing-performance/",
-      "lang": "en",
-      "topics": [
-        "soy",
-        "trade"
-      ],
-      "addedAt": "2026-11-03T05:56:32Z",
-      "sentiment": "neutral"
-    },
-    {
       "id": "2026-11-19-cpo-close-lower-dalian-soyoil",
       "publishedAt": "2026-11-19",
       "title": "Фьючерсы на CPO снизились: декабрьский контракт −RM44 до RM4 142/т, январский −RM48 до RM4 253/т",
@@ -1199,6 +1125,82 @@
       "region": "Аргентина",
       "addedAt": "2026-12-03T05:55:00Z",
       "sentiment": "bullish"
+    },
+    {
+      "id": "2026-12-03-palm-falls-record-stocks-survey",
+      "publishedAt": "2026-12-03",
+      "title": "Пальмовое масло на BMD упало на 1,65% до 4 301 ринггит/т на ожиданиях рекордных запасов",
+      "titleEn": "Palm oil falls 1.65% as record November stocks loom",
+      "summary": "Февральский контракт Bursa Malaysia потерял 72 ринггита (1,65%) и закрылся на 4 301 ринггит/т. По опросу Reuters, запасы в ноябре вновь достигнут рекорда: производство снизилось с октябрьского пика, но не компенсировало падение экспорта.",
+      "summaryEn": "The February contract on Bursa Malaysia lost 72 ringgit (1.65%) to close at 4,301 ringgit/t. A Reuters survey shows stocks set to hit another record in November: output dipped from October's peak but did not offset the drop in exports.",
+      "titleUz": "Palma yogʻi BMDda 1,65% arzonlashib, tonnasiga 4 301 ringgit boʻldi: rekord zaxiralar kutilmoqda",
+      "summaryUz": "Bursa Malaysia’dagi fevral kontrakti 72 ringgitga (1,65%) tushib, tonnasiga 4 301 ringgitda yopildi. Reuters soʻrovnomasiga koʻra, noyabrda zaxiralar yana rekordga yetadi: ishlab chiqarish oktabrdagi cho‘qqidan pasaydi, ammo eksportning kamayishini qoplamadi.",
+      "titleKk": "Пальма майы BMD-де 1,65%-ға арзандап, тоннасы 4 301 ринггит болды: рекордтық қорлар күтілуде",
+      "summaryKk": "Bursa Malaysia-дағы ақпан келісімшарты 72 ринггитке (1,65%) түсіп, тоннасы 4 301 ринггитпен жабылды. Reuters сауалнамасы бойынша қарашада қорлар тағы да рекордқа жетеді: өндіріс қазандағы шыңнан төмендеді, бірақ экспорттың құлдырауын өтемеді.",
+      "titleMs": "Minyak sawit jatuh 1.65% ke 4,301 ringgit/tan ketika stok rekod dijangka",
+      "summaryMs": "Kontrak Februari di Bursa Malaysia susut 72 ringgit (1.65%) kepada 4,301 ringgit/tan. Tinjauan Reuters menunjukkan stok November dijangka mencecah rekod baharu: pengeluaran menurun daripada puncak Oktober tetapi tidak mengimbangi kejatuhan eksport.",
+      "originalTitle": "Palm oil drops over 1% on stockpile concerns, weaker ringgit caps losses",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40451921/palm-oil-drops-over-1-on-stockpile-concerns-weaker-ringgit-caps-losses",
+      "lang": "en",
+      "topics": [
+        "palm",
+        "trade"
+      ],
+      "region": "Малайзия",
+      "sentiment": "bearish",
+      "addedAt": "2026-12-04T06:00:00Z"
+    },
+    {
+      "id": "2026-12-01-indonesia-dec-cpo-reference-price",
+      "publishedAt": "2026-12-01",
+      "title": "Индонезия снизила референсную цену CPO на декабрь на 2,83% до $951,18/т; пошлина прежняя — $124/т",
+      "titleEn": "Indonesia cuts December CPO reference price 2.8% to $951.18/t",
+      "summary": "Референсная цена сырого пальмового масла на декабрь — $951,18/т против $978,90/т в ноябре (−2,83%). Экспортная пошлина осталась $124/т, сбор — 12,5% от референсной цены ($118,90/т). Расчётный период — 20 октября–19 ноября.",
+      "summaryEn": "Indonesia set the December crude palm oil reference price at $951.18/t, down 2.83% from $978.90/t in November. The export duty is unchanged at $124/t and the levy at 12.5% of the reference price ($118.90/t). The averaging period was October 20 to November 19.",
+      "titleUz": "Indoneziya dekabr uchun CPO mos yozuv narxini 2,83% pasaytirib $951,18/t qildi; boj oʻzgarmadi — $124/t",
+      "summaryUz": "Dekabr uchun xom palma yogʻining mos yozuv narxi — $951,18/t, noyabrda $978,90/t edi (−2,83%). Eksport bojxona boji $124/t darajasida qoldi, yigʻim — mos yozuv narxining 12,5%i ($118,90/t). Hisob davri — 20 oktabr–19 noyabr.",
+      "titleKk": "Индонезия желтоқсанға CPO референттік бағасын 2,83%-ға төмендетіп, $951,18/т етті; алым өзгермеді — $124/т",
+      "summaryKk": "Желтоқсанға шикі пальма майының референттік бағасы — $951,18/т, қарашада $978,90/т болған (−2,83%). Экспорттық бажы $124/т деңгейінде қалды, алым — референттік бағаның 12,5%-ы ($118,90/т). Есептеу кезеңі — 20 қазан–19 қараша.",
+      "titleMs": "Indonesia kurangkan harga rujukan CPO Disember 2.83% kepada $951.18/tan; duti kekal $124/tan",
+      "summaryMs": "Harga rujukan minyak sawit mentah Disember ialah $951.18/tan berbanding $978.90/tan pada November (−2.83%). Duti eksport kekal $124/tan dan levi 12.5% daripada harga rujukan ($118.90/tan). Tempoh purata ialah 20 Oktober hingga 19 November.",
+      "originalTitle": "Indonesia cuts December crude palm oil reference price by 2.8%",
+      "source": "UkrAgroConsult (Palm Oil Magazine)",
+      "url": "https://ukragroconsult.com/en/news/indonesia-cuts-december-crude-palm-oil-reference-price-by-2-8/",
+      "lang": "en",
+      "topics": [
+        "palm",
+        "policy",
+        "trade"
+      ],
+      "region": "Индонезия",
+      "sentiment": "neutral",
+      "addedAt": "2026-12-04T06:00:00Z"
+    },
+    {
+      "id": "2026-12-03-soybeans-7wk-high-china-buying",
+      "publishedAt": "2026-12-03",
+      "title": "Соя CBOT достигла семинедельного максимума $12,78/бушель на фоне закупок Китая",
+      "titleEn": "Soybeans hit 7-week high on Chinese buying",
+      "summary": "Самая активная соя CBOT выросла на 0,6% до $12,78/бушель — максимум с 14 октября. Китай на прошлой неделе купил около 1 млн т американской сои; всего закуплено почти 22 млн т, около 88% обещанных 25 млн т на сезон 2026/27. USDA сообщил о разовой продаже Китаю 198 тыс. т.",
+      "summaryEn": "Most-active CBOT soybeans rose 0.6% to $12.78/bushel, the highest since October 14. China bought about 1 Mt of US soybeans last week; total purchases are nearly 22 Mt, about 88% of the 25 Mt committed for 2026/27. USDA reported a 198,000 t flash sale to China.",
+      "titleUz": "CBOT soyasi Xitoy xaridlari fonida yetti haftalik rekord — $12,78/bushelga chiqdi",
+      "summaryUz": "CBOTdagi eng faol soya 0,6% oshib, $12,78/bushelga yetdi — 14 oktabrdan beri eng yuqori daraja. Xitoy oʻtgan haftada taxminan 1 mln t AQSh soyasini sotib oldi; jami xaridlar deyarli 22 mln t, 2026/27 mavsumi uchun va’da qilingan 25 mln t ning taxminan 88%i. USDA Xitoyga 198 ming t hajmida bir martalik sotuv haqida xabar berdi.",
+      "titleKk": "CBOT соясы Қытай сатып алуларының аясында жеті апталық максимумға — $12,78/бушельге жетті",
+      "summaryKk": "CBOT-тағы ең белсенді соя 0,6%-ға өсіп, $12,78/бушель болды — 14 қазаннан бергі ең жоғары деңгей. Қытай өткен аптада шамамен 1 млн т АҚШ соясын сатып алды; жалпы сатып алу — 22 млн т-ға жуық, 2026/27 маусымына уәде етілген 25 млн т-ның шамамен 88%-ы. USDA Қытайға 198 мың т біржолғы сатылым туралы хабарлады.",
+      "titleMs": "Kacang soya CBOT cecah paras tertinggi tujuh minggu $12.78/bushel kerana belian China",
+      "summaryMs": "Kacang soya CBOT paling aktif naik 0.6% kepada $12.78/bushel, tertinggi sejak 14 Oktober. China membeli kira-kira 1 juta tan kacang soya AS minggu lalu; jumlah belian hampir 22 juta tan, kira-kira 88% daripada komitmen 25 juta tan bagi 2026/27. USDA melaporkan jualan kilat 198,000 tan kepada China.",
+      "originalTitle": "Soybeans climb to 7-week high on Chinese buying",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40451842/soybeans-climb-to-7-week-high-on-chinese-buying",
+      "lang": "en",
+      "topics": [
+        "soy",
+        "trade"
+      ],
+      "region": "США / Китай",
+      "sentiment": "bullish",
+      "addedAt": "2026-12-04T06:00:00Z"
     }
   ]
 }
