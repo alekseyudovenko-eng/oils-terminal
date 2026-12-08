@@ -1,6 +1,55 @@
 {
-  "updatedAt": "2026-12-07T06:00:00Z",
+  "updatedAt": "2026-12-08T05:50:54Z",
   "items": [
+    {
+      "id": "2026-12-07-bmd-palm-third-session-loss",
+      "publishedAt": "2026-12-07",
+      "title": "Пальмовое масло на BMD подешевело на 1,75% до 4 211 ринггит/т — третья сессия падения подряд",
+      "titleEn": "Palm oil falls 1.75% to 4,211 ringgit, third straight losing session",
+      "summary": "Февральский контракт на Bursa Malaysia Derivatives упал на 75 ринггит до 4 211 ринггит/т. По опросу Reuters, запасы в Малайзии в ноябре достигнут нового рекорда; рынок ждёт данных MPOB в четверг.",
+      "summaryEn": "The February contract on Bursa Malaysia Derivatives fell 75 ringgit to 4,211 ringgit per ton. A Reuters survey shows Malaysian stocks set for another record high in November; traders await MPOB data on Thursday.",
+      "titleUz": "BMD birjasida palma yogʻi 1,75% arzonlashib, 4 211 ringgit/t ga tushdi — ketma-ket uchinchi sessiya",
+      "summaryUz": "Bursa Malaysia Derivatives birjasida fevral kontrakti 75 ringgitga tushib, 4 211 ringgit/t ni tashkil etdi. Reuters soʻroviga koʻra, Malayziyadagi zaxiralar noyabrda yangi rekordga yetadi; bozor payshanba kuni MPOB maʼlumotlarini kutmoqda.",
+      "titleKk": "BMD-да пальма майы 1,75%-ға арзандап, 4 211 ринггит/т болды — қатарынан үшінші сессия",
+      "summaryKk": "Bursa Malaysia Derivatives биржасында ақпан келісімшарты 75 ринггитке төмендеп, 4 211 ринггит/т болды. Reuters сауалнамасы бойынша Малайзиядағы қорлар қарашада жаңа рекордқа жетеді; нарық бейсенбі күні MPOB деректерін күтуде.",
+      "titleMs": "Minyak sawit di BMD turun 1.75% ke RM4,211 setan, sesi ketiga berturut-turut",
+      "summaryMs": "Kontrak Februari di Bursa Malaysia Derivatives turun RM75 ke RM4,211 setan. Tinjauan Reuters menunjukkan stok Malaysia dijangka mencatat rekod baharu pada November; pasaran menunggu data MPOB pada hari Khamis.",
+      "originalTitle": "Palm slips for third session on stock worries, weak exports",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40452453/palm-slips-for-third-session-on-stock-worries-weak-exports",
+      "lang": "en",
+      "topics": [
+        "palm"
+      ],
+      "region": "Малайзия",
+      "sentiment": "bearish",
+      "addedAt": "2026-12-08T05:50:54Z"
+    },
+    {
+      "id": "2026-12-07-nestle-bunge-first-resources-no-buy",
+      "publishedAt": "2026-12-07",
+      "title": "Nestle и Bunge внесли индонезийского производителя пальмового масла First Resources в списки «не покупать»",
+      "titleEn": "Nestle, Bunge blacklist palm producer First Resources over deforestation",
+      "summary": "Поводом стали жалобы Rainforest Action Network (октябрь) о поставках масла, связанного с вырубкой лесов, от группы KAS на терминал First Resources на Борнео. First Resources обвинения отвергает.",
+      "summaryEn": "The move follows Rainforest Action Network complaints filed in October that deforestation-linked oil from KAS Group reached a First Resources terminal in Borneo. First Resources rejects the allegations.",
+      "titleUz": "Nestle va Bunge indoneziyalik palma yogʻi ishlab chiqaruvchisi First Resources’ni «sotib olinmaydi» roʻyxatiga kiritdi",
+      "summaryUz": "Bunga Rainforest Action Network tashkilotining oktyabrdagi shikoyatlari sabab boʻldi: unga koʻra, oʻrmonlarni kesish bilan bogʻliq KAS guruhi yogʻi First Resources’ning Borneodagi terminaliga yetib kelgan. First Resources ayblovlarni rad etadi.",
+      "titleKk": "Nestle мен Bunge индонезиялық пальма майы өндірушісі First Resources-ті «сатып алынбайды» тізіміне енгізді",
+      "summaryKk": "Себеп — Rainforest Action Network ұйымының қазандағы шағымдары: оған сәйкес орман кесумен байланысты KAS тобының майы First Resources-тің Борнеодағы терминалына жеткен. First Resources айыптауларды жоққа шығарады.",
+      "titleMs": "Nestle dan Bunge senarai hitam pengeluar sawit First Resources atas isu penebangan hutan",
+      "summaryMs": "Langkah itu menyusuli aduan Rainforest Action Network pada Oktober bahawa minyak berkaitan penebangan hutan daripada Kumpulan KAS sampai ke terminal First Resources di Borneo. First Resources menafikan dakwaan tersebut.",
+      "originalTitle": "Nestle, Bunge put palm oil firm First Resources on 'no-buy' list for suspected violations",
+      "source": "The Edge Malaysia (Reuters)",
+      "url": "https://theedgemalaysia.com/node/828730",
+      "lang": "en",
+      "topics": [
+        "palm",
+        "policy"
+      ],
+      "region": "Индонезия",
+      "sentiment": "neutral",
+      "addedAt": "2026-12-08T05:50:54Z"
+    },
     {
       "id": "2026-12-07-russia-sunoil-fob-stpetersburg",
       "publishedAt": "2026-12-07",
@@ -977,55 +1026,6 @@
       ],
       "region": "США",
       "addedAt": "2026-11-11T05:50:25Z",
-      "sentiment": "neutral"
-    },
-    {
-      "id": "2026-11-07-cpo-outlook-ahead-mpob",
-      "publishedAt": "2026-11-07",
-      "title": "Трейдеры ждут осторожной торговли CPO перед отчётом MPOB 10 ноября; опрос Reuters — запасы 3,75 млн т",
-      "summary": "По опросу Reuters, запасы Малайзии на конец октября выросли на 6,8% до 3,75 млн т, экспорт — на 42,8% до 1,6 млн т. Iceberg X ждёт цен в диапазоне RM4200–4400/т, Interband — RM4150–4250/т.",
-      "titleEn": "CPO seen trading cautiously before Nov 10 MPOB data; poll sees 3.75 Mt stocks",
-      "summaryEn": "A Reuters poll sees Malaysia's end-October stocks up 6.8% to 3.75 Mt and exports up 42.8% to 1.60 Mt. Iceberg X expects RM4,200–4,400/t next week; Interband sees RM4,150–4,250/t.",
-      "titleUz": "Treyderlar 10-noyabrdagi MPOB hisobotidan oldin CPO savdosi ehtiyotkor boʻlishini kutmoqda; Reuters soʻrovi — zaxiralar 3,75 mln t",
-      "summaryUz": "Reuters soʻroviga koʻra, Malayziyaning oktabr oxiridagi zaxiralari 6,8% oshib 3,75 mln t ga, eksport 42,8% oshib 1,6 mln t ga yetgan. Iceberg X narxlarni RM4200–4400/t, Interband — RM4150–4250/t oraligʻida kutmoqda.",
-      "titleKk": "Трейдерлер 10 қарашадағы MPOB есебі алдында CPO саудасы сақ болады деп күтуде; Reuters сауалнамасы — қорлар 3,75 млн т",
-      "summaryKk": "Reuters сауалнамасы бойынша Малайзияның қазан айының соңындағы қорлары 6,8%-ға өсіп, 3,75 млн т, экспорт 42,8%-ға өсіп, 1,6 млн т болған. Iceberg X бағаны RM4200–4400/т, Interband — RM4150–4250/т аралығында күтеді.",
-      "titleMs": "CPO dijangka didagangkan berhati-hati menjelang data MPOB 10 Nov; tinjauan Reuters jangka stok 3.75 juta tan",
-      "summaryMs": "Tinjauan Reuters menjangkakan stok Malaysia akhir Oktober naik 6.8% kepada 3.75 juta tan dan eksport naik 42.8% kepada 1.60 juta tan. Iceberg X menjangka RM4,200–4,400/tan minggu depan; Interband RM4,150–4,250/tan.",
-      "originalTitle": "CPO Futures Expected To Trade Cautiously Next Week Ahead Of MPOB Report",
-      "source": "Bernama",
-      "url": "https://www.bernama.com/en/market/news.php?id=2631217",
-      "lang": "en",
-      "topics": [
-        "palm"
-      ],
-      "region": "Малайзия",
-      "addedAt": "2026-11-08T05:51:10Z",
-      "sentiment": "neutral"
-    },
-    {
-      "id": "2026-11-07-zce-sunflower-oil-futures",
-      "publishedAt": "2026-11-07",
-      "title": "Чжэнчжоуская товарная биржа запускает фьючерсы и опционы на подсолнечное масло 12 ноября",
-      "summary": "ZCE начнёт торги четырьмя контрактами с поставкой в мае, июле, сентябре и ноябре 2027 года; начальная маржа — 8%, дневной лимит — 7% (14% в первый день).",
-      "titleEn": "China's Zhengzhou exchange to launch sunflower oil futures on Nov 12",
-      "summaryEn": "ZCE will list four contracts for May, July, September and November 2027 delivery, with an 8% initial margin and a 7% daily limit (14% on day one). Options start the same evening.",
-      "titleUz": "Chjenchjou tovar birjasi 12-noyabrda kungaboqar yogʻi fyuchers va opsionlarini ishga tushiradi",
-      "summaryUz": "ZCE 2027-yil may, iyul, sentabr va noyabrda yetkazib beriladigan toʻrtta kontrakt savdosini boshlaydi; boshlangʻich marja — 8%, kunlik limit — 7% (birinchi kuni 14%).",
-      "titleKk": "Чжэнчжоу тауар биржасы 12 қарашада күнбағыс майына фьючерстер мен опциондарды іске қосады",
-      "summaryKk": "ZCE 2027 жылғы мамыр, шілде, қыркүйек және қарашада жеткізілетін төрт келісімшартпен сауданы бастайды; бастапқы маржа — 8%, күндік шек — 7% (бірінші күні 14%).",
-      "titleMs": "Bursa Zhengzhou China lancar niaga hadapan minyak bunga matahari pada 12 Nov",
-      "summaryMs": "ZCE akan menyenaraikan empat kontrak bagi penghantaran Mei, Julai, September dan November 2027, dengan margin awal 8% dan had harian 7% (14% pada hari pertama). Opsyen bermula pada malam yang sama.",
-      "originalTitle": "China to launch sunflower oil futures and options trading on November 12",
-      "source": "UkrAgroConsult (cnfin.com)",
-      "url": "https://ukragroconsult.com/en/news/china-to-launch-sunflower-oil-futures-and-options-trading-on-november-12/",
-      "lang": "en",
-      "topics": [
-        "sunflower",
-        "trade"
-      ],
-      "region": "Китай",
-      "addedAt": "2026-11-08T05:51:10Z",
       "sentiment": "neutral"
     }
   ]
