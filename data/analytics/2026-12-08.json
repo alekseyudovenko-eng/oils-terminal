@@ -1,0 +1,156 @@
+{
+  "collectedAt": "2026-12-08T15:19:55.247Z",
+  "channel": "@oilpalm",
+  "tgstat": {
+    "stat": {
+      "ok": true,
+      "data": {
+        "id": 99810,
+        "title": "Пальмовое масло | Palm Oil: цены и аналитика — MPOC Russia",
+        "username": "@oilpalm",
+        "peer_type": "channel",
+        "participants_count": 1047,
+        "avg_post_reach": 114,
+        "adv_post_reach_12h": 53,
+        "adv_post_reach_24h": 60,
+        "adv_post_reach_48h": 74,
+        "err_percent": 10.9,
+        "err24_percent": 5.7,
+        "er_percent": 1.81,
+        "daily_reach": 237,
+        "ci_index": 1.34787,
+        "mentions_count": 44,
+        "forwards_count": 151,
+        "mentioning_channels_count": 28,
+        "posts_count": 9964
+      }
+    },
+    "subscribers": {
+      "ok": false,
+      "error": "HTTP 200: no_active_subscription"
+    },
+    "posts": {
+      "ok": true,
+      "data": {
+        "count": 4,
+        "total_count": 4,
+        "items": [
+          {
+            "id": 97709720613,
+            "date": 1796709211,
+            "views": 52,
+            "link": "t.me/oilpalm/10772",
+            "channel_id": 99810,
+            "forwarded_from": null,
+            "is_deleted": 0,
+            "deleted_at": null,
+            "group_id": null,
+            "text": "🌴 <b>Oils Terminal — Daily News</b>\n📅 Tuesday 8 December\n\n🔹 <a href='https://www.brecorder.com/news/40452453/palm-slips-for-third-session-on-stock-worries-weak-exports' rel='nofollow'>Palm oil falls 1.75% to 4,211 ringgit, third straight losing session</a>\nThe February contract on Bursa Malaysia Derivatives fell 75 ringgit to 4,211 ringgit per ton. A Reuters survey shows Malaysian stocks set for another record high in November; traders await MPOB data on Thursday.\n<i>Business Recorder (Reuters)</i>\n\n🔹 <a href='https://theedgemalaysia.com/node/828730' rel='nofollow'>Nestle, Bunge blacklist palm producer First Resources over deforestation</a>\nThe move follows Rainforest Action Network complaints filed in October that deforestation-linked oil from KAS Group reached a First Resources terminal in Borneo. First Resources rejects the allegations.\n<i>The Edge Malaysia (Reuters)</i>\n\n🔹 <a href='https://ukragroconsult.com/en/news/fob-st-petersburg-is-becoming-the-new-export-basis-for-russian-sunflower-oil/' rel='nofollow'>FOB St. Petersburg becomes new export basis for Russian sunflower oil</a>\nPer ProZerno, St. Petersburg sunflower oil export prices were $1,180–1,190/t in early December; FOB Black Sea December was $1,165/t, down $15/t on the week. Russian exports in January–October totaled 3.5 Mt (−3%); Nov…\n<i>UkrAgroConsult</i>\n\n🔹 <a href='https://ukragroconsult.com/en/news/us-china-soybean-trade-recovers-amid-risks-of-new-tariff-restrictions/' rel='nofollow'>US soybean sales to China recover to 10.3 Mt, tariff risks loom</a>\nPer USDA, US soybean exports to China reached about 10.3 Mt by mid-November versus zero a year earlier. USTR proposed tariff measures on Nov 25; in a Platts survey of 15 participants, 40% see China possibly slowing pu…\n<i>UkrAgroConsult (S&P Global Platts)</i>\n\n🔹 <a href='https://ukragroconsult.com/en/news/global-food-prices-continued-to-decline-in-november-fao/' rel='nofollow'>FAO vegetable oil index slips 0.5% in November to 198.3</a>\nThe FAO vegetable oil price index averaged 198.3 points in November, down 0.5% from October and 20.2% above a year earlier. Lower palm oil prices outweighed gains in soy, sunflower and rapeseed oils. The overall FAO f…\n<i>UkrAgroConsult (FAO)</i>\n\n🔹 <a href='https://theedgemalaysia.com/node/828530' rel='nofollow'>Palm oil ends week lower at 4,284 ringgit as stocks seen at record</a>\nThe February contract on Bursa Malaysia fell 16 ringgit (0.37%) to 4,284 ringgit/t, a weekly loss of 0.56%. The ringgit weakened 0.5% against the dollar and CBOT soyoil slipped 1.65%. A Reuters survey showed palm stoc…\n<i>The Edge Malaysia</i>\n\n🔹 <a href='https://www.brecorder.com/news/40451840/palm-oil-jumps-on-weaker-ringgit-stronger-crude-oils' rel='nofollow'>Palm oil jumps 3% on weaker ringgit, stronger crude</a>\nThe February contract on Bursa Malaysia rose 131 ringgit (3.09%) to 4,372 ringgit/t as the ringgit weakened 0.71% and crude gained about 1%. Malaysia's November exports fell 12.9% per AmSpec and 9.2% per Intertek.\n<i>Business Recorder (Reuters)</i>\n\n🔹 <a href='https://www.brecorder.com/news/40451921/palm-oil-drops-over-1-on-stockpile-concerns-weaker-ringgit-caps-losses' rel='nofollow'>Palm oil falls 1.65% as record November stocks loom</a>\nThe February contract on Bursa Malaysia lost 72 ringgit (1.65%) to close at 4,301 ringgit/t. A Reuters survey shows stocks set to hit another record in November: output dipped from October's peak but did not offset th…\n<i>Business Recorder (Reuters)</i>\n\n🔹 <a href='https://www.brecorder.com/news/40451842/soybeans-climb-to-7-week-high-on-chinese-buying' rel='nofollow'>Soybeans hit 7-week high on Chinese buying</a>\nMost-active CBOT soybeans rose 0.6% to $12.78/bushel, the highest since October 14. China bought about 1 Mt of US soybeans last week; total purchases are nearly 22 Mt, about 88% of the 25 Mt committed for 2026/27. USD…\n<i>Business Recorder (Reuters)</i>\n\n🔹 <a href='https://www.business-standard.com/amp/economy/news/india-s-palm-oil-imports-hit-15-month-high-in-november-as-prices-ease-126120200674_1.html' rel='nofollow'>India's November palm oil imports hit 15-month high at 974,000 t</a>\nDealers estimate India imported 974,000 t of palm oil in November (+11.4% m/m), 451,000 t of soyoil (−32%) and 115,000 t of sunflower oil. Total edible oil imports were 1.54 Mt (−12.5%).\n<i>Business Standard (Reuters)</i>\n\n…and 2 more on the website.\n\n🔗 <a href='https://imaoils.vercel.app/en/market?utm_source=telegram&utm_medium=social&utm_campaign=news_digest#news' rel='nofollow'>All news and market indicators</a>",
+            "media": {
+              "file_size": null,
+              "file_url": null,
+              "file_thumbnail_url": null
+            }
+          },
+          {
+            "id": 97708363757,
+            "date": 1796706262,
+            "views": 57,
+            "link": "t.me/oilpalm/10771",
+            "channel_id": 99810,
+            "forwarded_from": null,
+            "is_deleted": 0,
+            "deleted_at": null,
+            "group_id": null,
+            "text": "<b>IMA Daily Snapshot · 08.12.2026</b>\n<b>Пальмовое масло немного дешевеет на фоне небольшого снижения нефти</b>\n\nПальмовое масло (FCPO, Bursa Malaysia, 3-й месяц): 4 178 MYR/т (−0,78% за день), это около $1 004/т.\nНефть: Brent $89,61/барр. (−0,31%), WTI $81,24 (−0,43%). Ринггит к доллару ослаб: 4,1620.\n\n📰 <b>Главное</b>\n• Экспортной базой для российского подсолнечного масла становится FOB Санкт-Петербург: $1 180–1 190/т в начале декабря\n• Экспорт сои США в Китай восстановился до ~10,3 млн т, но растут риски новых пошлин\n• Индекс ФАО на растительные масла в ноябре снизился на 0,5% до 198,3 пункта\n\n<a href='https://imaoils.vercel.app/market?utm_source=telegram&utm_medium=social&utm_campaign=daily_snapshot#prices' rel='nofollow'>Таблица цен и графики на imaoils.vercel.app</a> — цены и новости рынка растительных масел",
+            "media": {
+              "media_type": "mediaPhoto",
+              "caption": "",
+              "file_size": 162377,
+              "file_url": "https://static70.tgcnt.ru/posts/_0/71/7100792a1c5a2c25c0e50a69cb47c01c.jpg",
+              "file_thumbnail_url": "https://static68.tgcnt.ru/posts/_640/71/7100792a1c5a2c25c0e50a69cb47c01c.jpg"
+            }
+          },
+          {
+            "id": 97664068208,
+            "date": 1796622069,
+            "views": 88,
+            "link": "t.me/oilpalm/10770",
+            "channel_id": 99810,
+            "forwarded_from": null,
+            "is_deleted": 0,
+            "deleted_at": null,
+            "group_id": null,
+            "text": "",
+            "media": {
+              "media_type": "mediaPoll",
+              "question": "Куда пойдёт фьючерс на пальмовое масло (BMD) за неделю — к утру пятницы?",
+              "question_entities": [],
+              "total_voters": 4,
+              "multiple_choice": false,
+              "answers": [
+                "Вырастет больше чем на 2%",
+                "Вырастет на 0–2%",
+                "Снизится на 0–2%",
+                "Снизится больше чем на 2%"
+              ],
+              "answers_entities": [
+                [],
+                [],
+                [],
+                []
+              ],
+              "attached_media": null,
+              "file_size": null,
+              "file_url": null,
+              "file_thumbnail_url": null
+            }
+          },
+          {
+            "id": 97662947385,
+            "date": 1796619866,
+            "views": 89,
+            "link": "t.me/oilpalm/10769",
+            "channel_id": 99810,
+            "forwarded_from": null,
+            "is_deleted": 0,
+            "deleted_at": null,
+            "group_id": null,
+            "text": "<b>IMA Daily Snapshot · 07.12.2026</b>\n<b>Пальмовое масло дорожает на фоне роста нефти</b>\n\nПальмовое масло (FCPO, Bursa Malaysia, 3-й месяц): 4 316 MYR/т (+0,70% за день), это около $1 032/т.\nНефть: Brent $92,90/барр. (+1,39%), WTI $84,22 (+1,29%). Ринггит к доллару укрепился: 4,1810.\n\n📰 <b>Главное</b>\n• Пальмовое масло на BMD подорожало на 3,09% до 4 372 ринггит/т — максимум прироста за три недели\n• Пальмовое масло на BMD упало на 1,65% до 4 301 ринггит/т на ожиданиях рекордных запасов\n• Соя CBOT достигла семинедельного максимума $12,78/бушель на фоне закупок Китая\n\n🗳 <b>Опрос недели</b> — через полчаса в канале, проголосуйте за 10 секунд\n\n<a href='https://imaoils.vercel.app/market?utm_source=telegram&utm_medium=social&utm_campaign=daily_snapshot#prices' rel='nofollow'>Таблица цен и графики на imaoils.vercel.app</a> — цены и новости рынка растительных масел",
+            "media": {
+              "media_type": "mediaPhoto",
+              "caption": "",
+              "file_size": 158895,
+              "file_url": "https://static71.tgcnt.ru/posts/_0/50/503a24e88c2d55ad136d341582d7049b.jpg",
+              "file_thumbnail_url": "https://static69.tgcnt.ru/posts/_640/50/503a24e88c2d55ad136d341582d7049b.jpg"
+            }
+          }
+        ]
+      }
+    },
+    "mentions": {
+      "ok": true,
+      "data": []
+    }
+  },
+  "site": {
+    "/": {
+      "status": 200,
+      "bytes": 346499
+    },
+    "/market": {
+      "status": 200,
+      "bytes": 631327
+    },
+    "/api/quotes": {
+      "status": 200,
+      "bytes": 4951
+    },
+    "/api/snapshot": {
+      "status": 200,
+      "bytes": 139017
+    },
+    "quotesFetchedAt": "2026-12-04T08:53:27.541Z",
+    "quotesNull": []
+  }
+}
