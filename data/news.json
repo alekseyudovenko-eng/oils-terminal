@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-08T05:50:54Z",
+  "updatedAt": "2026-12-09T05:54:05Z",
   "items": [
+    {
+      "id": "2026-12-08-palm-nine-month-low-4139",
+      "publishedAt": "2026-12-08",
+      "title": "Пальмовое масло на BMD упало на 1,71% до 4 139 ринггит/т — минимум с 27 февраля",
+      "titleEn": "Palm oil slides to over nine-month low at 4,139 ringgit",
+      "summary": "Февральский контракт на Bursa Malaysia Derivatives потерял 72 ринггита (1,71%) и закрылся на 4 139 ринггит/т — самый низкий уровень с 27 февраля. Давление оказали слабые масла на Даляне (пальма −3,46%) и четвёртое подряд снижение нефти.",
+      "summaryEn": "The February contract on Bursa Malaysia Derivatives fell 72 ringgit (1.71%) to 4,139 ringgit per ton, the lowest close since February 27. Weaker Dalian oils (palm down 3.46%) and a fourth straight decline in crude weighed.",
+      "titleUz": "BMD birjasida palma yogʻi 1,71% tushib, 4 139 ringgit/t ni tashkil etdi — 27-fevraldan beri eng past daraja",
+      "summaryUz": "Bursa Malaysia Derivatives birjasida fevral kontrakti 72 ringgitga (1,71%) arzonlashib, 4 139 ringgit/t da yopildi — 27-fevraldan beri eng past daraja. Dalyandagi yogʻlarning zaiflashuvi (palma −3,46%) va neft narxining ketma-ket toʻrtinchi marta pasayishi bosim oʻtkazdi.",
+      "titleKk": "BMD-да пальма майы 1,71%-ға түсіп, 4 139 ринггит/т болды — 27 ақпаннан бергі ең төмен деңгей",
+      "summaryKk": "Bursa Malaysia Derivatives биржасында ақпан келісімшарты 72 ринггитке (1,71%) төмендеп, 4 139 ринггит/т деңгейінде жабылды — 27 ақпаннан бергі ең төмен көрсеткіш. Дальянь биржасындағы майлардың әлсіреуі (пальма −3,46%) және мұнай бағасының қатарынан төртінші рет төмендеуі қысым жасады.",
+      "titleMs": "Minyak sawit di BMD jatuh ke RM4,139 setan, paras terendah lebih sembilan bulan",
+      "summaryMs": "Kontrak Februari di Bursa Malaysia Derivatives jatuh RM72 (1.71%) kepada RM4,139 setan, penutupan terendah sejak 27 Februari. Minyak yang lebih lemah di Dalian (sawit turun 3.46%) dan penurunan minyak mentah untuk sesi keempat berturut-turut memberi tekanan.",
+      "originalTitle": "Palm hits over 9-month low on weak rival Dalian, crude",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40452627/palm-hits-over-9-month-low-on-weak-rival-dalian-crude",
+      "lang": "en",
+      "topics": [
+        "palm"
+      ],
+      "region": "Малайзия",
+      "sentiment": "bearish",
+      "addedAt": "2026-12-09T05:54:05Z"
+    },
     {
       "id": "2026-12-07-bmd-palm-third-session-loss",
       "publishedAt": "2026-12-07",
