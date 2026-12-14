@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-14",
   "period": {
     "ru": "октябрь 2025 – октябрь 2026 (и действующие нормы прошлых лет)",
     "en": "October 2025 – October 2026 (plus earlier rules still in force)"
@@ -232,8 +232,8 @@
         "en": "No data on voluntary claims for the period. The National Academy of Sciences developed a method to detect palm oil in food."
       },
       "summary": {
-        "ru": "Нормы ЕАЭС. Беларусь — инициатор обязательного указания вида растительного масла в составе.",
-        "en": "EAEU rules. Belarus initiated the push to require the specific vegetable oil in ingredient lists."
+        "ru": "Нормы ЕАЭС. Беларусь — инициатор указания вида растительного масла в составе; поправки в ТР ТС 022/2011 приняты Советом ЕЭК 25.11.2026.",
+        "en": "EAEU rules. Belarus initiated naming the vegetable oil species in ingredient lists; the TR CU 022/2011 amendments were approved by the EEC Council on 25 Nov 2026."
       }
     },
     {
@@ -551,21 +551,21 @@
       "id": "eaeu-022-amend",
       "scope": "EAEU",
       "type": "disclosure",
-      "status": "proposal",
+      "status": "upcoming",
       "date": "",
       "act": {
-        "ru": "Изменения в ТР ТС 022/2011 (разработчик — Беларусь)",
-        "en": "Amendments to TR CU 022/2011 (drafted by Belarus)"
+        "ru": "Решение Совета ЕЭК от 25.11.2026 о внесении изменений в ТР ТС 022/2011 (разработчик — Беларусь); номер и дата публикации уточняются",
+        "en": "EEC Council decision of 25 Nov 2026 amending TR CU 022/2011 (drafted by Belarus); number and publication date to be confirmed"
       },
       "title": {
-        "ru": "Обязательное указание вида растительного масла",
-        "en": "Mandatory naming of the vegetable oil species"
+        "ru": "Обязательное указание видов растительных масел и жиров принято",
+        "en": "Mandatory naming of vegetable oil and fat species adopted"
       },
       "text": {
-        "ru": "Предложено обязать указывать вид масла в составе; Минздрав Казахстана поддержал, «Атамекен» возражал. Изменение пока не принято.",
-        "en": "Proposal to require the oil species in the ingredient list; Kazakhstan’s health ministry supported it, Atameken objected. Not adopted yet."
+        "ru": "Совет ЕЭК 25.11.2026 утвердил изменения в ТР ТС 022/2011: в составе нужно указывать конкретные виды растительных масел и жиров; уточнены перечень аллергенов, надписи о глютене, пищевая ценность. Вступят в силу через 18 месяцев после официального опубликования решения (дата публикации и номер по официальному источнику не проверены; сведения из СМИ).",
+        "en": "On 25 Nov 2026 the EEC Council approved amendments to TR CU 022/2011: ingredient lists must name the specific vegetable oils and fats; allergen list, gluten statements and nutrition information are also clarified. In force 18 months after official publication of the decision (number and publication date not checked against the official source; per media reports)."
       },
-      "url": "https://nkprom.ru/news/v-tr-ts-022-2011-pishchevaya-produktsiya-v-chasti-ee-markirovki-i-tr-ts-022-2011-o-bezopasnosti-sred/"
+      "url": "https://economist.kg/ekonomika/2026/12/01/eaes-tamozhnya-markirovka-produktov/"
     },
     {
       "id": "eaeu-024",
