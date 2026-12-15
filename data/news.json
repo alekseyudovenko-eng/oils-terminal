@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:10:00Z",
+  "updatedAt": "2026-12-15T07:55:00Z",
   "items": [
     {
       "id": "2026-12-14-indonesia-biodiesel-2027-allocation",
@@ -1051,30 +1051,6 @@
       "region": "Малайзия",
       "addedAt": "2026-11-18T05:55:19Z",
       "lang": "en",
-      "sentiment": "bearish"
-    },
-    {
-      "id": "2026-11-14-cpo-outlook-profit-taking",
-      "publishedAt": "2026-11-14",
-      "addedAt": "2026-11-16T05:50:20Z",
-      "title": "Фьючерсы на CPO на следующей неделе могут столкнуться с фиксацией прибыли из-за высоких запасов",
-      "titleEn": "Palm oil futures seen facing profit-taking on high stockpiles",
-      "summaryEn": "Bernama: traders expect profit-taking next week as Malaysian palm oil stocks hit 3.62 Mt in October (MPOB). The benchmark November contract rose RM131 on the week to RM4,180/t; physical CPO for November South rose RM100 to RM4,200/t.",
-      "summary": "Bernama: трейдеры ждут фиксации прибыли на следующей неделе на фоне запасов пальмового масла в Малайзии в 3,62 млн т в октябре (MPOB). Ноябрьский контракт за неделю вырос на 131 ринггит до 4 180 RM/т; физический CPO (ноябрь, юг) — +100 до 4 200 RM/т.",
-      "titleUz": "Yuqori zaxiralar fonida palma yogʻi fyucherslarida foyda fiksatsiyasi kutilmoqda",
-      "summaryUz": "Bernama: treyderlar kelasi hafta foyda fiksatsiyasini kutmoqda, chunki Malayziyada palma yogʻi zaxiralari oktabrda 3,62 mln t ga yetdi (MPOB). Noyabr kontrakti haftada 131 ringgitga oshib, 4 180 RM/t boʻldi; jismoniy CPO (noyabr, janub) 100 ga oshib, 4 200 RM/t.",
-      "titleKk": "Жоғары қорлар аясында пальма майы фьючерстерінде пайданы бекіту күтілуде",
-      "summaryKk": "Bernama: трейдерлер келесі аптада пайданы бекітуді күтеді, себебі Малайзияда пальма майы қорлары қазанда 3,62 млн т-ға жетті (MPOB). Қараша келісімшарты аптасына 131 ринггитке өсіп, 4 180 RM/т болды; физикалық CPO (қараша, оңтүстік) 100-ге өсіп, 4 200 RM/т.",
-      "titleMs": "Niaga hadapan minyak sawit mentah dijangka hadapi pengambilan untung berikutan stok tinggi",
-      "summaryMs": "Bernama: peniaga menjangka pengambilan untung minggu depan kerana stok minyak sawit Malaysia mencecah 3.62 juta tan pada Oktober (MPOB). Kontrak November naik RM131 seminggu kepada RM4,180/tan; harga fizikal MSM November Selatan naik RM100 kepada RM4,200/tan.",
-      "originalTitle": "CPO Futures Set To See Profit-Taking Next Week Amid High Stockpiles",
-      "source": "Bernama",
-      "url": "https://www.bernama.com/en/market/news.php?id=2634139",
-      "lang": "en",
-      "topics": [
-        "palm"
-      ],
-      "region": "Малайзия",
       "sentiment": "bearish"
     }
   ]
