@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-17T05:50:55Z",
+  "updatedAt": "2026-12-18T05:56:03Z",
   "items": [
+    {
+      "id": "2026-12-18-palm-rally-4614",
+      "publishedAt": "2026-12-18",
+      "addedAt": "2026-12-18T05:56:03Z",
+      "title": "Пальмовое масло на BMD дорожает: мартовский контракт +3,48% до 4 614 ринггит/т, максимум закрытия с 2 ноября",
+      "summary": "По данным Reuters, рост на 155 ринггитов поддержали сильный экспортный спрос и ожидаемое снижение выпуска в ближайшее время. По оценкам сюрвейеров, экспорт Малайзии за 1–15 декабря вырос на 2,6–6,1% к предыдущему месяцу.",
+      "titleEn": "Palm Oil Surges 3.5% to Highest Close Since Nov. 2 on Export Demand",
+      "summaryEn": "March futures rose 155 ringgit to 4,614 ringgit a ton, backed by strong export demand and expected lower near-term output. Cargo surveyors put Dec. 1-15 exports up 2.6%-6.1% from a month earlier.",
+      "titleUz": "BMDda palma yogʻi qimmatlashmoqda: mart kontrakti +3,48%, 4 614 ringgit/t, 2-noyabrdan beri eng yuqori yopilish",
+      "summaryUz": "Reuters maʼlumotiga koʻra, 155 ringgitlik oʻsishni kuchli eksport talabi va yaqin vaqtda ishlab chiqarish kamayishi kutilmoqda. Surveyerlar baholashicha, Malayziya eksporti 1–15-dekabrda oldingi oyga nisbatan 2,6–6,1% oshgan.",
+      "titleKk": "BMD-де пальма майы қымбаттауда: наурыз келісімшарты +3,48%, 4 614 ринггит/т, 2 қарашадан бергі ең жоғары жабылу",
+      "summaryKk": "Reuters деректері бойынша, 155 ринггиттік өсімді күшті экспорттық сұраныс және жақын арада өндірістің төмендеуі күтілуде. Сюрвейерлер бағалауынша, Малайзия экспорты 1–15 желтоқсанда алдыңғы айға қарағанда 2,6–6,1%-ға өскен.",
+      "titleMs": "Minyak sawit melonjak 3.48% ke RM4,614 satu tan, penutup tertinggi sejak 2 November",
+      "summaryMs": "Menurut Reuters, kenaikan RM155 disokong permintaan eksport yang kukuh dan jangkaan pengeluaran lebih rendah dalam jangka terdekat. Juruukur kargo menganggarkan eksport 1–15 Disember naik 2.6%–6.1% berbanding sebulan lalu.",
+      "originalTitle": "Malaysian palm oil futures rally",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40454205/malaysian-palm-oil-futures-rally",
+      "lang": "en",
+      "topics": [
+        "palm"
+      ],
+      "region": "Малайзия",
+      "sentiment": "bullish"
+    },
+    {
+      "id": "2026-12-18-oil-weekly-gain-tanker-attacks",
+      "publishedAt": "2026-12-18",
+      "addedAt": "2026-12-18T05:56:03Z",
+      "title": "Нефть на пути к недельному росту более 5%: Brent $89,49 на фоне атак Ирана на танкеры",
+      "summary": "По данным Reuters, Brent к 04:20 GMT подешевел на 0,19% до $89,49, WTI — до $81,30; оба сорта идут к росту более 5% за неделю. Иран в четверг атаковал не менее восьми танкеров на Ближнем Востоке — больше всего за день с начала войны в феврале.",
+      "titleEn": "Oil Heads for 5% Weekly Gain as Iran Tanker Attacks Revive Risk Premium",
+      "summaryEn": "Brent was at $89.49 a barrel and WTI at $81.30 by 0420 GMT, both on track for weekly gains above 5%. Iran hit at least eight oil tankers in the Middle East on Thursday, the most in a single day since the war began in February.",
+      "titleUz": "Neft haftalik 5% dan ortiq oʻsish sari: Brent $89,49, Eronning tankerlarga hujumlari fonida",
+      "summaryUz": "Reuters maʼlumotiga koʻra, Brent GMT 04:20 da 0,19% arzonlashib $89,49 boʻldi, WTI esa $81,30; ikkala marka haftalik 5% dan ortiq oʻsish sari ketmoqda. Eron payshanba kuni Yaqin Sharqda kamida sakkizta tankerga hujum qildi — fevraldagi urush boshlangandan beri bir kunda eng koʻp.",
+      "titleKk": "Мұнай апталық 5%-дан астам өсімге бет алды: Brent $89,49, Иранның танкерлерге шабуылдары аясында",
+      "summaryKk": "Reuters деректері бойынша, Brent GMT 04:20-да 0,19%-ға арзандап $89,49 болды, WTI — $81,30; екі маркасы да апталық 5%-дан астам өсімге бет алды. Иран бейсенбіде Таяу Шығыста кемінде сегіз танкерге шабуыл жасады — ақпандағы соғыс басталғалы бір күндегі ең көп көрсеткіш.",
+      "titleMs": "Minyak menuju kenaikan mingguan lebih 5%: Brent $89.49 susulan serangan Iran ke atas kapal tangki",
+      "summaryMs": "Menurut Reuters, Brent turun 0.19% kepada $89.49 setong pada 0420 GMT dan WTI $81.30; kedua-duanya menuju kenaikan mingguan melebihi 5%. Iran menyerang sekurang-kurangnya lapan kapal tangki minyak di Timur Tengah pada Khamis, paling banyak dalam sehari sejak perang bermula pada Februari.",
+      "originalTitle": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://brecorder.com/news/40454232/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium",
+      "lang": "en",
+      "topics": [
+        "biofuel"
+      ],
+      "region": "Ближний Восток",
+      "sentiment": "bullish"
+    },
     {
       "id": "2026-12-17-palm-seventh-session-4562",
       "publishedAt": "2026-12-17",
