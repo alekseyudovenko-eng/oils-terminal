@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-21",
   "period": {
     "ru": "октябрь 2025 – октябрь 2026 (и действующие нормы прошлых лет)",
     "en": "October 2025 – October 2026 (plus earlier rules still in force)"
@@ -552,20 +552,20 @@
       "scope": "EAEU",
       "type": "disclosure",
       "status": "upcoming",
-      "date": "",
+      "date": "2028-06-17",
       "act": {
-        "ru": "Решение Совета ЕЭК от 25.11.2026 о внесении изменений в ТР ТС 022/2011 (разработчик — Беларусь); номер и дата публикации уточняются",
-        "en": "EEC Council decision of 25 Nov 2026 amending TR CU 022/2011 (drafted by Belarus); number and publication date to be confirmed"
+        "ru": "Решение Совета ЕЭК от 25.11.2026 № 145 «О внесении изменений в ТР ТС 022/2011» (разработчик — Беларусь)",
+        "en": "EEC Council Decision No. 145 of 25 Nov 2026 amending TR CU 022/2011 (drafted by Belarus)"
       },
       "title": {
         "ru": "Обязательное указание видов растительных масел и жиров принято",
         "en": "Mandatory naming of vegetable oil and fat species adopted"
       },
       "text": {
-        "ru": "Совет ЕЭК 25.11.2026 утвердил изменения в ТР ТС 022/2011: в составе нужно указывать конкретные виды растительных масел и жиров; уточнены перечень аллергенов, надписи о глютене, пищевая ценность. Вступят в силу через 18 месяцев после официального опубликования решения (дата публикации и номер по официальному источнику не проверены; сведения из СМИ).",
-        "en": "On 25 Nov 2026 the EEC Council approved amendments to TR CU 022/2011: ingredient lists must name the specific vegetable oils and fats; allergen list, gluten statements and nutrition information are also clarified. In force 18 months after official publication of the decision (number and publication date not checked against the official source; per media reports)."
+        "ru": "Совет ЕЭК 25.11.2026 утвердил изменения в ТР ТС 022/2011: в составе нужно указывать конкретные виды растительных масел и жиров; уточнены перечень аллергенов, надписи о глютене, пищевая ценность. Решение опубликовано 17.12.2026 и вступает в силу через 18 месяцев после официального опубликования — 17.06.2028 (по базе Альта-Софт; на сайте ЕЭК текст пока не найден).",
+        "en": "On 25 Nov 2026 the EEC Council approved amendments to TR CU 022/2011: ingredient lists must name the specific vegetable oils and fats; allergen list, gluten statements and nutrition information are also clarified. Published 17 Dec 2026; in force 18 months after official publication — 17 Jun 2028 (per the Alta-Soft database; the text is not yet found on the EEC site)."
       },
-      "url": "https://economist.kg/ekonomika/2026/12/01/eaes-tamozhnya-markirovka-produktov/"
+      "url": "https://www.alta.ru/tamdoc/26s00145/"
     },
     {
       "id": "eaeu-024",
