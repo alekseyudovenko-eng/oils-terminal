@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-18T05:56:03Z",
+  "updatedAt": "2026-12-21T07:55:00Z",
   "items": [
+    {
+      "id": "2026-12-20-palm-weekly-gain-6-85",
+      "publishedAt": "2026-12-20",
+      "addedAt": "2026-12-21T07:55:00Z",
+      "title": "Пальмовое масло на BMD в пятницу подешевело на 1,3% до 4 555 ринггит/т, но за неделю выросло на 6,85%",
+      "summary": "По данным Reuters, мартовский контракт потерял 60 ринггитов; недельный прирост — крупнейший с 2 марта. Давили большие запасы и снижение нефти; снижение ограничили тенденция к сокращению предложения и фиксация позиций на конец года.",
+      "titleEn": "Palm Oil Slips 1.3% Friday but Posts 6.85% Weekly Gain, Biggest Since March",
+      "summaryEn": "March futures fell 60 ringgit to 4,555 ringgit a ton, per Reuters, ending a two-week loss. Heavy stockpiles and weaker crude weighed; year-end position squaring and tighter supply prospects limited the decline.",
+      "titleUz": "BMDda palma yogʻi juma kuni 1,3% arzonlashib 4 555 ringgit/t boʻldi, ammo hafta davomida 6,85% oʻsdi",
+      "summaryUz": "Reuters maʼlumotiga koʻra, mart kontrakti 60 ringgitga arzonlashdi; haftalik oʻsish 2-martdan beri eng yirigi. Katta zaxiralar va neftning pasayishi bosim oʻtkazdi; taklifning qisqarishi kutilmasi va yil oxiridagi pozitsiyalarni yopish pasayishni cheklab qoʻydi.",
+      "titleKk": "BMD-де пальма майы жұма күні 1,3%-ға арзандап 4 555 ринггит/т болды, бірақ апта ішінде 6,85%-ға өсті",
+      "summaryKk": "Reuters дерегі бойынша наурыз келісімшарты 60 ринггитке төмендеді; апталық өсім 2 наурыздан бергі ең ірісі. Үлкен қорлар мен мұнай бағасының төмендеуі қысым жасады; ұсыныстың қысқаруы күтілімі мен жыл соңындағы позицияларды жабу төмендеуді шектеді.",
+      "titleMs": "Minyak sawit BMD jatuh 1.3% pada Jumaat kepada 4,555 ringgit/tan, tetapi naik 6.85% seminggu",
+      "summaryMs": "Menurut Reuters, kontrak Mac susut 60 ringgit; kenaikan mingguan adalah yang terbesar sejak 2 Mac. Stok besar dan harga minyak mentah lebih lemah menekan pasaran; jangkaan bekalan lebih ketat dan penyelarasan kedudukan akhir tahun mengehadkan kejatuhan.",
+      "originalTitle": "Malaysian palm oil futures lower",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40454452/malaysian-palm-oil-futures-lower",
+      "lang": "en",
+      "topics": [
+        "palm"
+      ],
+      "region": "Малайзия",
+      "sentiment": "neutral"
+    },
     {
       "id": "2026-12-18-palm-rally-4614",
       "publishedAt": "2026-12-18",
@@ -1182,105 +1206,6 @@
       ],
       "region": "Чёрное море",
       "sentiment": "bullish"
-    },
-    {
-      "id": "2026-11-19-cpo-close-lower-dalian-soyoil",
-      "publishedAt": "2026-11-19",
-      "title": "Фьючерсы на CPO снизились: декабрьский контракт −RM44 до RM4 142/т, январский −RM48 до RM4 253/т",
-      "titleEn": "Palm oil futures fall as Dalian oils, soyoil weaken; Dec at RM4,142",
-      "summary": "Фьючерсы BMD закрылись ниже под давлением слабых даляньских растительных масел и соевого масла: декабрь −RM44 до RM4 142/т, январь 2027 −RM48 до RM4 253/т. Трейдер Дэвид Нг (Iceberg X) указал на высокие запасы Малайзии и замедление экспортного спроса; поддержка около RM4 200, сопротивление RM4 350.",
-      "summaryEn": "BMD palm futures closed lower on weaker Dalian vegetable oils and soyoil: Dec fell RM44 to RM4,142/t and Jan 2027 fell RM48 to RM4,253/t. Trader David Ng of Iceberg X cited high Malaysian inventories and slowing export demand; support near RM4,200, resistance at RM4,350.",
-      "titleUz": "CPO fyuchers narxlari tushdi: dekabr shartnomasi RM44 ga arzonlashib RM4 142/t boʻldi",
-      "summaryUz": "BMD fyucherslari Dalian oʻsimlik yogʻlari va soya yogʻining pasayishi bosimida pastroq yopildi: dekabr RM44 ga tushib RM4 142/t, yanvar-2027 RM48 ga tushib RM4 253/t boʻldi. Treyder Devid Ng (Iceberg X) Malayziyadagi yuqori zaxiralar va eksport talabining sekinlashuvini taʼkidladi; qoʻllab-quvvatlash — taxminan RM4 200, qarshilik — RM4 350.",
-      "titleKk": "CPO фьючерстері төмендеді: желтоқсан келісімшарты RM44-ке арзандап RM4 142/т болды",
-      "summaryKk": "BMD фьючерстері Dalian өсімдік майлары мен соя майының әлсіреуі салдарынан төмен жабылды: желтоқсан RM44-ке түсіп RM4 142/т, қаңтар-2027 RM48-ге түсіп RM4 253/т болды. Трейдер Дэвид Нг (Iceberg X) Малайзиядағы жоғары қорлар мен экспорттық сұраныстың баяулауын атады; қолдау — шамамен RM4 200, қарсылық — RM4 350.",
-      "titleMs": "Niaga hadapan CPO jatuh: kontrak Disember turun RM44 kepada RM4,142 setan",
-      "summaryMs": "Niaga hadapan BMD ditutup lebih rendah akibat minyak sayuran Dalian dan minyak soya yang lemah: Disember turun RM44 kepada RM4,142 setan dan Januari 2027 turun RM48 kepada RM4,253. Peniaga David Ng dari Iceberg X menyebut inventori Malaysia yang tinggi dan permintaan eksport yang perlahan; sokongan sekitar RM4,200, rintangan RM4,350.",
-      "originalTitle": "CPO Futures Close Lower On Weaker Vegetable, Soy Bean Oil Prices",
-      "source": "Bernama",
-      "url": "https://www.bernama.com/en/market/news.php?id=2636862",
-      "lang": "en",
-      "topics": [
-        "palm"
-      ],
-      "region": "Малайзия",
-      "addedAt": "2026-11-20T05:50:29Z",
-      "sentiment": "bearish"
-    },
-    {
-      "id": "2026-11-19-kazakhstan-sunoil-output-57pct",
-      "publishedAt": "2026-11-19",
-      "title": "Казахстан: производство нерафинированного подсолнечного масла выросло на 57% за два месяца сезона 2026/27",
-      "titleEn": "Kazakhstan's unrefined sunflower oil output jumps 57% in first two months of season",
-      "summary": "По данным Нацассоциации переработчиков масличных, за первые два месяца сезона 2026/27 заводы выпустили свыше 141 тыс. т пищевых масел (+39% г/г); выпуск нерафинированного подсолнечного масла вырос на 57%, рафинированного — на 39%. Заводы по-прежнему сталкиваются с нехваткой сырья и работают ниже мощности.",
-      "summaryEn": "Per the National Association of Oilseed Processors, Kazakh mills produced over 141,000 t of edible oils in the first two months of 2026/27, up 39% y/y; unrefined sunflower oil output rose 57% and refined 39%. Plants still face raw material shortages and run below capacity.",
-      "titleUz": "Qozogʻiston: 2026/27 mavsumining dastlabki ikki oyida xom kungaboqar yogʻi ishlab chiqarish 57% oshdi",
-      "summaryUz": "Moyli ekinlarni qayta ishlovchilar milliy assotsiatsiyasi maʼlumotiga koʻra, 2026/27 mavsumining dastlabki ikki oyida zavodlar 141 ming t dan ortiq oziq-ovqat yogʻi ishlab chiqardi (+39% yillik); rafinadlanmagan kungaboqar yogʻi ishlab chiqarish 57% ga, rafinadlangani 39% ga oshdi. Zavodlar hamon xomashyo tanqisligiga duch kelmoqda va quvvatdan past ishlamoqda.",
-      "titleKk": "Қазақстан: 2026/27 маусымының алғашқы екі айында тазартылмаған күнбағыс майының өндірісі 57%-ға өсті",
-      "summaryKk": "Майлы дақылдарды өңдеушілердің ұлттық қауымдастығы деректері бойынша, 2026/27 маусымының алғашқы екі айында зауыттар 141 мың тоннадан астам тағамдық май өндірді (+39% жылдық); тазартылмаған күнбағыс майының өндірісі 57%-ға, тазартылғанының өндірісі 39%-ға өсті. Зауыттар әлі де шикізат тапшылығына тап болып, қуаттылықтан төмен жұмыс істеуде.",
-      "titleMs": "Kazakhstan: pengeluaran minyak bunga matahari tidak ditapis melonjak 57% dalam dua bulan pertama musim",
-      "summaryMs": "Menurut Persatuan Kebangsaan Pemproses Bijian Minyak, kilang Kazakhstan mengeluarkan lebih 141,000 tan minyak makan dalam dua bulan pertama 2026/27, naik 39% tahun ke tahun; pengeluaran minyak bunga matahari tidak ditapis naik 57% dan yang ditapis 39%. Kilang masih berdepan kekurangan bahan mentah dan beroperasi di bawah kapasiti.",
-      "originalTitle": "Kazakhstan boosts sunflower oil production by 57% despite raw material shortages",
-      "source": "UkrAgroConsult (Kaztag)",
-      "url": "https://ukragroconsult.com/en/news/kazakhstan-boosts-sunflower-oil-production-by-57-despite-raw-material-shortages/",
-      "lang": "en",
-      "topics": [
-        "sunflower",
-        "trade"
-      ],
-      "region": "Казахстан",
-      "addedAt": "2026-11-20T05:50:29Z",
-      "sentiment": "bearish"
-    },
-    {
-      "id": "2026-11-19-russia-ukraine-sunoil-share-usda",
-      "publishedAt": "2026-11-19",
-      "title": "Россия в 2025/26 обогнала Украину по экспорту подсолнечного масла (4,2 против 4,036 млн т по USDA)",
-      "titleEn": "Russia overtook Ukraine in sunflower oil exports in 2025/26, USDA data show",
-      "summary": "По данным USDA, в 2025/26 МГ Россия экспортировала 4,2 млн т подсолнечного масла против 4,036 млн т у Украины; на 2026/27 USDA прогнозирует 5 млн т у Украины и 4,85 млн т у России. После сообщений об остановке заводов оптовые цены в Европе за день выросли на $60–65/т.",
-      "summaryEn": "Per USDA, Russia exported 4.2 Mt of sunflower oil in 2025/26 vs 4.036 Mt for Ukraine; USDA forecasts 5 Mt for Ukraine and 4.85 Mt for Russia in 2026/27. European wholesale prices rose $60–65/t in a day after reports of plant shutdowns.",
-      "titleUz": "Rossiya 2025/26 da kungaboqar yogʻi eksporti boʻyicha Ukrainadan oldinga oʻtdi (USDA: 4,2 va 4,036 mln t)",
-      "summaryUz": "USDA maʼlumotiga koʻra, 2025/26 marketing yilida Rossiya 4,2 mln t kungaboqar yogʻi eksport qildi, Ukraina — 4,036 mln t; 2026/27 uchun USDA Ukraina uchun 5 mln t, Rossiya uchun 4,85 mln t prognoz qilmoqda. Zavodlar toʻxtagani haqidagi xabarlardan soʻng Yevropada ulgurji narxlar bir kunda $60–65/t ga oshdi.",
-      "titleKk": "Ресей 2025/26 маусымында күнбағыс майын экспорттау бойынша Украинадан озды (USDA: 4,2 және 4,036 млн т)",
-      "summaryKk": "USDA деректері бойынша, 2025/26 маркетингтік жылда Ресей 4,2 млн т күнбағыс майын экспорттады, Украина — 4,036 млн т; 2026/27 үшін USDA Украина бойынша 5 млн т, Ресей бойынша 4,85 млн т болжайды. Зауыттардың тоқтағаны туралы хабарлардан кейін Еуропада көтерме бағалар бір күнде $60–65/т-ға өсті.",
-      "titleMs": "Rusia mengatasi Ukraine dalam eksport minyak bunga matahari 2025/26 (USDA: 4.2 vs 4.036 juta tan)",
-      "summaryMs": "Menurut USDA, Rusia mengeksport 4.2 juta tan minyak bunga matahari pada 2025/26 berbanding 4.036 juta tan bagi Ukraine; USDA meramalkan 5 juta tan bagi Ukraine dan 4.85 juta tan bagi Rusia pada 2026/27. Harga borong di Eropah naik $60–65 setan dalam sehari selepas laporan penutupan kilang.",
-      "originalTitle": "Russia seeks to capture global sunflower oil market share by attacking Ukrainian crushing plants",
-      "source": "UkrAgroConsult (Censor.NET)",
-      "url": "https://ukragroconsult.com/en/news/russia-seeks-to-capture-global-sunflower-oil-market-share-by-attacking-ukrainian-crushing-plants/",
-      "lang": "en",
-      "topics": [
-        "sunflower",
-        "trade"
-      ],
-      "region": "Украина",
-      "addedAt": "2026-11-20T05:50:29Z",
-      "sentiment": "neutral"
-    },
-    {
-      "id": "2026-11-19-bunker-biofuel-sales-decline",
-      "publishedAt": "2026-11-19",
-      "title": "Продажи биотопливных бункерных смесей в Роттердаме в III кв. упали на 41,9% к/к до 139,4 тыс. т",
-      "titleEn": "Marine biofuel blend sales slump at Rotterdam and Singapore bunkering hubs",
-      "summary": "В Роттердаме в III кв. 2026 г. продажи биотопливных смесей составили 139,4 тыс. т (−41,9% к/к, −29,8% г/г); в Сингапуре в октябре — 54,2 тыс. т (−34,9% м/м, −13,8% г/г). Участники рынка связывают спад в Роттердаме в основном с правилами ЕС по парниковым газам.",
-      "summaryEn": "Rotterdam biofuel blend sales were 139.4 thousand t in Q3 2026 (−41.9% q/q, −29.8% y/y); Singapore sold 54.2 thousand t in October (−34.9% m/m, −13.8% y/y). Market participants attribute the Rotterdam decline mainly to EU greenhouse gas rules.",
-      "titleUz": "Rotterdamda III chorakda biyoyoqilgʻi aralashmalari savdosi 41,9% ga tushib, 139,4 ming t boʻldi",
-      "summaryUz": "Rotterdamda 2026-yil III choragida biyoyoqilgʻi aralashmalari savdosi 139,4 ming t ni tashkil etdi (chorakka nisbatan −41,9%, yillik −29,8%); Singapurda oktyabrda — 54,2 ming t (oyga nisbatan −34,9%, yillik −13,8%). Bozor ishtirokchilari Rotterdamdagi pasayishni asosan EIning issiqxona gazlari qoidalari bilan bogʻlamoqda.",
-      "titleKk": "Роттердамда III тоқсанда биоотын қоспаларының сатылымы 41,9%-ға құлап, 139,4 мың т болды",
-      "summaryKk": "Роттердамда 2026 жылғы III тоқсанда биоотын қоспаларының сатылымы 139,4 мың тоннаны құрады (тоқсанға шаққанда −41,9%, жылдық −29,8%); Сингапурда қазанда — 54,2 мың т (айға шаққанда −34,9%, жылдық −13,8%). Нарық қатысушылары Роттердамдағы құлдырауды негізінен ЕО-ның парниктік газдар ережелерімен байланыстырады.",
-      "titleMs": "Jualan campuran biobahan api marin di Rotterdam suku ke-3 jatuh 41.9% kepada 139.4 ribu tan",
-      "summaryMs": "Jualan campuran biobahan api di Rotterdam pada suku ketiga 2026 ialah 139.4 ribu tan (−41.9% suku ke suku, −29.8% tahun ke tahun); di Singapura pada Oktober 54.2 ribu tan (−34.9% bulan ke bulan, −13.8% tahun ke tahun). Peserta pasaran mengaitkan kemerosotan di Rotterdam terutamanya dengan peraturan gas rumah hijau EU.",
-      "originalTitle": "Marine biofuel sales decline at the world’s two largest bunkering hubs",
-      "source": "UkrAgroConsult",
-      "url": "https://ukragroconsult.com/en/news/marine-biofuel-sales-decline-at-the-worlds-two-largest-bunkering-hubs/",
-      "lang": "en",
-      "topics": [
-        "biofuel",
-        "policy"
-      ],
-      "region": "Нидерланды, Сингапур",
-      "addedAt": "2026-11-20T05:50:29Z",
-      "sentiment": "bearish"
     }
   ]
 }
