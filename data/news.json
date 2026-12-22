@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-21T07:55:00Z",
+  "updatedAt": "2026-12-22T05:49:36Z",
   "items": [
+    {
+      "id": "2026-12-21-palm-seven-week-high",
+      "publishedAt": "2026-12-21",
+      "addedAt": "2026-12-22T05:49:36Z",
+      "title": "Пальмовое масло на BMD выросло на 2,7% до 4 676 ринггит/т — максимум за семь недель; экспорт 1–20 декабря +9,7–10,3%",
+      "summary": "По данным Reuters, мартовский контракт прибавил 123 ринггита. Экспорт продукции из Малайзии за 1–20 декабря вырос на 9,7% по данным Intertek и на 10,3% по данным AmSpec; рост поддержали соседние масла и нефть.",
+      "titleEn": "Palm Oil Hits Seven-Week High at 4,676 Ringgit as Dec 1-20 Exports Climb",
+      "summaryEn": "March futures rose 123 ringgit, or 2.7%, to 4,676 ringgit a ton, per Reuters. Malaysia's Dec 1-20 palm product exports rose 9.7% per Intertek and 10.3% per AmSpec; rival oils and crude also supported prices.",
+      "titleUz": "BMDda palma yogʻi 2,7% oshib 4 676 ringgit/t boʻldi — yetti haftalik maksimum; 1–20 dekabr eksporti +9,7–10,3%",
+      "summaryUz": "Reuters maʼlumotiga koʻra, mart kontrakti 123 ringgitga oshdi. Malayziyadan mahsulot eksporti 1–20 dekabrda Intertek maʼlumotiga koʻra 9,7%, AmSpec maʼlumotiga koʻra 10,3% oshdi; oʻsishni raqobatdosh yogʻlar va neft qoʻllab-quvvatladi.",
+      "titleKk": "BMD-де пальма майы 2,7%-ға өсіп 4 676 ринггит/т болды — жеті апталық максимум; 1–20 желтоқсан экспорты +9,7–10,3%",
+      "summaryKk": "Reuters дерегі бойынша наурыз келісімшарты 123 ринггитке өсті. Малайзиядан өнім экспорты 1–20 желтоқсанда Intertek бойынша 9,7%-ға, AmSpec бойынша 10,3%-ға өсті; өсімді іргелес майлар мен мұнай қолдады.",
+      "titleMs": "Minyak sawit BMD naik 2.7% kepada 4,676 ringgit/tan — tertinggi tujuh minggu; eksport 1–20 Dis naik 9.7–10.3%",
+      "summaryMs": "Menurut Reuters, kontrak Mac naik 123 ringgit. Eksport produk Malaysia pada 1–20 Disember naik 9.7% menurut Intertek dan 10.3% menurut AmSpec; minyak pesaing dan minyak mentah turut menyokong harga.",
+      "originalTitle": "Palm oil closes at seven-week high on stronger rival oils, crude",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40454620/palm-oil-closes-at-seven-week-high-on-stronger-rival-oils-crude",
+      "lang": "en",
+      "topics": [
+        "palm",
+        "trade"
+      ],
+      "region": "Малайзия",
+      "sentiment": "bullish"
+    },
     {
       "id": "2026-12-20-palm-weekly-gain-6-85",
       "publishedAt": "2026-12-20",
@@ -123,6 +148,31 @@
       "sentiment": "bullish"
     },
     {
+      "id": "2026-12-17-ukraine-sunseed-prices-exports",
+      "publishedAt": "2026-12-17",
+      "addedAt": "2026-12-22T05:49:36Z",
+      "title": "Цены на подсолнечник в Украине выросли на 500–800 грн/т; экспорт подсолнечного масла 1–10 декабря — 136 тыс. т",
+      "summary": "По данным Graintrade, переработчики платят 14 000–15 000 грн/т с НДС. Предложения на масло в порты Дуная — $1 070–1 080/т, в Индию — $1 370–1 380/т (−$10–20). Экспорт масла за 10 дней декабря — 136 тыс. т.",
+      "titleEn": "Ukraine Sunseed Prices Rise as December Sunflower Oil Exports Reach 136,000 Tons",
+      "summaryEn": "Per Graintrade, crushers pay UAH 14,000-15,000/t incl. VAT. Bids for oil at Danube ports held at $1,070-1,080/t; India bids fell $10-20 to $1,370-1,380/t. Oil exports in Dec 1-10 were 136,000 tons.",
+      "titleUz": "Ukrainada kungaboqar narxlari 500–800 grn/t ga oshdi; dekabr birinchi 10 kunida kungaboqar yogʻi eksporti — 136 ming t",
+      "summaryUz": "Graintrade maʼlumotiga koʻra, qayta ishlovchilar QQS bilan 14 000–15 000 grn/t toʻlamoqda. Dunay portlariga yogʻ takliflari — $1 070–1 080/t, Hindistonga — $1 370–1 380/t ($10–20 ga arzon). Dekabrning 10 kunida yogʻ eksporti — 136 ming t.",
+      "titleKk": "Украинада күнбағыс бағасы 500–800 грн/т-ға өсті; желтоқсанның алғашқы 10 күнінде күнбағыс майы экспорты — 136 мың т",
+      "summaryKk": "Graintrade деректері бойынша өңдеушілер ҚҚС-пен 14 000–15 000 грн/т төлейді. Дунай порттарына май ұсыныстары — $1 070–1 080/т, Үндістанға — $1 370–1 380/т ($10–20-ға төмен). Желтоқсанның 10 күнінде май экспорты — 136 мың т.",
+      "titleMs": "Harga biji bunga matahari Ukraine naik UAH 500–800/tan; eksport minyak 1–10 Dis 136,000 tan",
+      "summaryMs": "Menurut Graintrade, pemproses membayar UAH 14,000–15,000/tan termasuk VAT. Bida minyak ke pelabuhan Danube kekal $1,070–1,080/tan; bida India turun $10–20 kepada $1,370–1,380/tan. Eksport minyak 1–10 Disember ialah 136,000 tan.",
+      "originalTitle": "Stronger exports support sunseed purchase prices in Ukraine",
+      "source": "UkrAgroConsult (Graintrade)",
+      "url": "https://ukragroconsult.com/en/news/stronger-exports-support-sunseed-purchase-prices-in-ukraine/",
+      "lang": "en",
+      "topics": [
+        "sunflower",
+        "trade"
+      ],
+      "region": "Украина",
+      "sentiment": "neutral"
+    },
+    {
       "id": "2026-12-16-us-nopa-november-crush",
       "publishedAt": "2026-12-16",
       "addedAt": "2026-12-17T05:50:55Z",
@@ -197,6 +247,31 @@
       "sentiment": "neutral"
     },
     {
+      "id": "2026-12-16-bmd-fifth-gain",
+      "publishedAt": "2026-12-16",
+      "addedAt": "2026-12-16T05:50:23Z",
+      "title": "Пальмовое масло на BMD выросло пятую сессию подряд — до 4 314 ринггит/т",
+      "titleEn": "Malaysian palm oil gains for fifth day to RM4,314",
+      "summaryEn": "The February contract rose 17 ringgit (0.4%) to 4,314 ringgit a ton. Cargo surveyors estimate December 1–15 palm product exports rose 2.6% to 6.1%.",
+      "summary": "Февральский контракт прибавил 17 ринггит (0,4%) до 4 314 ринггит/т. По оценкам сюрвейеров, экспорт пальмопродуктов Малайзии 1–15 декабря вырос на 2,6–6,1%.",
+      "titleUz": "BMDda palma yogʻi ketma-ket beshinchi sessiyada oshib, 4 314 ringgit/t boʻldi",
+      "summaryUz": "Fevral kontrakti 17 ringgitga (0,4%) oshib, 4 314 ringgit/t boʻldi. Syurveyerlar bahosiga koʻra, 1–15 dekabrda Malayziyaning palma mahsulotlari eksporti 2,6–6,1% oshgan.",
+      "titleKk": "BMD-де пальма майы қатарынан бесінші сессияда қымбаттап, 4 314 ринггит/т болды",
+      "summaryKk": "Ақпан келісімшарты 17 ринггитке (0,4%) өсіп, 4 314 ринггит/т болды. Сюрвейерлердің бағалауынша, 1–15 желтоқсанда Малайзияның пальма өнімдерінің экспорты 2,6–6,1% өсті.",
+      "titleMs": "Minyak sawit di BMD naik sesi kelima berturut-turut kepada RM4,314",
+      "summaryMs": "Kontrak Februari naik RM17 (0.4%) kepada RM4,314 setan. Juruukur kargo menganggarkan eksport produk sawit Malaysia bagi 1–15 Disember naik 2.6% hingga 6.1%.",
+      "originalTitle": "Malaysian palm oil climb on lower output hopes",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40453808/malaysian-palm-oil-climb-on-lower-output-hopes",
+      "lang": "en",
+      "topics": [
+        "palm",
+        "trade"
+      ],
+      "region": "Малайзия",
+      "sentiment": "bullish"
+    },
+    {
       "id": "2026-12-15-eudr-applies-30-december",
       "publishedAt": "2026-12-15",
       "addedAt": "2026-12-17T05:50:55Z",
@@ -222,31 +297,6 @@
       ],
       "region": "ЕС",
       "sentiment": "neutral"
-    },
-    {
-      "id": "2026-12-16-bmd-fifth-gain",
-      "publishedAt": "2026-12-16",
-      "addedAt": "2026-12-16T05:50:23Z",
-      "title": "Пальмовое масло на BMD выросло пятую сессию подряд — до 4 314 ринггит/т",
-      "titleEn": "Malaysian palm oil gains for fifth day to RM4,314",
-      "summaryEn": "The February contract rose 17 ringgit (0.4%) to 4,314 ringgit a ton. Cargo surveyors estimate December 1–15 palm product exports rose 2.6% to 6.1%.",
-      "summary": "Февральский контракт прибавил 17 ринггит (0,4%) до 4 314 ринггит/т. По оценкам сюрвейеров, экспорт пальмопродуктов Малайзии 1–15 декабря вырос на 2,6–6,1%.",
-      "titleUz": "BMDda palma yogʻi ketma-ket beshinchi sessiyada oshib, 4 314 ringgit/t boʻldi",
-      "summaryUz": "Fevral kontrakti 17 ringgitga (0,4%) oshib, 4 314 ringgit/t boʻldi. Syurveyerlar bahosiga koʻra, 1–15 dekabrda Malayziyaning palma mahsulotlari eksporti 2,6–6,1% oshgan.",
-      "titleKk": "BMD-де пальма майы қатарынан бесінші сессияда қымбаттап, 4 314 ринггит/т болды",
-      "summaryKk": "Ақпан келісімшарты 17 ринггитке (0,4%) өсіп, 4 314 ринггит/т болды. Сюрвейерлердің бағалауынша, 1–15 желтоқсанда Малайзияның пальма өнімдерінің экспорты 2,6–6,1% өсті.",
-      "titleMs": "Minyak sawit di BMD naik sesi kelima berturut-turut kepada RM4,314",
-      "summaryMs": "Kontrak Februari naik RM17 (0.4%) kepada RM4,314 setan. Juruukur kargo menganggarkan eksport produk sawit Malaysia bagi 1–15 Disember naik 2.6% hingga 6.1%.",
-      "originalTitle": "Malaysian palm oil climb on lower output hopes",
-      "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40453808/malaysian-palm-oil-climb-on-lower-output-hopes",
-      "lang": "en",
-      "topics": [
-        "palm",
-        "trade"
-      ],
-      "region": "Малайзия",
-      "sentiment": "bullish"
     },
     {
       "id": "2026-12-15-malaysia-january-cpo-duty",
@@ -351,6 +401,31 @@
       ],
       "region": "Казахстан",
       "sentiment": "neutral"
+    },
+    {
+      "id": "2026-12-15-india-sea-nov-edible-oil-imports",
+      "publishedAt": "2026-12-15",
+      "addedAt": "2026-12-22T05:49:36Z",
+      "title": "Импорт съедобных масел Индией в ноябре вырос на 23% до 1,482 млн т; сырого пальмового — до 961 тыс. т",
+      "summary": "По данным SEA, импорт съедобных масел в ноябре составил 14,82 лакх т против 12,05 лакх т год назад; сырого пальмового масла — 9,61 лакх т против 6,27 лакх т. Общий импорт растительных масел — 15,27 лакх т.",
+      "titleEn": "India's November Edible Oil Imports Jump 23% to 1.48 Million Tons",
+      "summaryEn": "Per SEA, edible oil imports were 14.82 lakh tons in November versus 12.05 lakh a year earlier; crude palm oil rose to 9.61 lakh tons from 6.27 lakh. Total vegetable oil imports were 15.27 lakh tons.",
+      "titleUz": "Hindiston noyabrda yeyiladigan yogʻ importini 23% oshirib 1,482 mln t ga yetkazdi",
+      "summaryUz": "SEA maʼlumotiga koʻra, noyabrda yeyiladigan yogʻ importi bir yil avvalgi 12,05 lakx t oʻrniga 14,82 lakx t boʻldi; xom palma yogʻi — 6,27 lakx t oʻrniga 9,61 lakx t. Oʻsimlik yogʻlarining umumiy importi — 15,27 lakx t.",
+      "titleKk": "Үндістан қарашада тағамдық май импортын 23%-ға арттырып 1,482 млн т-ға жеткізді",
+      "summaryKk": "SEA деректері бойынша қарашада тағамдық май импорты былтырғы 12,05 лакх т-ға қарсы 14,82 лакх т болды; шикі пальма майы — 6,27 лакх т-ға қарсы 9,61 лакх т. Өсімдік майларының жалпы импорты — 15,27 лакх т.",
+      "titleMs": "Import minyak makan India November naik 23% kepada 1.482 juta tan",
+      "summaryMs": "Menurut SEA, import minyak makan November ialah 14.82 lakh tan berbanding 12.05 lakh setahun lalu; minyak sawit mentah 9.61 lakh tan berbanding 6.27 lakh. Jumlah import minyak sayuran ialah 15.27 lakh tan.",
+      "originalTitle": "India's Edible Oil Imports Jump 23% To 14.82 Lakh Tonnes, Crude Palm Oil Fuels November Surge",
+      "source": "Free Press Journal",
+      "url": "https://freepressjournal.in/business/indias-edible-oil-imports-jump-23-to-1482-lakh-tonnes-crude-palm-oil-fuels-november-surge",
+      "lang": "en",
+      "topics": [
+        "palm",
+        "trade"
+      ],
+      "region": "Индия",
+      "sentiment": "bullish"
     },
     {
       "id": "2026-12-14-indonesia-biodiesel-2027-allocation",
