@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-22T05:49:36Z",
+  "updatedAt": "2026-12-23T05:55:00Z",
   "items": [
+    {
+      "id": "2026-12-23-palm-bmd-second-gain-4727",
+      "publishedAt": "2026-12-23",
+      "addedAt": "2026-12-23T05:55:00Z",
+      "title": "Пальмовое масло на BMD выросло на 1,11% до 4 727 ринггит/т на ожидании сокращения запасов",
+      "summary": "По данным Reuters, мартовский контракт прибавил 52 ринггита, вторая сессия роста подряд. Аналитик Sunvin Group связал рост с ожидаемым снижением запасов Малайзии из-за меньшего производства и более сильного экспорта; экспорт 1–20 декабря вырос на 9,7% (Intertek) и 10,3% (AmSpec).",
+      "titleEn": "Palm Oil Extends Gains to 4,727 Ringgit on Expected Stock Drawdown",
+      "summaryEn": "March futures rose 52 ringgit, or 1.11%, to 4,727 ringgit a ton, a second straight gain, per Reuters. Sunvin's Anilkumar Bagani tied it to expected lower Malaysian stocks on weaker output and stronger exports; Dec 1-20 exports rose 9.7% (ITS) and 10.3% (AmSpec).",
+      "titleUz": "BMDda palma yogʻi zaxiralar kamayishi kutilmasi bilan 1,11% oshib 4 727 ringgit/t boʻldi",
+      "summaryUz": "Reuters maʼlumotiga koʻra, mart kontrakti 52 ringgitga oshdi, ketma-ket ikkinchi oʻsish. Sunvin Group tahlilchisi oʻsishni ishlab chiqarish kamayishi va eksport kuchayishi tufayli Malayziya zaxiralari pasayishi kutilmasi bilan bogʻladi; 1–20 dekabr eksporti 9,7% (Intertek) va 10,3% (AmSpec) oshdi.",
+      "titleKk": "BMD-де пальма майы қорлардың азаюы күтілімімен 1,11%-ға өсіп 4 727 ринггит/т болды",
+      "summaryKk": "Reuters дерегі бойынша наурыз келісімшарты 52 ринггитке өсті, қатарынан екінші өсім. Sunvin Group талдаушысы өсімді өндірістің азаюы мен экспорттың күшеюі салдарынан Малайзия қорларының төмендеуі күтілімімен байланыстырды; 1–20 желтоқсан экспорты 9,7%-ға (Intertek) және 10,3%-ға (AmSpec) өсті.",
+      "titleMs": "Minyak sawit BMD naik 1.11% kepada 4,727 ringgit/tan atas jangkaan stok susut",
+      "summaryMs": "Menurut Reuters, kontrak Mac naik 52 ringgit, kenaikan kedua berturut-turut. Penganalisis Sunvin Group mengaitkannya dengan jangkaan stok Malaysia lebih rendah akibat pengeluaran lemah dan eksport lebih kukuh; eksport 1–20 Disember naik 9.7% (Intertek) dan 10.3% (AmSpec).",
+      "originalTitle": "Malaysian palm oil up",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40454886/malaysian-palm-oil-up",
+      "lang": "en",
+      "topics": [
+        "palm",
+        "trade"
+      ],
+      "region": "Малайзия",
+      "sentiment": "bullish"
+    },
     {
       "id": "2026-12-21-palm-seven-week-high",
       "publishedAt": "2026-12-21",
