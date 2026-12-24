@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-23T05:55:00Z",
+  "updatedAt": "2026-12-24T05:49:51Z",
   "items": [
+    {
+      "id": "2026-12-23-indonesia-biodiesel-2027-20m-kl",
+      "publishedAt": "2026-12-23",
+      "addedAt": "2026-12-24T05:49:51Z",
+      "originalTitle": "Palm oil drops as investors book profits after two-day jump",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40454992/palm-oil-drops-as-investors-book-profits-after-two-day-jump",
+      "lang": "en",
+      "region": "Индонезия",
+      "title": "Фонд плантаций Индонезии оценил аллокацию биодизеля на 2027 год примерно в 20 млн кл",
+      "summary": "По данным Reuters, глава Фонда управления плантациями Эдди Абдуррахман оценил аллокацию на 2027 год примерно в 20 млн киллолитров — на 19% выше прежней оценки Минэнерго в 16,8 млн.",
+      "titleEn": "Indonesia Fund Sees 2027 Biodiesel Allocation Near 20 Million Kilolitres",
+      "summaryEn": "Indonesia's plantation fund chief Eddy Abdurrachman estimated the 2027 biodiesel allocation at about 20 million kilolitres, 19% above the energy ministry's earlier 16.8 million estimate, per Reuters.",
+      "titleUz": "Indoneziya plantatsiya jamgʻarmasi 2027 yil biodizel ajratmasini taxminan 20 mln kl deb baholadi",
+      "summaryUz": "Reuters maʼlumotiga koʻra, plantatsiyalarni boshqarish jamgʻarmasi rahbari Eddi Abdurrahman 2027 yil ajratmasini taxminan 20 mln kilolitr deb baholadi — Energetika vazirligining avvalgi 16,8 mln baholashidan 19% yuqori.",
+      "titleKk": "Индонезия плантация қоры 2027 жылғы биодизель бөлісін шамамен 20 млн кл деп бағалады",
+      "summaryKk": "Reuters дерегі бойынша плантацияларды басқару қорының басшысы Эдди Абдуррахман 2027 жылғы бөлісті шамамен 20 млн килолитр деп бағалады — Энергетика министрлігінің бұрынғы 16,8 млн бағасынан 19%-ға жоғары.",
+      "titleMs": "Dana ladang Indonesia jangka peruntukan biodiesel 2027 sekitar 20 juta kilolitre",
+      "summaryMs": "Menurut Reuters, ketua dana ladang Indonesia Eddy Abdurrachman menganggarkan peruntukan biodiesel 2027 sekitar 20 juta kilolitre, 19% lebih tinggi daripada anggaran awal kementerian tenaga iaitu 16.8 juta.",
+      "topics": [
+        "palm",
+        "biofuel",
+        "policy"
+      ],
+      "sentiment": "bullish"
+    },
     {
       "id": "2026-12-23-palm-bmd-second-gain-4727",
       "publishedAt": "2026-12-23",
@@ -1257,55 +1283,6 @@
       "addedAt": "2026-11-25T06:00:00Z",
       "lang": "en",
       "sentiment": "neutral"
-    },
-    {
-      "id": "2026-11-23-palm-nine-month-low-4140",
-      "publishedAt": "2026-11-23",
-      "addedAt": "2026-11-24T06:00:00Z",
-      "title": "Пальмовое масло в Малайзии упало до минимума почти за девять месяцев — 4 140 ринггит/т",
-      "titleEn": "Malaysian palm oil falls to nine-month low of 4,140 ringgit",
-      "summary": "Февральский контракт на Bursa Malaysia подешевел на 77 ринггит (1,83%) до 4 140 ринггит/т — самый низкий закрытый уровень с 27 февраля; пятая сессия падения подряд. По предварительным оценкам Intertek и AmSpec, экспорт 1–20 ноября снизился примерно на 10% к октябрю.",
-      "summaryEn": "The benchmark February contract on Bursa Malaysia fell 77 ringgit (1.83%) to 4,140 ringgit/t, the lowest close since Feb 27, a fifth straight session of losses. Preliminary Intertek and AmSpec estimates show Nov 1-20 exports down about 10% from October.",
-      "titleUz": "Malayziya palma yogʻi narxi toʻqqiz oydagi eng past darajaga — 4 140 ringgit/t gacha tushdi",
-      "summaryUz": "Bursa Malaysia’dagi fevral kontrakti 77 ringgitga (1,83%) arzonlashib, 4 140 ringgit/t ni tashkil etdi — 27 fevraldan beri eng past yopilish; ketma-ket beshinchi seans pasayishi. Intertek va AmSpec ning dastlabki baholariga koʻra, 1–20 noyabr eksporti oktyabrga nisbatan taxminan 10% kamaydi.",
-      "titleKk": "Малайзия пальма майы тоғыз айдағы ең төменгі деңгейге — 4 140 ринггит/т-ға түсті",
-      "summaryKk": "Bursa Malaysia-дағы ақпан келісімшарты 77 ринггитке (1,83%) арзандап, 4 140 ринггит/т болды — 27 ақпаннан бергі ең төмен жабылу; қатарынан бесінші сессия төмендеді. Intertek және AmSpec-тің алдын ала бағалауы бойынша 1–20 қарашадағы экспорт қазанмен салыстырғанда шамамен 10%-ға азайды.",
-      "titleMs": "Minyak sawit Malaysia jatuh ke paras terendah hampir sembilan bulan, RM4,140 setan",
-      "summaryMs": "Kontrak Februari di Bursa Malaysia susut 77 ringgit (1.83%) kepada 4,140 ringgit/tan, penutup terendah sejak 27 Februari, sesi kerugian kelima berturut-turut. Anggaran awal Intertek dan AmSpec menunjukkan eksport 1–20 November turun kira-kira 10% berbanding Oktober.",
-      "originalTitle": "Malaysian palm oil prices fall to nine-month low",
-      "source": "UkrAgroConsult (Business Recorder)",
-      "url": "https://ukragroconsult.com/en/news/malaysian-palm-oil-prices-fall-to-nine-month-low/",
-      "lang": "en",
-      "topics": [
-        "palm",
-        "trade"
-      ],
-      "region": "Малайзия",
-      "sentiment": "bearish"
-    },
-    {
-      "id": "2026-11-23-black-sea-high-risk-zone-romania-bulgaria",
-      "publishedAt": "2026-11-23",
-      "addedAt": "2026-11-24T06:00:00Z",
-      "title": "Зона высокого риска для судоходства в Чёрном море расширена на воды у Румынии и Болгарии",
-      "titleEn": "Black Sea high-risk shipping zone extended to Romanian, Bulgarian waters",
-      "summary": "Международный переговорный форум (IBF) 18 ноября расширил зону высокого риска на воды у Румынии и Болгарии на фоне атак дронов и ракет на торговые суда; якорная стоянка Сулина включена, воды в пределах 12 морских миль от берега исключены. По данным профсоюза SLN, судовладельцам придётся доплачивать экипажам 100% базовой зарплаты.",
-      "summaryEn": "The International Bargaining Forum (IBF) on Nov 18 extended the high-risk zone to waters off Romania and Bulgaria amid drone and missile attacks on merchant ships; the Sulina anchorage is included, waters within 12 nautical miles of the coast are excluded. Per the SLN seafarers' union, owners must pay crews an extra 100% of basic wages.",
-      "titleUz": "Qora dengizda yuqori xavfli kemachilik zonasi Ruminiya va Bolgariya suvlarigacha kengaytirildi",
-      "summaryUz": "Xalqaro muzokaralar forumi (IBF) 18 noyabrda savdo kemalariga dron va raketa hujumlari kuchaygani sababli yuqori xavfli zonani Ruminiya va Bolgariya suvlarigacha kengaytirdi; Sulina langar joyi kiritilgan, qirgʻoqdan 12 dengiz milyasi ichidagi suvlar istisno qilingan. SLN kasaba uyushmasiga koʻra, kema egalari ekipajga bazaviy ish haqining yana 100% ini toʻlashi kerak.",
-      "titleKk": "Қара теңіздегі жоғары қауіпті кеме қатынасы аймағы Румыния мен Болгария суларына дейін кеңейтілді",
-      "summaryKk": "Халықаралық келіссөз форумы (IBF) 18 қарашада сауда кемелеріне дрон мен зымыран шабуылдарының күшеюіне байланысты жоғары қауіпті аймақты Румыния мен Болгария суларына дейін кеңейтті; Сулина зәкір тұрағы кіреді, жағалаудан 12 теңіз милі ішіндегі сулар алынып тасталған. SLN кәсіподағына сәйкес, кеме иелері экипажға базалық жалақының қосымша 100%-ын төлеуі тиіс.",
-      "titleMs": "Zon berisiko tinggi perkapalan Laut Hitam diperluas ke perairan Romania dan Bulgaria",
-      "summaryMs": "Forum Perundingan Antarabangsa (IBF) pada 18 November memperluas zon berisiko tinggi ke perairan Romania dan Bulgaria ekoran serangan dron dan peluru berpandu ke atas kapal dagang; kawasan berlabuh Sulina termasuk, perairan dalam 12 batu nautika dari pantai dikecualikan. Menurut kesatuan SLN, pemilik kapal perlu membayar tambahan 100% gaji asas kepada anak kapal.",
-      "originalTitle": "Black Sea high-risk zone expanded to Romanian and Bulgarian coasts",
-      "source": "UkrAgroConsult",
-      "url": "https://ukragroconsult.com/en/news/black-sea-high-risk-zone-expanded-to-romanian-and-bulgarian-coasts/",
-      "lang": "en",
-      "topics": [
-        "trade"
-      ],
-      "region": "Чёрное море",
-      "sentiment": "bullish"
     }
   ]
 }
