@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-28",
   "period": {
     "ru": "октябрь 2025 – октябрь 2026 (и действующие нормы прошлых лет)",
     "en": "October 2025 – October 2026 (plus earlier rules still in force)"
@@ -505,7 +505,7 @@
         "ru": "Операторы обязаны доказать, что пальмовое масло не связано с вырубкой лесов после 31.12.2020 (геолокация плантаций). Средние и крупные — с 30.12.2026, малые и микро — с 30.06.2027.",
         "en": "Operators must prove palm oil is not linked to deforestation after 31 Dec 2020 (plot geolocation). Medium and large firms from 30 Dec 2026, micro and small from 30 Jun 2027."
       },
-      "url": "https://vinciworks.com/blog/eudr-delayed-again-what-changed-what-is-now-fixed-and-what-businesses-should-do-in-2026/"
+      "url": "https://www.eeas.europa.eu/delegations/south-korea/eu-deforestation-regulation-enters-application-30-december-2026_en"
     },
     {
       "id": "eu-eudr-deriv",
@@ -591,7 +591,7 @@
       "id": "eaeu-024-std",
       "scope": "EAEU",
       "type": "standard",
-      "status": "upcoming",
+      "status": "in_force",
       "date": "2026-12-28",
       "act": {
         "ru": "Решение Коллегии ЕЭК от 29.06.2026 № 80",
@@ -602,10 +602,10 @@
         "en": "New lists of standards for TR CU 024/2011"
       },
       "text": {
-        "ru": "Утверждены перечень стандартов, добровольное применение которых обеспечивает соблюдение ТР ТС 024/2011 на масложировую продукцию (50 позиций), и перечень методов испытаний и отбора проб (183 позиции). Заменяет решение Коллегии ЕЭК № 53 от 29.03.2022. Вступает в силу через 180 дней после опубликования — 28.12.2026.",
-        "en": "Approves the list of standards whose voluntary use ensures compliance with TR CU 024/2011 on oil and fat products (50 items) and the list of test and sampling methods (183 items). Replaces EEC Board Decision No. 53 of 29 Mar 2022. Enters into force 180 days after publication — 28 Dec 2026."
+        "ru": "Утверждены перечень стандартов, добровольное применение которых обеспечивает соблюдение ТР ТС 024/2011 на масложировую продукцию (50 позиций), и перечень методов испытаний и отбора проб (183 позиции). Заменяет решение Коллегии ЕЭК № 53 от 29.03.2022. Опубликовано 01.07.2026; вступило в силу через 180 дней — 28.12.2026.",
+        "en": "Approves the list of standards whose voluntary use ensures compliance with TR CU 024/2011 on oil and fat products (50 items) and the list of test and sampling methods (183 items). Replaces EEC Board Decision No. 53 of 29 Mar 2022. Published 1 Jul 2026; in force since 28 Dec 2026 (180 days after publication)."
       },
-      "url": "https://base.spinform.ru/show_doc.fwx?rgn=177646"
+      "url": "https://ppt.ru/obzory/vstupaet-v-silu/reshenie-kollegii-yeek-29-06-2026-80"
     },
     {
       "id": "eaeu-033",
