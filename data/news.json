@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:55:00Z",
+  "updatedAt": "2026-12-28T05:49:07Z",
   "items": [
     {
       "id": "2026-12-24-palm-bmd-nine-week-high-4733",
@@ -1156,81 +1156,6 @@
       "region": "Индонезия",
       "sentiment": "neutral",
       "addedAt": "2026-12-04T06:00:00Z"
-    },
-    {
-      "id": "2026-11-26-palm-exports-nov1-25-mpoc-outlook",
-      "publishedAt": "2026-11-26",
-      "addedAt": "2026-11-26T05:50:06Z",
-      "title": "Экспорт пальмового масла Малайзии 1–25 ноября снизился на 4–9,3%; MPOC ждёт цены выше RM4 100 в декабре",
-      "titleEn": "Malaysia palm oil exports fall 4-9.3% in Nov 1-25; MPOC sees prices above RM4,100",
-      "summary": "По данным AmSpec Agri Malaysia, экспорт 1–25 ноября упал на 9,3% к 1–25 октября, по оценке Intertek — на 4%. Февральский контракт BMD потерял RM11 (0,26%) до RM4 229/т на слабости соевого масла; MPOC ждёт CPO выше RM4 100/т в декабре.",
-      "summaryEn": "AmSpec Agri Malaysia put Nov 1-25 exports down 9.3% from Oct 1-25, Intertek 4%. The February BMD contract lost RM11 (0.26%) to RM4,229/t on weaker soyoil; MPOC expects CPO above RM4,100/t in December.",
-      "titleUz": "Malayziya palma yogʻi eksporti 1–25 noyabrda 4–9,3% kamaydi; MPOC dekabrda narx RM4 100 dan yuqori boʻlishini kutmoqda",
-      "summaryUz": "AmSpec Agri Malaysia maʼlumotiga koʻra, 1–25 noyabr eksporti 1–25 oktyabrga nisbatan 9,3% kamaydi, Intertek bahosi boʻyicha — 4%. BMD fevral kontrakti soya yogʻi zaiflashgani fonida RM11 (0,26%) tushib, RM4 229/t boʻldi; MPOC dekabrda CPO narxi RM4 100/t dan yuqori boʻlishini kutmoqda.",
-      "titleKk": "Малайзияның пальма майы экспорты 1–25 қарашада 4–9,3%-ға төмендеді; MPOC желтоқсанда баға RM4 100-ден жоғары болады деп күтеді",
-      "summaryKk": "AmSpec Agri Malaysia деректері бойынша 1–25 қараша экспорты 1–25 қазанмен салыстырғанда 9,3%-ға, Intertek бағасы бойынша 4%-ға төмендеді. BMD ақпан келісімшарты соя майының әлсіреуі аясында RM11-ге (0,26%) түсіп, RM4 229/т болды; MPOC желтоқсанда CPO бағасы RM4 100/т-дан жоғары болады деп күтеді.",
-      "titleMs": "Eksport minyak sawit Malaysia 1–25 Nov turun 4–9.3%; MPOC jangka harga di atas RM4,100",
-      "summaryMs": "Menurut AmSpec Agri Malaysia, eksport 1–25 Nov turun 9.3% berbanding 1–25 Okt, anggaran Intertek 4%. Kontrak Februari BMD susut RM11 (0.26%) kepada RM4,229/tan berikutan minyak soya yang lemah; MPOC menjangka harga CPO kekal di atas RM4,100/tan pada Disember.",
-      "originalTitle": "Palm oil falls on weaker soyoil",
-      "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40450764/palm-oil-falls-on-weaker-soyoil",
-      "lang": "en",
-      "topics": [
-        "palm",
-        "trade"
-      ],
-      "region": "Малайзия",
-      "sentiment": "bearish"
-    },
-    {
-      "id": "2026-11-26-indonesia-dsi-palm-export-charge",
-      "publishedAt": "2026-11-26",
-      "addedAt": "2026-11-27T05:49:38Z",
-      "title": "Индонезия предлагает сбор 0,5% с экспорта пальмового масла; фьючерсы BMD выросли",
-      "titleEn": "Indonesia eyes 0.5% palm export charge, lifting Malaysian futures",
-      "summary": "Danantara Sumberdaya Indonesia предложила сбор в 0,5% от стоимости экспорта пальмового масла, сообщил представитель GAPKI. Февральский контракт BMD к полудню прибавил RM26 (0,61%) до RM4 255/т; запасы остаются высокими, спрос вялый.",
-      "summaryEn": "Danantara Sumberdaya Indonesia has proposed a charge of 0.5% of the export value of palm oil, a GAPKI official said. The February BMD contract gained RM26, or 0.61%, to RM4,255/t by midday; high stocks and sluggish demand capped gains.",
-      "titleUz": "Indoneziya palma yogʻi eksportiga 0,5% yigʻim taklif qilmoqda; BMD fyuchersleri oshdi",
-      "summaryUz": "Danantara Sumberdaya Indonesia palma yogʻi eksporti qiymatining 0,5% miqdorida yigʻim taklif qildi, deb maʼlum qildi GAPKI vakili. BMD fevral shartnomasi tushlikkacha RM26 (0,61%) oshib, RM4 255/t ga yetdi; yuqori zaxiralar va sust talab oʻsishni cheklamoqda.",
-      "titleKk": "Индонезия пальма майы экспортына 0,5% алым ұсынды; BMD фьючерстері өсті",
-      "summaryKk": "Danantara Sumberdaya Indonesia пальма майы экспорты құнының 0,5%-ы мөлшерінде алым ұсынды, деп хабарлады GAPKI өкілі. BMD ақпан келісімшарты түске дейін RM26 (0,61%) өсіп, RM4 255/т болды; жоғары қорлар мен әлсіз сұраныс өсімді шектеді.",
-      "titleMs": "Indonesia cadang caj 0.5% ke atas eksport minyak sawit; niaga hadapan BMD naik",
-      "summaryMs": "Danantara Sumberdaya Indonesia mencadangkan caj 0.5% daripada nilai eksport minyak sawit, kata seorang pegawai GAPKI. Kontrak Februari BMD naik RM26, atau 0.61%, kepada RM4,255/tan menjelang rehat tengah hari; stok tinggi dan permintaan lemah menghadkan kenaikan.",
-      "originalTitle": "Palm oil rises on Indonesia's proposed new export charge",
-      "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40450836/palm-oil-rises-on-indonesias-proposed-new-export-charge",
-      "lang": "en",
-      "topics": [
-        "palm",
-        "policy",
-        "trade"
-      ],
-      "region": "Индонезия",
-      "sentiment": "bullish"
-    },
-    {
-      "id": "2026-11-25-palm-snaps-five-session-streak",
-      "publishedAt": "2026-11-25",
-      "title": "Пальмовое масло на BMD выросло на 2,39% до 4240 ринггит/т после пяти сессий падения",
-      "titleEn": "Palm oil rebounds 2.4% after five-session slide on Bursa Malaysia",
-      "summary": "Февральский контракт на Bursa Malaysia во вторник вырос на 99 ринггит (+2,39%) до 4240 ринггит/т на фиксации прибыли и восстановлении цен на Даляне. Технический аналитик Reuters Ван Тао указывает сопротивление на 4243 ринггит.",
-      "summaryEn": "The February contract on Bursa Malaysia gained 99 ringgit (+2.39%) to 4,240 ringgit/t on Tuesday on profit-taking and a recovery in Dalian edible oils. Reuters technical analyst Wang Tao sees resistance at 4,243 ringgit.",
-      "titleUz": "BMD palma yogʻi besh seans pasayishdan keyin 2,39% oshib, 4240 ringgit/t ga yetdi",
-      "summaryUz": "Bursa Malaysia fevral shartnomasi seshanba kuni 99 ringgitga (+2,39%) oshib, 4240 ringgit/t ni tashkil etdi; sabab — foyda olish va Dalyan narxlarining tiklanishi. Reuters texnik tahlilchisi Van Tao qarshilikni 4243 ringgitda koʻrsatdi.",
-      "titleKk": "BMD пальма майы бес сессия құлдыраудан кейін 2,39%-ға өсіп, 4240 ринггит/т болды",
-      "summaryKk": "Bursa Malaysia ақпан келісімшарты сейсенбіде 99 ринггитке (+2,39%) өсіп, 4240 ринггит/т болды; себебі — пайданы бекіту және Дальянь бағаларының қалпына келуі. Reuters техникалық талдаушысы Ван Тао кедергіні 4243 ринггитте көрсетті.",
-      "titleMs": "Minyak sawit BMD naik 2.39% ke RM4,240/tan selepas lima sesi merosot",
-      "summaryMs": "Kontrak Februari Bursa Malaysia naik 99 ringgit (+2.39%) kepada 4,240 ringgit/tan pada Selasa berikutan pengambilan untung dan pemulihan harga minyak makan Dalian. Penganalisis teknikal Reuters Wang Tao melihat rintangan pada 4,243 ringgit.",
-      "originalTitle": "Palm oil snaps five-session losing streak on profit taking",
-      "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40450609/palm-oil-snaps-five-session-losing-streak-on-profit-taking",
-      "topics": [
-        "palm"
-      ],
-      "region": "Малайзия",
-      "addedAt": "2026-11-25T06:00:00Z",
-      "lang": "en",
-      "sentiment": "bullish"
     }
   ]
 }
