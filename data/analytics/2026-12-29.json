@@ -1,0 +1,42 @@
+{
+  "collectedAt": "2026-12-29T12:11:50.444Z",
+  "channel": "@oilpalm",
+  "tgstat": {
+    "stat": {
+      "ok": false,
+      "error": "HTTP 200: no_active_subscription"
+    },
+    "subscribers": {
+      "ok": false,
+      "error": "HTTP 200: no_active_subscription"
+    },
+    "posts": {
+      "ok": false,
+      "error": "HTTP 200: no_active_subscription"
+    },
+    "mentions": {
+      "ok": false,
+      "error": "HTTP 200: no_active_subscription"
+    }
+  },
+  "site": {
+    "/": {
+      "status": 200,
+      "bytes": 338183
+    },
+    "/market": {
+      "status": 200,
+      "bytes": 632946
+    },
+    "/api/quotes": {
+      "status": 200,
+      "bytes": 4907
+    },
+    "/api/snapshot": {
+      "status": 200,
+      "bytes": 170346
+    },
+    "quotesFetchedAt": "2026-12-25T05:40:46.388Z",
+    "quotesNull": []
+  }
+}
