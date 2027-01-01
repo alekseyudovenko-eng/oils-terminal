@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-31T05:58:00Z",
+  "updatedAt": "2027-01-01T05:58:00Z",
   "items": [
+    {
+      "id": "2026-12-31-indonesia-jan-cpo-reference-885",
+      "publishedAt": "2026-12-31",
+      "addedAt": "2027-01-01T05:58:00Z",
+      "title": "Индонезия установила референсную цену CPO на январь 2027 на уровне $885,06 за тонну",
+      "titleEn": "Indonesia sets January CPO reference price at $885.06 a tonne",
+      "summary": "Референсная цена CPO на январь 2027 года — $885,06 за т. Экспортная пошлина (bea keluar) — $74 за т, отдельно взимается экспортный сбор в 12,5% по CPO.",
+      "summaryEn": "The January 2027 CPO reference price is $885.06 per tonne. The export tax is $74 per tonne, with a separate 12.5% export levy charged on CPO.",
+      "titleUz": "Indoneziya 2027-yil yanvar uchun CPO referens narxini tonnasiga $885,06 etib belgiladi",
+      "summaryUz": "2027-yil yanvar uchun CPO referens narxi tonnasiga $885,06. Eksport boji (bea keluar) tonnasiga $74, alohida CPO uchun 12,5% eksport yigʻimi undiriladi.",
+      "titleKk": "Индонезия 2027 жылғы қаңтарға CPO референс бағасын тоннасына $885,06 етіп белгіледі",
+      "summaryKk": "2027 жылғы қаңтарға CPO референс бағасы — тоннасына $885,06. Экспорттық баж (bea keluar) — тоннасына $74, жеке CPO бойынша 12,5% экспорттық алым алынады.",
+      "titleMs": "Indonesia tetapkan harga rujukan CPO Januari 2027 pada $885.06 setan",
+      "summaryMs": "Harga rujukan CPO untuk Januari 2027 ialah $885.06 setan. Cukai eksport (bea keluar) ialah $74 setan, dengan levi eksport berasingan 12.5% dikenakan ke atas CPO.",
+      "originalTitle": "Harga Referensi CPO Januari 2027 Ditetapkan US$ 885,06 per Ton",
+      "source": "Kontan",
+      "url": "https://industri.kontan.co.id/news/harga-referensi-cpo-januari-2027-ditetapkan-us-88506-per-ton",
+      "lang": "en",
+      "sentiment": "neutral",
+      "topics": [
+        "palm",
+        "policy"
+      ],
+      "region": "Индонезия"
+    },
+    {
+      "id": "2026-12-29-mpob-3mcpde-ge-limits-jan1",
+      "publishedAt": "2026-12-29",
+      "addedAt": "2027-01-01T05:58:00Z",
+      "title": "MPOB вводит с 1 января лимиты 3-MCPDE и GE для нефтеперерабатывающих лицензиатов",
+      "titleEn": "MPOB to enforce 3-MCPDE and GE limits on refiners from Jan 1",
+      "summary": "Директива MPOB от 2 сентября вступает в силу 1 января 2027 года: для пальмового масла внутреннего пищевого сектора максимум 2,5 ppm 3-MCPDE и 1,0 ppm GE. Эксперты отмечают, что в ЕС для соевого, подсолнечного и рапсового масел лимит 3-MCPDE — 1,25 ppm.",
+      "summaryEn": "An MPOB directive issued Sept 2 takes effect Jan 1, 2027, capping 3-MCPDE at 2.5 ppm and GE at 1.0 ppm in palm oil for the domestic food sector. Industry figures note the EU limit for soybean, sunflower and rapeseed oils is 1.25 ppm.",
+      "titleUz": "MPOB 1 yanvardan rafinadlash litsenziyasi egalari uchun 3-MCPDE va GE limitlarini joriy etadi",
+      "summaryUz": "MPOBning 2 sentabrdagi direktivasi 2027-yil 1 yanvarda kuchga kiradi: ichki oziq-ovqat sektori uchun palma yogʻida 3-MCPDE eng koʻpi bilan 2,5 ppm va GE 1,0 ppm. Mutaxassislar EUda soya, kungaboqar va raps yogʻlari uchun limit 1,25 ppm ekanini taʼkidlaydi.",
+      "titleKk": "MPOB 1 қаңтардан бастап тазарту лицензиаттары үшін 3-MCPDE және GE лимиттерін енгізеді",
+      "summaryKk": "MPOB-тың 2 қыркүйектегі директивасы 2027 жылғы 1 қаңтарда күшіне енеді: ішкі азық-түлік секторына арналған пальма майында 3-MCPDE ең көбі 2,5 ppm және GE 1,0 ppm. Сарапшылар ЕО-да соя, күнбағыс және рапс майлары үшін лимит 1,25 ppm екенін атап өтеді.",
+      "titleMs": "MPOB kuat kuasa had 3-MCPDE dan GE ke atas pemegang lesen penapis mulai 1 Jan",
+      "summaryMs": "Arahan MPOB bertarikh 2 September berkuat kuasa 1 Januari 2027, menghadkan 3-MCPDE pada 2.5 ppm dan GE pada 1.0 ppm dalam minyak sawit untuk sektor makanan domestik. Tokoh industri menyatakan had EU untuk minyak soya, bunga matahari dan rapeseed ialah 1.25 ppm.",
+      "originalTitle": "MPOB sets Jan 1 deadline for enforcement of 3-MCPDE and GE limits on refinery licence holders",
+      "source": "The Edge Malaysia",
+      "url": "https://theedgemalaysia.com/node/830543",
+      "lang": "en",
+      "sentiment": "neutral",
+      "topics": [
+        "palm",
+        "policy"
+      ],
+      "region": "Малайзия"
+    },
     {
       "id": "2026-12-29-palm-bmd-nine-week-high-4775",
       "publishedAt": "2026-12-29",
@@ -1181,81 +1231,6 @@
       "region": "Аргентина",
       "addedAt": "2026-12-03T05:55:00Z",
       "sentiment": "bullish"
-    },
-    {
-      "id": "2026-12-01-palm-slips-dalian-expiry",
-      "publishedAt": "2026-12-01",
-      "addedAt": "2026-12-02T06:05:00Z",
-      "title": "Пальмовое масло на BMD подешевело на 0,56% до 4 240 ринггит/т; экспорт Малайзии в ноябре упал на 9–13%",
-      "titleEn": "Palm oil slips 0.56% to 4,240 ringgit as Malaysia's November exports drop",
-      "summary": "Февральский контракт на Bursa Malaysia закрылся на 4 240 ринггит/т (−24) на фоне слабости пальмового олеина на Даляне и перед экспирацией декабрьского контракта. Экспорт Малайзии в ноябре снизился на 12,9% по AmSpec и на 9,2% по Intertek.",
-      "summaryEn": "The February contract on Bursa Malaysia closed down 24 ringgit at 4,240 ringgit/t, pressured by weaker Dalian palm olein and ahead of the December contract expiry. Malaysia's November exports fell 12.9% per AmSpec and 9.2% per Intertek.",
-      "titleUz": "Palma yogʻi BMDda 0,56% arzonlashib, tonnasiga 4 240 ringgitga tushdi; noyabrda Malayziya eksporti 9–13% kamaydi",
-      "summaryUz": "Bursa Malaysia’dagi fevral kontrakti tonnasiga 4 240 ringgitda (−24) yopildi: Dalyandagi palma oleinining zaifligi va dekabr kontrakti muddati tugashi arafasi taʼsir qildi. Malayziyaning noyabrdagi eksporti AmSpec maʼlumotiga koʻra 12,9%, Intertek maʼlumotiga koʻra 9,2% kamaydi.",
-      "titleKk": "Пальма майы BMD-де 0,56%-ға арзандап, тоннасы 4 240 ринггит болды; қарашада Малайзия экспорты 9–13%-ға төмендеді",
-      "summaryKk": "Bursa Malaysia-дағы ақпан келісімшарты тоннасына 4 240 ринггитпен (−24) жабылды: Далянь пальма олеинінің әлсіздігі және желтоқсан келісімшартының мерзімі аяқталуы алдындағы түзетулер әсер етті. Малайзияның қарашадағы экспорты AmSpec бойынша 12,9%-ға, Intertek бойынша 9,2%-ға төмендеді.",
-      "titleMs": "Minyak sawit BMD turun 0.56% ke 4,240 ringgit; eksport Malaysia November jatuh 9–13%",
-      "summaryMs": "Kontrak Februari di Bursa Malaysia ditutup 24 ringgit lebih rendah pada 4,240 ringgit/tan, ditekan olein sawit Dalian yang lemah dan menjelang tamat tempoh kontrak Disember. Eksport Malaysia November turun 12.9% menurut AmSpec dan 9.2% menurut Intertek.",
-      "originalTitle": "Palm oil slips as Dalian olein weakens, expiry nears",
-      "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40451548/palm-oil-slips-as-dalian-olein-weakens-expiry-nears",
-      "lang": "en",
-      "topics": [
-        "palm",
-        "trade"
-      ],
-      "region": "Малайзия",
-      "sentiment": "bearish"
-    },
-    {
-      "id": "2026-12-01-palm-steepest-monthly-decline",
-      "publishedAt": "2026-12-01",
-      "addedAt": "2026-12-02T06:05:00Z",
-      "title": "Пальмовое масло в Малайзии за ноябрь подешевело на 8,4% — максимальное месячное падение с апреля 2025 года",
-      "titleEn": "Malaysian palm oil heads for steepest monthly drop in 19 months",
-      "summary": "Фьючерсы на Bursa Malaysia упали на 8,4% за ноябрь на фоне рекордных запасов, слабого импортного спроса и снижения цен на энергоносители; февральский контракт 30 ноября — 4 286 ринггит/т. Bloomberg Intelligence ждёт пика запасов в ноябре выше рекордных 3,6 млн т октября.",
-      "summaryEn": "Bursa Malaysia palm oil futures fell 8.4% in November, the steepest monthly decline since April 2025, on record inventories, weak import demand and lower energy prices; February futures traded at 4,286 ringgit/t on Nov 30. Bloomberg Intelligence expects stocks to peak in November above October's record 3.6 Mt.",
-      "titleUz": "Malayziya palma yogʻi noyabrda 8,4% arzonlashdi — 2025-yil apreldan beri eng katta oylik pasayish",
-      "summaryUz": "Bursa Malaysia fyuchers narxlari noyabrda rekord zaxiralar, import talabining zaifligi va energiya narxlari pasayishi fonida 8,4% tushdi; 30-noyabrda fevral kontrakti tonnasiga 4 286 ringgit edi. Bloomberg Intelligence zaxiralar noyabrda oktabrdagi rekord 3,6 mln t dan oshib choʻqqiga chiqishini kutmoqda.",
-      "titleKk": "Малайзия пальма майы қарашада 8,4%-ға арзандады — 2025 жылғы сәуірден бергі ең үлкен айлық құлдырау",
-      "summaryKk": "Bursa Malaysia фьючерстері қарашада рекордтық қорлар, импорт сұранысының әлсіздігі және энергия бағасының төмендеуі аясында 8,4%-ға құлдырады; 30 қарашада ақпан келісімшарты тоннасына 4 286 ринггит болды. Bloomberg Intelligence қорлардың қарашада қазандағы рекордтық 3,6 млн т-дан асып, шарықтау шегіне жетуін күтеді.",
-      "titleMs": "Minyak sawit Malaysia rosot 8.4% pada November, penurunan bulanan paling tajam sejak April 2025",
-      "summaryMs": "Niaga hadapan Bursa Malaysia jatuh 8.4% pada November berikutan stok rekod, permintaan import yang lemah dan harga tenaga yang lebih rendah; kontrak Februari didagangkan pada 4,286 ringgit/tan pada 30 November. Bloomberg Intelligence menjangka stok memuncak pada November melebihi rekod 3.6 juta tan Oktober.",
-      "originalTitle": "Malaysian palm oil prices head for steepest monthly decline in 19 months",
-      "source": "UkrAgroConsult (Bloomberg)",
-      "url": "https://ukragroconsult.com/en/news/malaysian-palm-oil-prices-head-for-steepest-monthly-decline-in-19-months/",
-      "lang": "en",
-      "topics": [
-        "palm"
-      ],
-      "region": "Малайзия",
-      "sentiment": "bearish"
-    },
-    {
-      "id": "2026-12-01-indonesia-dec-cpo-reference-price",
-      "publishedAt": "2026-12-01",
-      "title": "Индонезия снизила референсную цену CPO на декабрь на 2,83% до $951,18/т; пошлина прежняя — $124/т",
-      "titleEn": "Indonesia cuts December CPO reference price 2.8% to $951.18/t",
-      "summary": "Референсная цена сырого пальмового масла на декабрь — $951,18/т против $978,90/т в ноябре (−2,83%). Экспортная пошлина осталась $124/т, сбор — 12,5% от референсной цены ($118,90/т). Расчётный период — 20 октября–19 ноября.",
-      "summaryEn": "Indonesia set the December crude palm oil reference price at $951.18/t, down 2.83% from $978.90/t in November. The export duty is unchanged at $124/t and the levy at 12.5% of the reference price ($118.90/t). The averaging period was October 20 to November 19.",
-      "titleUz": "Indoneziya dekabr uchun CPO mos yozuv narxini 2,83% pasaytirib $951,18/t qildi; boj oʻzgarmadi — $124/t",
-      "summaryUz": "Dekabr uchun xom palma yogʻining mos yozuv narxi — $951,18/t, noyabrda $978,90/t edi (−2,83%). Eksport bojxona boji $124/t darajasida qoldi, yigʻim — mos yozuv narxining 12,5%i ($118,90/t). Hisob davri — 20 oktabr–19 noyabr.",
-      "titleKk": "Индонезия желтоқсанға CPO референттік бағасын 2,83%-ға төмендетіп, $951,18/т етті; алым өзгермеді — $124/т",
-      "summaryKk": "Желтоқсанға шикі пальма майының референттік бағасы — $951,18/т, қарашада $978,90/т болған (−2,83%). Экспорттық бажы $124/т деңгейінде қалды, алым — референттік бағаның 12,5%-ы ($118,90/т). Есептеу кезеңі — 20 қазан–19 қараша.",
-      "titleMs": "Indonesia kurangkan harga rujukan CPO Disember 2.83% kepada $951.18/tan; duti kekal $124/tan",
-      "summaryMs": "Harga rujukan minyak sawit mentah Disember ialah $951.18/tan berbanding $978.90/tan pada November (−2.83%). Duti eksport kekal $124/tan dan levi 12.5% daripada harga rujukan ($118.90/tan). Tempoh purata ialah 20 Oktober hingga 19 November.",
-      "originalTitle": "Indonesia cuts December crude palm oil reference price by 2.8%",
-      "source": "UkrAgroConsult (Palm Oil Magazine)",
-      "url": "https://ukragroconsult.com/en/news/indonesia-cuts-december-crude-palm-oil-reference-price-by-2-8/",
-      "lang": "en",
-      "topics": [
-        "palm",
-        "policy",
-        "trade"
-      ],
-      "region": "Индонезия",
-      "sentiment": "neutral",
-      "addedAt": "2026-12-04T06:00:00Z"
     }
   ]
 }
