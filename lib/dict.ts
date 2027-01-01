@@ -14,8 +14,8 @@ const ru = {
     market: 'Рынок',
     /** <title> главной: ключевые слова для поиска. */
     title: 'Цены на пальмовое масло сегодня: FCPO, соя, рапс, POGO',
-    marketTitle: 'Рынок растительных масел: цены, спреды, балансы USDA',
-    marketDescription: 'Котировки пальмового (FCPO), соевого и рапсового масла в USD/т, спреды POGO и BOGO, балансы USDA PSD по маслам и регионам, новости рынка.',
+    marketTitle: 'Рынок растительных масел: цена пальмового масла, спреды, USDA',
+    marketDescription: 'Цена пальмового масла (FCPO) в MYR и USD/т, соевое, подсолнечное и рапсовое масло, спреды POGO и BOGO, балансы USDA PSD, новости рынка.',
   },
   nav: { sections: 'Разделы', overview: 'Обзор', market: 'Рынок', language: 'Язык сайта', telegram: 'Telegram-канал', telegramAria: 'Telegram-канал @oilpalm: цены и новости каждое утро' },
   footer: {
@@ -175,8 +175,8 @@ const en: Dict = {
     market: 'Market',
     /** <title> главной: ключевые слова для поиска. */
     title: 'Palm Oil Price Today: FCPO, Soybean Oil, Rapeseed, POGO',
-    marketTitle: 'Vegetable Oil Market: Prices, Spreads, USDA Balances',
-    marketDescription: 'Palm oil (FCPO), soybean and rapeseed oil prices in USD/t, POGO and BOGO spreads, USDA PSD balances by oil and region, and market news.',
+    marketTitle: 'Palm Oil Price & Vegetable Oil Market: FCPO, Spreads, USDA',
+    marketDescription: 'Live palm oil price (FCPO) in MYR and USD/t, plus soybean, sunflower and rapeseed oil, POGO and BOGO spreads, USDA PSD balances and market news.',
   },
   nav: { sections: 'Sections', overview: 'Overview', market: 'Market', language: 'Site language', telegram: 'Telegram', telegramAria: 'Telegram channel @oilpalm: prices and news every morning' },
   footer: {
@@ -334,8 +334,8 @@ const uz: Dict = {
     market: 'Bozor',
     /** <title> главной: ключевые слова для поиска. */
     title: 'Palma yogʻi narxi bugun: FCPO, soya, raps, POGO',
-    marketTitle: 'Oʻsimlik yogʻlari bozori: narxlar, spredlar, USDA balanslari',
-    marketDescription: 'Palma (FCPO), soya va raps yogʻi narxlari USD/t da, POGO va BOGO spredlari, yogʻlar va mintaqalar boʻyicha USDA PSD balanslari, bozor yangiliklari.',
+    marketTitle: 'Palma yogʻi narxi va oʻsimlik yogʻlari bozori: FCPO, spredlar, USDA',
+    marketDescription: 'Palma yogʻi (FCPO) narxi MYR va USD/t da, soya, kungaboqar va raps yogʻi, POGO va BOGO spredlari, USDA PSD balanslari, bozor yangiliklari.',
   },
   nav: { sections: 'Boʻlimlar', overview: 'Sharh', market: 'Bozor', language: 'Sayt tili', telegram: 'Telegram', telegramAria: 'Telegram-kanal @oilpalm: har kuni ertalab narxlar va yangiliklar' },
   footer: {
@@ -493,8 +493,8 @@ const kk: Dict = {
     market: 'Нарық',
     /** <title> главной: ключевые слова для поиска. */
     title: 'Пальма майының бүгінгі бағасы: FCPO, соя, рапс, POGO',
-    marketTitle: 'Өсімдік майлары нарығы: бағалар, спредтер, USDA баланстары',
-    marketDescription: 'Пальма (FCPO), соя және рапс майының USD/т бағасы, POGO және BOGO спредтері, майлар мен өңірлер бойынша USDA PSD баланстары, нарық жаңалықтары.',
+    marketTitle: 'Пальма майының бағасы және өсімдік майлары нарығы: FCPO, спредтер, USDA',
+    marketDescription: 'Пальма майының (FCPO) MYR және USD/т бағасы, соя, күнбағыс және рапс майы, POGO және BOGO спредтері, USDA PSD баланстары, нарық жаңалықтары.',
   },
   nav: { sections: 'Бөлімдер', overview: 'Шолу', market: 'Нарық', language: 'Сайт тілі', telegram: 'Telegram', telegramAria: 'Telegram-арна @oilpalm: күн сайын таңертең бағалар мен жаңалықтар' },
   footer: {
@@ -652,8 +652,8 @@ const ms: Dict = {
     market: 'Pasaran',
     /** <title> главной: ключевые слова для поиска. */
     title: 'Harga Minyak Sawit Hari Ini: FCPO, Soya, Rapeseed, POGO',
-    marketTitle: 'Pasaran Minyak Sayuran: Harga, Spread, Imbangan USDA',
-    marketDescription: 'Harga minyak sawit (FCPO), soya dan rapeseed dalam USD/t, spread POGO dan BOGO, imbangan USDA PSD mengikut minyak dan wilayah, serta berita pasaran.',
+    marketTitle: 'Harga Minyak Sawit & Pasaran Minyak Sayuran: FCPO, Spread, USDA',
+    marketDescription: 'Harga minyak sawit (FCPO) dalam MYR dan USD/t, serta minyak soya, bunga matahari dan rapeseed, spread POGO dan BOGO, imbangan USDA PSD dan berita pasaran.',
   },
   nav: { sections: 'Bahagian', overview: 'Ikhtisar', market: 'Pasaran', language: 'Bahasa laman', telegram: 'Telegram', telegramAria: 'Saluran Telegram @oilpalm: harga dan berita setiap pagi' },
   footer: {

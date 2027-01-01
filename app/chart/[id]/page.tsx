@@ -27,8 +27,9 @@ export function generateMetadata({ params }: { params: { id: string } }): Metada
   const { lang, t } = getDict();
   const x = EXTRA[lang].chart;
   const it = instText(t, inst);
-  const title = fill(x.metaTitle, { name: it.name, venue: it.venue });
-  const description = fill(x.metaDesc, { name: it.name, venue: it.venue });
+  // Для FCPO — заголовок под главный поисковый запрос «palm oil price».
+  const title = params.id === 'fcpo' ? x.palmTitle : fill(x.metaTitle, { name: it.name, venue: it.venue });
+  const description = params.id === 'fcpo' ? x.palmDesc : fill(x.metaDesc, { name: it.name, venue: it.venue });
   return { title, description, openGraph: openGraphFor(lang, `${title} — ${SITE_NAME}`, description), alternates: pageAlternates(`/chart/${params.id}`, lang) };
 }
 
@@ -50,7 +51,7 @@ export default async function ChartPage({ params }: { params: { id: string } }) 
       <SiteHeader active="market" />
       <main className="mx-auto max-w-page w-full px-4 sm:px-6 py-8">
         <p className="text-sm mb-3"><a href={localePath(lang, '/market#prices')} className="text-ink-2 hover:text-gold">← {x.chart.back}</a></p>
-        <h1 className="font-cond text-3xl font-semibold tracking-tight">{fill(x.chart.h1, { name: it.name })}</h1>
+        <h1 className="font-cond text-3xl font-semibold tracking-tight">{params.id === 'fcpo' ? x.chart.palmH1 : fill(x.chart.h1, { name: it.name })}</h1>
         <p className="text-ink-2 mb-6">{it.venue}</p>
         {q?.price != null && (
           <div className="flex flex-wrap items-baseline gap-x-6 gap-y-1 mb-6">

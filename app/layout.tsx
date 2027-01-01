@@ -48,10 +48,22 @@ export function generateMetadata(): Metadata {
   };
 }
 
+/** Структурированные данные: сайт и издатель (без каких-либо рыночных данных). */
+const SITE_LD = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebSite', name: SITE_NAME, url: SITE_URL, inLanguage: ['ru', 'en', 'uz', 'kk', 'ms'] },
+    { '@type': 'Organization', name: 'Oils Terminal · IMA', url: SITE_URL },
+  ],
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang={getLocale()} className={`${sans.variable} ${cond.variable}`}>
-      <body className="font-sans min-h-screen flex flex-col">{children}<Counters /></body>
+      <body className="font-sans min-h-screen flex flex-col">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(SITE_LD) }} />
+        {children}<Counters />
+      </body>
     </html>
   );
 }
